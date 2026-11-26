@@ -1,0 +1,147 @@
+{
+ "aciklama": "1923–1946 il düzenleri. Her olay, 2024 ilçelerinin olaydan HEMEN ÖNCEKİ ilini verir ('onceki': plaka, eski il kimliği ya da null = Türkiye dışında). build_il_tarih.py bir seçim için, seçimden sonraki olayları yeniden eskiye doğru uygular; bu yüzden bir kanunda yazan önceki durum, daha eski seçimlere de taşınır (arada kanunla belirlenmemiş değişiklikler olabilir). 'dogrulanmadi': true olan aktarımlar kaynakta 2024 ilçe adıyla açıkça geçmez (çoğu sonradan kaza olmuş nahiye/belde alanıdır; kanundaki kazanın alanında olduğu varsayıldı). Kanun metinleri TBMM arşivinden: data/raw/kanun/.",
+ "eski_iller": {
+  "80": {"ad": "CEBELİBEREKET", "tuik": "Cebelibereket", "not": "Merkezi Osmaniye; bugünkü Osmaniye ilinin plakasıyla çizilir (Osmaniye 1996'ya kadar il değildi)."},
+  "101": {"ad": "ÇATALCA", "tuik": "Çatalca"},
+  "102": {"ad": "ERGANİ", "tuik": "Ergani"},
+  "103": {"ad": "GELİBOLU", "tuik": "Gelibolu"},
+  "104": {"ad": "KOZAN", "tuik": "Kozan"},
+  "105": {"ad": "SİVEREK", "tuik": "Siverek"},
+  "106": {"ad": "ŞEBİNKARAHİSAR", "tuik": "Şebinkarahisar (Şarki Karahisar)"}
+ },
+ "secim_tarihleri": {
+  "not": "İki dereceli seçimlerde ikinci seçmen tarihi yaklaşıktır; yalnız olaylarla sıralama için kullanılır.",
+  "1923": "1923-07-01", "1927": "1927-09-01", "1931": "1931-05-01", "1935": "1935-02-08", "1939": "1939-03-26", "1943": "1943-02-28"
+ },
+ "olaylar": [
+  {
+   "ad": "Hatay vilayeti",
+   "tarih": "1939-07-07",
+   "harita_tarihi": "1939-03-01",
+   "harita_notu": "TÜİK 1939 dönemine Hatay milletvekillerini de katar (Hatay katıldıktan sonra seçilenler); harita bu yüzden 1939'da Hatay'ı gösterir.",
+   "kanun": "3711 sayılı Kanun (7.7.1939)",
+   "kaynak": ["https://atam.gov.tr/wp-content/uploads/2024/10/Cengiz-ATLI-1.pdf", "https://wikipedia.com/wiki/Dortyol"],
+   "aktarim": [
+    {"ilceler": ["HATAY/DÖRTYOL", "HATAY/ERZİN"], "onceki": 1, "not": "Dörtyol kazası Seyhan'dan; Erzin Dörtyol'un nahiyesiydi"},
+    {"ilceler": ["HATAY/PAYAS"], "onceki": 1, "dogrulanmadi": true},
+    {"ilceler": ["HATAY/HASSA"], "onceki": 27, "not": "Hassa nahiyesi İslahiye'den (Gaziantep)"},
+    {"ilceler": ["HATAY/ALTINÖZÜ", "HATAY/ANTAKYA", "HATAY/ARSUZ", "HATAY/BELEN", "HATAY/DEFNE", "HATAY/KIRIKHAN", "HATAY/KUMLU", "HATAY/REYHANLI", "HATAY/SAMANDAĞ", "HATAY/YAYLADAĞI", "HATAY/İSKENDERUN"], "onceki": null, "not": "Hatay Devleti / Fransız mandası; Türkiye dışında"}
+   ]
+  },
+  {
+   "ad": "Beş vilayet ve dokuz kaza (Artvin, Rize, Hakkari, Bitlis, Bingöl, Tunceli)",
+   "tarih": "1936-01-04",
+   "kanun": "2885 sayılı Kanun (kabul 25.12.1935, RG 4.1.1936)",
+   "kaynak": ["https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc016/kanuntbmmc016/kanuntbmmc01602885.pdf"],
+   "aktarim": [
+    {"ilceler": ["ARTVİN/ARTVİN MERKEZ", "ARTVİN/BORÇKA", "ARTVİN/ŞAVŞAT", "ARTVİN/HOPA"], "onceki": 53, "not": "Çoruh vilayeti (merkezi Rize)"},
+    {"ilceler": ["ARTVİN/ARDANUÇ", "ARTVİN/ARHAVİ", "ARTVİN/MURGUL", "ARTVİN/KEMALPAŞA"], "onceki": 53, "dogrulanmadi": true},
+    {"ilceler": ["ARTVİN/YUSUFELİ"], "onceki": 25},
+    {"ilceler": ["HAKKARİ/HAKKARİ MERKEZ", "HAKKARİ/YÜKSEKOVA"], "onceki": 65, "not": "Hakâri ve Gevar kazaları (1933'ten beri Van)"},
+    {"ilceler": ["HAKKARİ/ŞEMDİNLİ", "HAKKARİ/ÇUKURCA", "HAKKARİ/DERECİK"], "onceki": 65, "dogrulanmadi": true, "not": "Şemdinli 1936'da yeni kaza"},
+    {"ilceler": ["ŞIRNAK/BEYTÜŞŞEBAP"], "onceki": 56},
+    {"ilceler": ["ŞIRNAK/ULUDERE"], "onceki": 56, "dogrulanmadi": true},
+    {"ilceler": ["BİTLİS/BİTLİS MERKEZ", "BİTLİS/MUTKİ"], "onceki": 49},
+    {"ilceler": ["BİTLİS/TATVAN", "BİTLİS/GÜROYMAK", "BİTLİS/HİZAN"], "onceki": 49, "dogrulanmadi": true, "not": "Hizan ve Kotum 1936'da yeni kaza; alanlarının önceki ili kanunda yok"},
+    {"ilceler": ["BİTLİS/AHLAT"], "onceki": 65},
+    {"ilceler": ["BİTLİS/ADİLCEVAZ"], "onceki": 65, "dogrulanmadi": true, "not": "1926'dan beri Van'da nahiye (877); Bitlis'e dönüş tarihi doğrulanmadı"},
+    {"ilceler": ["BİNGÖL/BİNGÖL MERKEZ", "BİNGÖL/GENÇ", "BİNGÖL/SOLHAN"], "onceki": 49, "not": "Muş'un Çapakçur, Genç, Solhan kazaları"},
+    {"ilceler": ["BİNGÖL/KARLIOVA", "BİNGÖL/YAYLADERE", "BİNGÖL/ADAKLI"], "onceki": 49, "dogrulanmadi": true, "not": "Muş'un 'Bingöl' kazası"},
+    {"ilceler": ["BİNGÖL/KİĞI"], "onceki": 24},
+    {"ilceler": ["BİNGÖL/YEDİSU"], "onceki": 24, "dogrulanmadi": true},
+    {"ilceler": ["TUNCELİ/PÜLÜMÜR"], "onceki": 24},
+    {"ilceler": ["TUNCELİ/NAZIMİYE", "TUNCELİ/HOZAT", "TUNCELİ/MAZGİRT", "TUNCELİ/OVACIK", "TUNCELİ/PERTEK", "TUNCELİ/ÇEMİŞGEZEK"], "onceki": 23},
+    {"ilceler": ["TUNCELİ/TUNCELİ MERKEZ"], "onceki": 23, "dogrulanmadi": true},
+    {"ilceler": ["BATMAN/SASON"], "onceki": 49, "not": "Sason kazası Muş'tan Siird'e"},
+    {"ilceler": ["MUŞ/MALAZGİRT"], "onceki": 4, "not": "Malazgirt kazası Ağrı'dan Muş'a"}
+   ]
+  },
+  {
+   "ad": "Bazı vilayetlerin ilgası ve birleştirilmesi",
+   "tarih": "1933-06-01",
+   "kanun": "2197 sayılı Kanun (kabul 20.5.1933, RG 27.5.1933, yürürlük 1.6.1933)",
+   "kaynak": ["https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc012/kanuntbmmc012/kanuntbmmc01202197.pdf"],
+   "aktarim": [
+    {"ilceler": ["ARTVİN/ARTVİN MERKEZ", "ARTVİN/BORÇKA", "ARTVİN/ŞAVŞAT", "ARTVİN/HOPA", "ARTVİN/YUSUFELİ"], "onceki": 8, "not": "Artvin vilayeti Rize ile 'Çoruh' adıyla birleşti; Yusufeli Erzurum'a"},
+    {"ilceler": ["ARTVİN/ARDANUÇ", "ARTVİN/ARHAVİ", "ARTVİN/MURGUL", "ARTVİN/KEMALPAŞA"], "onceki": 8, "dogrulanmadi": true},
+    {"ilceler": ["AKSARAY/AKSARAY MERKEZ", "NEVŞEHİR/GÜLŞEHİR", "ANKARA/ŞEREFLİKOÇHİSAR"], "onceki": 68, "not": "Aksaray ve Arapsun (Gülşehir) Niğde'ye, Şereflikoçhisar Ankara'ya"},
+    {"ilceler": ["AKSARAY/AĞAÇÖREN", "AKSARAY/ESKİL", "AKSARAY/GÜLAĞAÇ", "AKSARAY/GÜZELYURT", "AKSARAY/ORTAKÖY", "AKSARAY/SARIYAHŞİ", "AKSARAY/SULTANHANI"], "onceki": 68, "dogrulanmadi": true},
+    {"ilceler": ["NEVŞEHİR/ÜRGÜP"], "onceki": 51, "not": "Ürgüp kazası Niğde'den Kayseri'ye"},
+    {"ilceler": ["HAKKARİ/HAKKARİ MERKEZ", "HAKKARİ/YÜKSEKOVA", "ŞIRNAK/BEYTÜŞŞEBAP"], "onceki": 30, "not": "Hakâri ve Gevar Van'a, Beytüşşebap Siird'e"},
+    {"ilceler": ["HAKKARİ/ŞEMDİNLİ", "HAKKARİ/ÇUKURCA", "HAKKARİ/DERECİK", "ŞIRNAK/ULUDERE"], "onceki": 30, "dogrulanmadi": true},
+    {"ilceler": ["OSMANİYE/OSMANİYE MERKEZ", "OSMANİYE/BAHÇE", "HATAY/DÖRTYOL", "HATAY/ERZİN", "ADANA/CEYHAN", "GAZİANTEP/İSLAHİYE", "HATAY/HASSA"], "onceki": 80, "not": "Osmaniye, Bahçe, Dörtyol, Ceyhan Adana'ya (adı Seyhan oldu), İslahiye Gaziantep'e"},
+    {"ilceler": ["OSMANİYE/DÜZİÇİ", "OSMANİYE/HASANBEYLİ", "OSMANİYE/SUMBAS", "OSMANİYE/TOPRAKKALE", "HATAY/PAYAS", "GAZİANTEP/NURDAĞI"], "onceki": 80, "dogrulanmadi": true},
+    {"ilceler": ["ADIYAMAN/BESNİ"], "onceki": 27, "not": "Behisni kazası Gaziantep'ten Malatya'ya"},
+    {"ilceler": ["GİRESUN/ŞEBİNKARAHİSAR", "GİRESUN/ALUCRA", "SİVAS/SUŞEHRİ", "SİVAS/KOYULHİSAR", "ORDU/MESUDİYE"], "onceki": 106, "not": "Şebinkarahisar ve Alucra Giresun'a, Suşehri ve Koyulhisar Sivas'a, Mesudiye Ordu'ya"},
+    {"ilceler": ["GİRESUN/ÇAMOLUK", "SİVAS/AKINCILAR", "SİVAS/GÖLOVA"], "onceki": 106, "dogrulanmadi": true}
+   ]
+  },
+  {
+   "ad": "Yalova İstanbul'a",
+   "tarih": "1930-07-01",
+   "kanun": "doğrulanmadı",
+   "kaynak": [],
+   "kaynak_notu": "877 sayılı Kanun'a göre Yalova 1926'da Kocaeli vilayetinde nahiyeye çevrildi. İstanbul'a bağlanma tarihi ve kanunu bu araştırmada doğrulanmadı (1930 olduğu varsayıldı).",
+   "aktarim": [
+    {"ilceler": ["YALOVA/ALTINOVA", "YALOVA/ARMUTLU", "YALOVA/ÇINARCIK", "YALOVA/ÇİFTLİKKÖY", "YALOVA/TERMAL", "YALOVA/YALOVA MERKEZ"], "onceki": 41, "dogrulanmadi": true}
+   ]
+  },
+  {
+   "ad": "Çapakçur ve Genç Muş'a",
+   "tarih": "1929-06-11",
+   "kanun": "1929 düzenlemesi (kanun numarası kaynaklarda çelişkili)",
+   "kaynak": ["https://dergipark.org.tr/tr/download/article-file/432716", "https://islamansiklopedisi.org.tr/bitlis"],
+   "aktarim": [
+    {"ilceler": ["BİNGÖL/BİNGÖL MERKEZ", "BİNGÖL/GENÇ"], "onceki": 23, "not": "1927–1929 Elazığ'a bağlıydı"},
+    {"ilceler": ["BİNGÖL/YAYLADERE", "BİNGÖL/ADAKLI"], "onceki": 23, "dogrulanmadi": true}
+   ]
+  },
+  {
+   "ad": "Teşkilatı mülkiye (11 vilayet kazaya)",
+   "tarih": "1926-06-26",
+   "kanun": "877 sayılı Kanun (30.5.1926, Resmî Ceride 26.6.1926)",
+   "kaynak": ["https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc004/kanuntbmmc004/kanuntbmmc00400877.pdf", "https://dergipark.org.tr/tr/download/article-file/432716", "https://en.wikipedia.org/wiki/Kadirli", "https://dergipark.org.tr/en/download/article-file/1397483", "https://www.academia.edu/112958957/_MUTASARRIFLIK_%C4%B0DARES%C4%B0NDEN_V%C4%B0LAYET_Y%C3%96NET%C4%B0M%C4%B0NE_ERGAN%C4%B0_1876_1926_"],
+   "aktarim": [
+    {"ilceler": ["İSTANBUL/ÇATALCA", "İSTANBUL/SİLİVRİ", "İSTANBUL/BÜYÜKÇEKMECE"], "onceki": 101, "not": "Silivri ve Büyükçekmece Çatalca vilayetinin kazalarıydı (2 numaralı cetvel)"},
+    {"ilceler": ["İSTANBUL/BEYLİKDÜZÜ", "İSTANBUL/ESENYURT"], "onceki": 101, "dogrulanmadi": true},
+    {"ilceler": ["ÇANAKKALE/GELİBOLU", "EDİRNE/KEŞAN", "EDİRNE/İPSALA", "EDİRNE/ENEZ"], "onceki": 103, "not": "Keşan (3 numaralı cetvel), İpsala ve İnoz (2 numaralı cetvel) Gelibolu vilayetindeydi"},
+    {"ilceler": ["ÇANAKKALE/ECEABAT"], "onceki": 103, "dogrulanmadi": true},
+    {"ilceler": ["DİYARBAKIR/ERGANİ", "DİYARBAKIR/ÇERMİK", "ELAZIĞ/MADEN"], "onceki": 102, "not": "Ergani ve Çermik Diyarbakır'a, Maden Elazığ'a"},
+    {"ilceler": ["DİYARBAKIR/ÇÜNGÜŞ", "DİYARBAKIR/EĞİL"], "onceki": 102, "dogrulanmadi": true},
+    {"ilceler": ["ŞANLIURFA/SİVEREK"], "onceki": 105},
+    {"ilceler": ["ŞANLIURFA/HİLVAN"], "onceki": 105, "dogrulanmadi": true, "not": "Hilvan 1926'da Urfa'da yeni kaza (4 numaralı cetvel)"},
+    {"ilceler": ["ADANA/KOZAN", "OSMANİYE/KADİRLİ", "ADANA/FEKE", "ADANA/SAİMBEYLİ"], "onceki": 104},
+    {"ilceler": ["ADANA/TUFANBEYLİ"], "onceki": 104, "dogrulanmadi": true},
+    {"ilceler": ["BİNGÖL/BİNGÖL MERKEZ", "BİNGÖL/GENÇ", "DİYARBAKIR/KULP"], "onceki": 12, "not": "Genç vilayeti; Kulp kazası Genç'e bağlıydı (3 numaralı cetvel)"},
+    {"ilceler": ["BİNGÖL/SOLHAN", "BİNGÖL/KARLIOVA", "BİNGÖL/YAYLADERE", "BİNGÖL/ADAKLI"], "onceki": 12, "dogrulanmadi": true},
+    {"ilceler": ["BİNGÖL/KİĞI"], "onceki": 25, "not": "Kığı kazası Erzurum'daydı (3 numaralı cetvel), Erzincan'a bağlandı (5 numaralı cetvel)"},
+    {"ilceler": ["BİNGÖL/YEDİSU"], "onceki": 25, "dogrulanmadi": true},
+    {"ilceler": ["ARTVİN/YUSUFELİ"], "onceki": 25, "not": "Yusufeli Erzurum'daydı (3 numaralı cetvel), Artvin'e bağlandı (5 numaralı cetvel)"},
+    {"ilceler": ["TUNCELİ/NAZIMİYE", "TUNCELİ/HOZAT", "TUNCELİ/MAZGİRT", "TUNCELİ/OVACIK", "TUNCELİ/PERTEK", "TUNCELİ/ÇEMİŞGEZEK"], "onceki": 62, "not": "Dersim vilayeti"},
+    {"ilceler": ["TUNCELİ/TUNCELİ MERKEZ"], "onceki": 62, "dogrulanmadi": true},
+    {"ilceler": ["ARDAHAN/ARDAHAN MERKEZ", "ARDAHAN/ÇILDIR", "ARDAHAN/DAMAL", "ARDAHAN/GÖLE", "ARDAHAN/HANAK", "ARDAHAN/POSOF"], "onceki": 75, "dogrulanmadi": true, "not": "Ardahan vilayeti; bugünkü ilçelerin hepsinin o vilayette olduğu varsayıldı"},
+    {"ilceler": ["BİTLİS/BİTLİS MERKEZ", "BİTLİS/MUTKİ", "BİTLİS/TATVAN", "BİTLİS/GÜROYMAK", "BİTLİS/HİZAN", "BİTLİS/AHLAT"], "onceki": 13, "dogrulanmadi": true, "not": "TÜİK 1927–1935'te Bitlis'i ayrı il olarak göstermez, Muş'u gösterir (877 Muş'u kaldırır; 1929'da Bitlis Muş'a bağlanır). Harita TÜİK il listesine uyar."},
+    {"ilceler": ["ADANA/CEYHAN"], "onceki": 1, "dogrulanmadi": true, "not": "Ceyhan 1926'da Cebelibereket'e bağlandı (5 numaralı cetvel); önceki ili kanunda yok"},
+    {"ilceler": ["ERZİNCAN/KEMALİYE"], "onceki": 23, "not": "Eğin (Kemaliye) Elâziz'deydi (3 numaralı cetvel); 1926'da Malatya'ya bağlandı, sonra Erzincan'a (tarih doğrulanmadı) — 1927 sonrası Erzincan'da gösterilir"},
+    {"ilceler": ["SAMSUN/VEZİRKÖPRÜ"], "onceki": 5, "not": "Vezirköprü Amasya'daydı (3 numaralı cetvel), Canik'e bağlandı"},
+    {"ilceler": ["SAMSUN/LADİK"], "onceki": 5, "not": "Lâdik Amasya'da kazaydı (2 numaralı cetvel)"},
+    {"ilceler": ["BURSA/İZNİK"], "onceki": 41, "not": "İznik Kocaeli'de kazaydı (2 numaralı cetvel); sonraki bağlılığı doğrulanmadı"},
+    {"ilceler": ["YALOVA/ALTINOVA", "YALOVA/ARMUTLU", "YALOVA/ÇINARCIK", "YALOVA/ÇİFTLİKKÖY", "YALOVA/TERMAL", "YALOVA/YALOVA MERKEZ"], "onceki": 41, "not": "Yalova Kocaeli'de kazaydı (2 numaralı cetvel)"},
+    {"ilceler": ["ŞANLIURFA/HALFETİ"], "onceki": 27, "not": "Halfeti Gaziantep'te kazaydı (2 numaralı cetvel); sonraki bağlılığı doğrulanmadı"},
+    {"ilceler": ["ANTALYA/GAZİPAŞA"], "onceki": 33, "not": "Gazipaşa Silifke (İçel) vilayetinde kazaydı (2 numaralı cetvel); sonraki bağlılığı doğrulanmadı"},
+    {"ilceler": ["BİTLİS/ADİLCEVAZ"], "onceki": 65, "not": "Adilcevaz Van'da kazaydı (2 numaralı cetvel); Bitlis'e dönüş tarihi doğrulanmadı — 1939 sonrası Bitlis'te gösterilir"},
+    {"ilceler": ["ZONGULDAK/DEVREK"], "onceki": 37, "not": "Devrek Kastamonu'da kazaydı (3 numaralı cetvel); Zonguldak'a bağlanma tarihi doğrulanmadı"},
+    {"ilceler": ["KOCAELİ/GEBZE"], "onceki": 34, "dogrulanmadi": true, "not": "Gebze 1926'da İzmit'e bağlandı (5 numaralı cetvel); önceki (Üsküdar vilayeti, TÜİK'te İstanbul) varsayıldı"},
+    {"ilceler": ["KOCAELİ/DARICA", "KOCAELİ/ÇAYIROVA", "KOCAELİ/DİLOVASI"], "onceki": 34, "dogrulanmadi": true}
+   ]
+  }
+ ],
+ "kapsanmayanlar": [
+  "877 sayılı Kanun'un 5 numaralı cetvelindeki şu kazaların 1926 öncesi ili kanunda yazmaz, bu yüzden 1923'te de sonraki illerinde gösterilir: İnegöl, Yenişehir (→ Bursa), Aziziye/Pınarbaşı (→ Kayseri), Besni (→ Gaziantep), Arapkir (→ Malatya), Havza (→ Canik), Bayburt (→ Gümüşhane), Safranbolu (→ Zonguldak), Beşiri (→ Siirt), Derik (→ Mardin).",
+  "Pazarcık 2197 sayılı Kanun'la (1933) Maraş'tan Gaziantep'e bağlandı; Maraş'a dönüş tarihi bulunamadı. Harita Pazarcık'ı her yıl Maraş'ta gösterir.",
+  "Kemaliye'nin 1926–? Malatya dönemi gösterilmez (Erzincan'a dönüş tarihi bulunamadı).",
+  "Iğdır'ın 1934 öncesi bağlılığı (Beyazıt/Ağrı ya da Kars) doğrulanmadı; Kars'ta gösterilir.",
+  "İçel (Silifke) ve Mersin 1933'e kadar ayrı vilayetti; TÜİK'te de ayrı satırlardır, harita ikisini bugünkü Mersin alanında birlikte gösterir.",
+  "Üsküdar ve Beyoğlu 1926'ya kadar ayrı vilayetti; TÜİK bunları İstanbul'la birlikte verir."
+ ]
+}

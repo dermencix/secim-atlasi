@@ -1,0 +1,19 @@
+# Ortam
+.venv/
+__pycache__/
+*.pyc
+
+# Ham veri: indirme betikleriyle yeniden üretilir; kaynak kaydı (MANIFEST.jsonl: URL, tarih, SHA-256) ve README depoda
+data/raw/*
+!data/raw/MANIFEST.jsonl
+!data/raw/README.md
+
+# Türetilmiş veri (betiklerle yeniden üretilir)
+data/staging/
+data/processed/
+web/data/
+
+# Büyük çıktılar zaten proje dışında: %USERPROFILE%/secim-data (pmtiles, sonuc/), WSL ~/secim-build
+
+# Yayın günlüğü (scripts/yayinla.py her yayında yazar; depoda olursa bir sonraki yayın "kirli ağaç" diye durur)
+logs/yayin.log

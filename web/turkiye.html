@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seçim Haritası · Türkiye</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="icon" href="ikon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#16151a">
+  <script>
+    // tema: elle seçim (localStorage) yoksa işletim sistemi tercihi; ilk boyamadan önce (yanıp sönmesin)
+    try { const t = localStorage.getItem("secim-tema"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650;700;750;800&display=swap">
+  <link rel="stylesheet" href="turkiye.css?v=35">
+</head>
+<body>
+  <header class="topbar">
+    <div class="ust">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="12" width="4" height="9" rx="1.2" fill="#e34948"/><rect x="10" y="6" width="4" height="15" rx="1.2" fill="#eda100"/><rect x="17" y="9" width="4" height="12" rx="1.2" fill="#2a78d6"/><path d="M3 4.5h18" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".5"/></svg>
+      </div>
+      <div>
+        <h1>Seçim Atlası <span>· Türkiye</span></h1>
+        <div class="sub">1923'ten bugüne · il, ilçe ve mahalle sonuçları</div>
+      </div>
+    </div>
+      <div class="ust-sag">
+        <div class="arama">
+          <input type="search" id="ara-il" placeholder="İl, ilçe, mahalle ya da aday ara…" aria-label="İl, ilçe, mahalle ya da aday ara"
+                 role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="araListe" autocomplete="off" spellcheck="false">
+          <ul class="ara-liste" id="araListe" role="listbox" aria-label="Arama sonuçları" hidden></ul>
+        </div>
+        <button class="tema" id="veriIndir" type="button" aria-label="Veri indir ve çevrimdışı kullanım" title="Veri indir (CSV, Parquet) · çevrimdışı kullanım" aria-haspopup="dialog">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>
+        </button>
+        <button class="tema" id="paylas" type="button" aria-label="Bu görünümün bağlantısını kopyala" title="Bu görünümün bağlantısını kopyala">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        </button>
+        <button class="tema" id="temaSec" type="button" aria-label="Koyu / açık tema" title="Koyu / açık tema">
+          <svg class="ay" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+          <svg class="gunes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="controls" aria-label="Görünüm seçenekleri">
+      <label class="ctl"><span class="ctl-ad">Seçim türü</span>
+        <select id="grupSec" aria-label="Seçim türü"></select>
+      </label>
+      <div class="seg" role="radiogroup" aria-label="Yıl" id="yilSec"></div>
+      <button type="button" class="filtre-ac" id="filtreAc" aria-expanded="false" aria-controls="secimWrap partiWrap cmpWrap olcekSec surguWrap">Seçenekler <span aria-hidden="true">▾</span></button>
+      <label class="ctl" id="secimWrap">Yarış
+        <select id="secimSec" aria-label="Yarış">
+          <option value="ana">Ana yarış (büyükşehir / il genel meclisi)</option>
+          <option value="4">İl genel meclisi (yapılan illerde)</option>
+          <option value="2">Belediye başkanlığı (ilçe ve belde)</option>
+          <option value="3">Belediye meclisi</option>
+        </select>
+      </label>
+      <span class="ayrac" aria-hidden="true"></span>
+      <div class="seg" role="radiogroup" aria-label="Gösterim" id="modSec">
+        <button role="radio" data-mod="kazanan">Kazanan</button>
+        <button role="radio" data-mod="oran">Oy oranı</button>
+        <button role="radio" data-mod="katilim">Katılım</button>
+        <button role="radio" data-mod="mvsay" title="İlin çıkardığı milletvekili sayısı (1923–2007)">Milletvekili</button>
+        <button role="radio" data-mod="degisim" title="Seçilen partinin oy oranındaki değişim, iki seçim arasında (puan)">Değişim</button>
+      </div>
+      <div class="seg" role="radiogroup" aria-label="Renk ölçeği" id="olcekSec" title="Sabit: seçimler ve düzeyler arası karşılaştırılabilir. Alan içi: gösterilen birimlerin en düşük–en yüksek değerine yayılır.">
+        <button role="radio" data-o="sabit">Sabit ölçek</button>
+        <button role="radio" data-o="goreli">Alan içi</button>
+      </div>
+      <span class="ctl" id="cmpWrap" style="display:none">Karşılaştır
+        <select id="cmpA" aria-label="Eski yıl"></select> → <select id="cmpB" aria-label="Yeni yıl"></select>
+      </span>
+      <span class="ctl" id="surguWrap">
+        <button type="button" class="surgu-ac" id="surguAc" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M4.5 4 2 7l2.5 3M9.5 4 12 7l-2.5 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sürgü</button>
+        <select id="surguYil" aria-label="Sürgüde soldaki seçim" hidden></select>
+      </span>
+      <label class="ctl" id="partiWrap">Parti
+        <select id="partiSec"></select>
+      </label>
+    </nav>
+    <div class="baslangic" id="baslangic" role="region" aria-label="Nereden başlamalı" hidden>
+      <span class="bs-ad">Nereden başlamalı?</span>
+      <button type="button" data-bs="ara"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>Bir yer bul</button>
+      <button type="button" data-bs="surgu"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M4.5 4 2 7l2.5 3M9.5 4 12 7l-2.5 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>İki yılı karşılaştır</button>
+      <button type="button" data-bs="izle"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.8v10.4a.8.8 0 0 0 1.2.7l8.6-5.2a.8.8 0 0 0 0-1.4L4.2 1.1A.8.8 0 0 0 3 1.8z" fill="currentColor"/></svg>Zaman içinde izle</button>
+      <button type="button" class="bs-kapat" data-bs="kapat" aria-label="Başlangıç önerilerini kapat">✕</button>
+    </div>
+  </header>
+
+  <dialog class="indir-dlg" id="indirDlg" aria-labelledby="indirBaslik">
+    <div class="indir-ust"><h2 id="indirBaslik">İndir ve çevrimdışı</h2><button type="button" class="tema" id="indirKapat" aria-label="Kapat">✕</button></div>
+    <div id="indirIcerik"><p class="muted">Yükleniyor…</p></div>
+  </dialog>
+  <main class="layout">
+    <section class="mapwrap">
+      <div id="map" aria-label="Seçim haritası"></div>
+      <div id="map2" hidden aria-hidden="true"></div>
+      <div class="surgu" id="surgu" hidden>
+        <div class="surgu-cizgi" id="surguCizgi"></div>
+        <button type="button" class="surgu-yil sol cam" id="surguSol"></button>
+        <div class="surgu-tutamac" id="surguTut" role="slider" tabindex="0" aria-label="Karşılaştırma sürgüsü" aria-valuemin="0" aria-valuemax="100">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 5 3 10l4.5 5M12.5 5 17 10l-4.5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <button type="button" class="surgu-yil sag cam" id="surguSag"></button>
+      </div>
+      <div class="duzey cam" id="duzey" role="group" aria-label="Haritada gösterilen">
+        <div class="bg-ana" aria-live="polite" aria-atomic="true"><div class="bg-ne" id="bgNe"></div><div class="bg-nasil" id="bgNasil"></div></div>
+        <div class="bg-not" id="bgNot"></div>
+        <button type="button" class="bg-degistir" id="bgDegistir">Seçenekler</button>
+      </div>
+      <div class="loading" id="loading">Veri yükleniyor…</div>
+      <div class="yukleme-ipucu cam" id="yuklemeIpucu" role="status" hidden></div>
+      <div id="tip" class="tip cam" hidden></div>
+      <div class="legend cam" id="legend" aria-live="polite"></div>
+      <div class="yilbuyuk" id="yilBuyuk" aria-hidden="true"></div>
+      <button type="button" class="izle-kapat cam" id="izleKapat" aria-label="Zaman içinde izle görünümünü kapat">Kapat <span aria-hidden="true">✕</span></button>
+      <div class="zaman cam" id="zaman" hidden></div>
+      <div class="aralik-pop cam" id="aralikPop" role="group" aria-label="Oynatma aralığı" hidden></div>
+    </section>
+    <aside class="panel" id="panel">
+      <section class="card" id="kart"></section>
+      <section class="card" id="karsKart" hidden></section>
+      <section class="card" id="disarida" hidden></section>
+      <details class="card notes">
+        <summary>Veri notları ve kaynaklar <span class="muted">yöntem, sınırlamalar</span></summary>
+        <ul>
+          <li><b>Zaman çizgisindeki bantlar</b> ("Mahalleye kadar", "İlçeye kadar", "Yalnız il") o yıllarda sonuçların haritada en fazla hangi ayrıntıya indiğini gösterir. Haritanın üstündeki "Gösterilen" notu ise o an çizili katmandır (yakınlaştırınca değişir).</li>
+          <li><b>Seçmen sayısı</b> her seçimde YSK ilanındaki tanımla verilir; YSK yöntemi 2014'te değişmiş: 2010 halkoylaması, 2011 milletvekili ve 2014 yerel seçimlerinde cezaevi sandıklarının seçmeni il/ilçe/Türkiye toplamına dahildir, 2014 CB ve sonrasında dahil değildir (oyları her durumda dahil). 2009 yerel de cezaevi dahildir (TÜİK yayını, YSK ilanından: il genel meclisi 48.049.446 seçmen; açık veride 5 sandık eksik, fark 196 seçmen). Kaynak: YSK 2009–2019 ve 2020–2024 seçim istatistikleri, kesin sonuç ilanları. Mahalle düzeyindeki cezaevi birimi kendi seçmeniyle gösterilir.</li>
+          <li><b>Yenilenen seçimler:</b> 2024'te 2 Haziran yenileme seçimi yapılan 7 belediyede (Pınarbaşı, Hilvan, Güzelyurt ve 4 belde; 4'ünde meclis de) yenileme sonucu gösterilir, iptal edilen 31 Mart sonucu kartta etiketli arşiv olarak durur. 2019'da İstanbul büyükşehir için 23 Haziran yenilemesi kullanılır. 2009'da 7 Haziran 2009 belediye yenileme seçimleri yapıldı (TÜİK yayını) ama YSK Açık Veri'de yok: yenilenen 26 belediyede o yarışın sonucu veride hiç yer almıyor (ne iptal edilen ne yenileme); kartta "sonuç yok" nedeniyle belirtilir. 2014 ve 2019 için de (İstanbul dışında) açık veride yenileme seçimi yok; yapılmışsa gösterilen sonuç ilk seçimdir.</li>
+          <li><b>Sonuçlar gözlenmiş veridir:</b> tahmin veya dağıtım yoktur. 2009–2024'te her değer YSK sandık sonuçlarının toplamıdır ve il/ilçe toplamları YSK'nın kendi toplamlarıyla birebir karşılaştırıldı. 1999 ve 2004'te değerler YSK arşiv tablolarındaki il/ilçe/belediye toplamlarıdır (aşağıya bakın).</li>
+          <li><b>Ana yarış:</b> büyükşehir illerinde Büyükşehir Belediye Başkanlığı, diğer illerde İl Genel Meclisi (parti oyu). Bu iki yarış farklıdır; Türkiye toplamı yalnızca ayrı ayrı verilir.</li>
+          <li><b>Belediye seçimleri</b> ilçe ve mahalle düzeyinde gösterilir. İlçe rengi ilçe (merkez) belediyesinin sonucudur; belde belediyeleri ilçe kartında ayrıca listelenir. Belediye sınırı dışındaki köylerde belediye seçimi yapılmaz.</li>
+          <li><b>2009–2019:</b> sonuçlar 2024 sınırlarına aynı YSK muhtarlık kimliğiyle bağlanır; 2024'te olmayan muhtarlıklar çizilemez, listede gösterilir. 2019'da İstanbul BB için 23 Haziran yenileme seçimi kullanılır. 2009'da 16, sonraki seçimlerde 30 büyükşehir vardı: ana yarış türü iki yılda farklı olan illerde değişim hesaplanmaz.</li>
+          <li><b>Yerel 1963–1977:</b> YSK seçim arşivindeki Kesin Seçim Sonuçları tabloları yalnız Türkiye toplamını veriyor (partilerin oyu ve kazandığı üyelik/başkanlık sayısı). İl sonuçları bu tablolarda yok ve çevrim içi bir kaynakta bulunamadı; bu yıllarda harita boyanmaz, değişim ve sürgüde kullanılmaz. 1963 belediye tablolarında parti oylarının toplamı geçerli oydan azdır (kaynakta olduğu gibi, uyarılı).</li>
+          <li><b>1999 ve 2004:</b> YSK Açık Veri'de yok; YSK seçim arşivindeki il, ilçe ve belediye tablolarından (PDF) okundu. Sandık ve mahalle düzeyi yayımlanmamış: harita ilçede durur. İlçeler 2024 sınırlarıyla aynı ildeki aynı adla çizilir; sonradan bölünen il merkezleri (ör. 2012 öncesi "Merkez" ilçeleri) bağlanmaz, il kartında listelenir. Bağımsız adayların oyları kaynakta tek toplamdır. 1999'da Düzce Bolu'ya bağlıydı; 1999'daki DTP (Demokrat Türkiye Partisi) 2009'daki DTP değildir.</li>
+          <li><b>Milletvekili, cumhurbaşkanı, halkoylaması (2010–2023):</b> sandık düzeyi, YSK ilçe toplamlarıyla birebir. Aday ve parti oylarının Türkiye toplamları YSK sandık verisinin toplamıdır; milletvekili seçimlerinde (2018, 2023) yalnız ittifak işaretli oylar dağıtılmadığı için parti toplamları YSK'nın ilan ettiği (ittifak oyları dağıtılmış) parti toplamlarından düşüktür. 2023 CB 2. turda Türkiye'de oy kullanan YSK açık verisinde 54.023.600, ilanda 54.023.601 (kaynaktaki fark). 2010 ve 2011, 2012 büyükşehir yasasından önce olduğu için seçmenlerin yaklaşık %79'u haritaya bağlanabiliyor (sonrası %90). Milletvekili seçiminde il rengi ilin bütün seçim çevrelerinin toplamıdır (çok çevreli illerde il kartında ayrı ayrı). 2011'de BDP destekli adaylar bağımsız girdiği için aday adlarıyla görünür. Cumhurbaşkanı adayı, aday gösteren partinin rengini alır; 2014'teki ortak aday İhsanoğlu ayrı renktir. HDP ve 2023'teki YEŞİL SOL PARTİ ayrı partiler olarak tutulur (değişim hesaplanmaz). Yalnız ittifak işaretlenmiş oylar ayrı satırdır, partilere dağıtılmaz. Yurt dışı ve gümrük oyları yalnız toplam olarak yayımlanır: Türkiye kartında var, haritada yok.</li>
+          <li><b>Milletvekili 2007:</b> YSK sunucusundaki ilçe birleştirme tutanaklarından (sandık satırlı PDF, sayfalardan bağlantısız) okundu. Tutanaklarda muhtarlık kimliği yok: köy/mahalle adları aynı ilçedeki 2009 YSK muhtarlıklarına adla bağlandı (yakın ad ve belde birleşmesi kartta işaretli); bağlanamayan sandıklar il toplamındadır. Türkiye parti toplamları YSK'nın gümrük hariç tablosuyla, il geçerli oyları TÜİK ile karşılaştırıldı; farklar yalnız dosyası sunucuda bulunmayan ilçelerden (Horasan, Çağlayancerit) gelir. Gümrük kapısı oyları dahil değildir.</li>
+          <li><b>Milletvekili 1950–2002:</b> TÜİK "Milletvekili Genel Seçimleri 1923–2011" yayınının il tablolarından; yalnız il düzeyi. 1923–1999'da iller o yılın il düzeniyle çizilir: 1926, 1933, 1936 ve 1939 kanunlarına ve sonraki il kuruluşlarına göre, bugünkü il/ilçe sınırlarından (kaza sınırlarının kendi değişiklikleri hariç, alanlar yaklaşıktır). Bugün il olmayan eski iller (Çatalca, Ergani, Gelibolu, Kozan, Siverek, Şebinkarahisar, Cebelibereket) ayrı alan olarak çizilir; 1939 öncesi Türkiye dışındaki Hatay boştur. 1950–1957'de oy sayıları aday başına ortalamadır, oranlar yayının yüzdeleridir (bazı kaynaklardaki ulusal oranlardan farklı olabilir). 1983 ve sonrasında il oylarına gümrük kapısı oyları dahildir. <b>1923–1946:</b> il bazında oy sonucu yok; harita illerin çıkardığı milletvekili sayısını gösterir ("Milletvekili" görünümü). 1946'da partilere dağılım var (kazanan = milletvekili çoğunluğu, oy değil); 1923–1943'te parti dağılımı yayımlanmamış. Aynı adı taşıyan farklı partiler ayrı adlandırılır (ör. "DEMOKRAT PARTİ (1946)"); renkler siyasi çizgi geleneğidir, partiler birleştirilmez.</li>
+          <li><b>Adaş partiler:</b> aynı kısa adı taşıyan sonraki partiler eski partinin rengini almaz (SHP 2004, AP 2023–2024, DYP 2011–2015, ANAP 2023–2024, 1999'daki DTP).</li>
+          <li><b>Zaman çizgisi:</b> haritanın altında seçili oylama türünün bütün yılları gerçek zaman ölçeğinde. Bir yıla tıklayın ya da ← → tuşlarını kullanın; ▶ yılları eskiden yeniye oynatır (seçtiğiniz görünüm ve parti o yılda varsa korunur; değişim görünümünde kapalıdır). Arka plandaki bantlar verinin düzeyini gösterir (mahalle, ilçe, il).</li>
+          <li><b>Koyu tema:</b> sağ üstteki düğmeyle (ya da işletim sistemi tercihiyle). Parti renkleri iki temada aynıdır: koyu temaya göre yeniden adımlanan renkler komşu illeri ayırt edilemez kıldığı için değiştirilmedi; oran, katılım ve değişim ölçekleri koyu zemine göre ayrıca kurulup doğrulandı.</li>
+          <li><b>Oy payı şeridi:</b> Türkiye kartının başındaki çubuk. Genel oylamalarda yurt içi + yurt dışı toplamı; yerel seçimde her yarış ayrı (büyükşehir başkanlığı ve il genel meclisi toplanmaz). %1,5'in altındaki adaylar/partiler "Diğer" dilimindedir; cumhurbaşkanı ve halkoylamasında kesikli çizgi %50'dir.</li>
+          <li><b>Meclis dağılımı:</b> Türkiye kartındaki yarım daire. 1946–2011: TÜİK yayınındaki sandalyeler (2011'de Diyarbakır'da Hatip Dicle'nin milletvekilliğinin YSK kararıyla düşmesi dahil). 2015–2023: seçim çevresi sonuçlarından d'Hondt ile yeniden hesap (ülke barajı, ittifak kuralları, yurt dışı oylarının çevrelere dağıtımı); her yıl resmî dağılımla birebir aynı, 2011'de il il TÜİK ile de aynı. 1923–1943'te yayın partiye dağılım vermez; yalnız toplam gösterilir. Bir partinin noktalarının ya da lejanttaki adının üstüne gelin ya da dokunun: o parti öne çıkar, ortada sayısı ve payı yazar; yeniden dokununca bırakılır. Tepedeki kesik çizgi çoğunluk sınırıdır.</li>
+          <li><b>İl kartındaki grafik:</b> seçili oylama türünün bütün yıllarında ilin oy payı; yıla tıklayınca harita o yıla geçer. Sınırı değişen yıllarda oran o yılın il alanınındır.</li>
+          <li><b>Nereden başlamalı?</b> İlk ziyarette seçeneklerin altında üç kısayol: bir yer bul (arama), iki yılı karşılaştır (sürgü), zaman içinde izle. Biri kullanılınca ya da kapatılınca bir daha gösterilmez.</li>
+          <li><b>Yıl değişirken renkler</b> kısa bir geçişle değişir: oy oranı ve katılımda doğrudan, kazanan görünümünde nötr gri üzerinden (ara renk başka bir parti kazanmış gibi görünmesin). Sistemde hareket azaltma açıksa geçiş yoktur.</li>
+          <li><b>Değişen yerler:</b> kazanan görünümünde yıl değişince birinci partisi değişen il, ilçe ya da mahallelerin sınırı bir an koyu çizilir (il düzeyinde sayı, yıl özetindeki "N ilde değişti" ile aynıdır). Ana yarışta türü değişen iller sayılmaz. Hareket azaltma açıksa vurgu solmaz, sonraki yıla kadar kalır.</li>
+          <li><b>Oynatma aralığı:</b> zaman şeridindeki "Aralık" ile başlangıç ve bitiş yılı seçilir; oynatma ve izleme yalnız bu yıllarda döner (önceki/sonraki ve eksene tıklama bütün yıllarda serbest). Adresle paylaşılır.</li>
+          <li><b>Zaman içinde izle</b> (zaman çizgisindeki ⛶): harita ekranı kaplar, yıllar sırayla oynar; sol üstte neye bakıldığı, sağ üstte yıl ve tek cümlelik değişim özeti. Boşluk oynatır/duraklatır, ← → yıl değiştirir, Esc kapatır. Kamera sabittir; yakınlaştırıp bir ili izleyebilirsiniz.</li>
+          <li><b>Telefonda sonuç kartı</b> önce birinciyi, ilk üç partiyi ve varsa uyarıları gösterir; bütün partiler, seçmen/katılım ve sayımlar "Tüm sonuçlar" ile açılır (tercih saklanır).</li>
+          <li><b>Haritanın sol üstü</b> neye bakıldığını söyler: seçim ve yarış (yerin adıyla: Nilüfer'e bakarken ana yarışta "Bursa Büyükşehir Belediye Başkanlığı", Nilüfer Belediyesi değil), rengin anlamı ve düzey, seçili yer; varsa tek bir uyarı. Telefonda dokununca tek satıra küçülür.</li>
+          <li><b>Çevrimdışı:</b> başlıktaki ↓ penceresinden bir il kaydedilince o ilin bütün seçimlerdeki sonuçları ve sınırları cihazda saklanır; bağlantı yokken de açılır. Altlık haritası toplu indirilmez (yalnız gezilen yerler). Site ana ekrana uygulama olarak eklenebilir.</li>
+          <li><b>Veri indir</b> (başlıktaki ↓): her seçimin bütün düzeyleri uzun biçimde (birim × yarış × parti), Parquet ve düzey başına CSV; dosyaların SHA-256 özetleri ve sütun açıklamaları pencerede. Değerler sitedekiyle aynıdır. Sınır geometrisi verilmez (TKGM kaynaklı sınırlar için yeniden dağıtım izni teyit edilmedi); birimler harita kimlikleriyle eşleştirilebilir.</li>
+          <li><b>Dayanak satırları:</b> her kartın sonunda üç ayrı bilgi: <b>Oy</b> (sayıların kaynağı), <b>Eşleştirme</b> (sonucun 2024 sınırına nasıl bağlandığı: aynı YSK kimliği, adla ya da bağlanamadı) ve <b>Sınır</b> (çizilen sınırın kaynağı). ✓ doğrudan, ! dikkat, – bilgi. Notlar sekmesinde sonucu veren YSK sorguları (JSON) ya da 2007 tutanakları (PDF), indirme zamanı ve SHA-256 özetiyle; il kartında o yılın eşleştirme sicili (CSV). Sicil resmî bir bölünme/birleşme kaydı değildir.</li>
+          <li><b>Sürgü:</b> "Sürgü" düğmesiyle haritanın solunda başka bir seçim yılı açılır; kamera, yarış ve renk ölçeği iki tarafta aynıdır (alan içi ölçekte eşikler sağdaki yıldan). Sürgüyü sürükleyin, klavyede ← → kullanın ya da yıl etiketine dokunarak o yılı bütün haritada görün. Bir tarafta gri kalan alanın o yıl sonucu yoktur ya da sınırı bugünkü birimle eşleşmemiştir; üzerine gelince nedeni yazar. İki yıldan biri yalnız il ya da ilçe düzeyindeyse ikisi de o düzeyde gösterilir. Seçili parti soldaki yılda yoksa o taraf boyanmaz.</li>
+          <li><b>Değişim</b> yalnızca iki yılda da aynı partinin oyları için hesaplanır. Aynı partinin farklı kısa yazımları (YSK tam parti adıyla doğrulanmış) birleştirilir; farklı partiler (ör. DTP, BDP, HDP, DEM Parti) birleştirilmez; haritadaki ortak renkleri yalnızca görsel gelenektir.</li>
+          <li><b>Sınırlar yaklaşıktır:</b> mahalle sınırı OSM, yoksa TKGM (kadastro). Seçmenlerin %8,9'unun mahallesi çizilemedi; sonuçları tabloda ve listelerde yer alır.</li>
+          <li>Kaynak: YSK Açık Veri Portalı (16.10.2026) · Sınırlar © OpenStreetMap katkıcıları (ODbL), TKGM · Altlık: OpenFreeMap.</li>
+        </ul>
+      </details>
+    </aside>
+  </main>
+
+  <button type="button" class="alt-sonuc" id="altSonuc" hidden></button>
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite" hidden></div>
+
+  <section class="tablewrap card" id="tabloKart">
+    <div class="tablehead">
+      <h3 id="tabloBaslik">Tablo</h3>
+      <input type="search" id="ara" placeholder="Tabloda ara…" aria-label="Tabloda ara">
+      <button type="button" class="liste-git csv" id="csvIndir" title="Görünen tabloyu CSV olarak indir"><span aria-hidden="true">↓</span> CSV indir</button>
+    </div>
+    <p class="tablo-bos" id="tabloBos" role="status" hidden></p>
+    <div class="scroll"><table id="tablo"></table></div>
+  </section>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/pmtiles@4.3.0/dist/pmtiles.js"></script>
+  <script src="js/01-temel.js?v=97"></script>
+  <script src="js/02-hesap.js?v=97"></script>
+  <script src="js/03-harita.js?v=97"></script>
+  <script src="js/04-arama.js?v=97"></script>
+  <script src="js/05-gezinme.js?v=97"></script>
+  <script src="js/06-kartlar.js?v=97"></script>
+  <script src="js/07-dayanak.js?v=97"></script>
+  <script src="js/08-cevrimdisi-indir.js?v=97"></script>
+  <script src="js/09-panel.js?v=97"></script>
+  <script src="js/10-lejant-baglam.js?v=97"></script>
+  <script src="js/11-tablo.js?v=97"></script>
+  <script src="js/12-zaman.js?v=97"></script>
+  <script src="js/13-baslangic-izle.js?v=97"></script>
+  <script src="js/14-baslat.js?v=97"></script>
+</body>
+</html>

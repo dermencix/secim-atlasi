@@ -1,0 +1,5 @@
+# Dosyalar LF; WSL betikleri CRLF ile bozulur
+* text=auto eol=lf
+*.parquet binary
+*.pmtiles binary
+*.png binary

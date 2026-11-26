@@ -1,0 +1,234 @@
+{
+ "aciklama": "1950 sonrası kurulan illerin, kuruluş öncesi bağlı oldukları il (2024 ilçe adlarına göre). Bir ilçenin listede adı yoksa ilin 'varsayilan_onceki' iline aittir. 'dogrulanmadi': kaynakta açıkça geçmeyen, sonradan ilçe olmuş ve kuruluşta o ilin merkez ilçesinin alanında olduğu varsayılan ilçeler. Plakalar 2024 numaralarıdır. İlçelerin kendi sınır değişiklikleri kapsanmaz. kaynak: yalnız araştırmada görülen adresler; olmayanlarda kaynak_notu.",
+ "olaylar": [
+  {
+   "il": 64,
+   "ad": "UŞAK",
+   "tarih": "1953-07-15",
+   "kanun": "6129 sayılı Kanun (RG 15.07.1953)",
+   "varsayilan_onceki": 43,
+   "ilceler": {
+    "EŞME": 45
+   },
+   "kaynak": [
+    "https://usak.bel.tr/modules/icerikler/datafiles/FILE_38CFA5-135388-B39E21-141CC0-3740AC-A9D915.pdf",
+    "https://kureansiklopedi.com/tr/detay/usak-il-2"
+   ]
+  },
+  {
+   "il": 54,
+   "ad": "SAKARYA",
+   "tarih": "1954-06-22",
+   "kanun": "6419 sayılı Kanun",
+   "varsayilan_onceki": 41,
+   "ilceler": {},
+   "dogrulanmadi": [
+    "TARAKLI"
+   ],
+   "kaynak": [
+    "https://en.wikipedia.org/wiki/Sakarya_Province",
+    "https://kureansiklopedi.com/tr/detay/sakarya-il-3"
+   ]
+  },
+  {
+   "il": 50,
+   "ad": "NEVŞEHİR",
+   "tarih": "1954-07-20",
+   "kanun": "6429 sayılı Kanun",
+   "varsayilan_onceki": 51,
+   "ilceler": {
+    "ÜRGÜP": 38,
+    "AVANOS": 40,
+    "HACIBEKTAŞ": 40,
+    "KOZAKLI": 40
+   },
+   "dogrulanmadi": [
+    "DERİNKUYU",
+    "ACIGÖL"
+   ],
+   "kaynak": [
+    "https://egitimsistem.com/hangisi-once-il-oldu-eskisehir-mi-nevsehir-mi-43322h.htm",
+    "https://acikerisim.nevsehir.edu.tr/handle/20.500.11787/526"
+   ]
+  },
+  {
+   "il": 2,
+   "ad": "ADIYAMAN",
+   "tarih": "1954-12-01",
+   "kanun": "6418 sayılı Kanun",
+   "varsayilan_onceki": 44,
+   "ilceler": {},
+   "kaynak": [],
+   "kaynak_notu": "Kaynak adresi doğrulanmadı: tek ilden ayrılma, kanun no ve tarih genel bilgiye dayanır. Atama, TÜİK il tablolarındaki o yılın il listesiyle tutarlılık denetiminden geçer (build_il_tarih.py)."
+  },
+  {
+   "il": 68,
+   "ad": "AKSARAY",
+   "tarih": "1989-06-21",
+   "kanun": "3578 sayılı Kanun (RG 21.06.1989)",
+   "varsayilan_onceki": 51,
+   "ilceler": {},
+   "dogrulanmadi": [
+    "ESKİL",
+    "GÜLAĞAÇ",
+    "SULTANHANI"
+   ],
+   "kaynak": [
+    "https://kureansiklopedi.com/tr/detay/aksaray-2",
+    "https://egitimsistem.com/aksaray-1989da-il-olmadan-once-hangi-ilin-bir-ilcesiydi-75627h.htm"
+   ]
+  },
+  {
+   "il": 69,
+   "ad": "BAYBURT",
+   "tarih": "1989-06-21",
+   "kanun": "3578 sayılı Kanun",
+   "varsayilan_onceki": 29,
+   "ilceler": {},
+   "kaynak": [],
+   "kaynak_notu": "Kaynak adresi doğrulanmadı: tek ilden ayrılma, kanun no ve tarih genel bilgiye dayanır. Atama, TÜİK il tablolarındaki o yılın il listesiyle tutarlılık denetiminden geçer (build_il_tarih.py)."
+  },
+  {
+   "il": 70,
+   "ad": "KARAMAN",
+   "tarih": "1989-06-21",
+   "kanun": "3578 sayılı Kanun",
+   "varsayilan_onceki": 42,
+   "ilceler": {},
+   "kaynak": [],
+   "kaynak_notu": "Kaynak adresi doğrulanmadı: tek ilden ayrılma, kanun no ve tarih genel bilgiye dayanır. Atama, TÜİK il tablolarındaki o yılın il listesiyle tutarlılık denetiminden geçer (build_il_tarih.py)."
+  },
+  {
+   "il": 71,
+   "ad": "KIRIKKALE",
+   "tarih": "1989-06-21",
+   "kanun": "3578 sayılı Kanun",
+   "varsayilan_onceki": 6,
+   "ilceler": {},
+   "kaynak": [],
+   "kaynak_notu": "Kaynak adresi doğrulanmadı: tek ilden ayrılma, kanun no ve tarih genel bilgiye dayanır. Atama, TÜİK il tablolarındaki o yılın il listesiyle tutarlılık denetiminden geçer (build_il_tarih.py)."
+  },
+  {
+   "il": 72,
+   "ad": "BATMAN",
+   "tarih": "1990-05-18",
+   "kanun": "3647 sayılı Kanun (RG 18.05.1990)",
+   "varsayilan_onceki": 56,
+   "ilceler": {
+    "GERCÜŞ": 47,
+    "HASANKEYF": 47
+   },
+   "kaynak": [
+    "https://kureansiklopedi.com/tr/detay/batman-il-5",
+    "https://www.haberturk.com/hasankeyf-nerede-hasankeyf-nereye-bagli-hangi-ilde-ve-nasil-gidilir-htka-3639169"
+   ]
+  },
+  {
+   "il": 73,
+   "ad": "ŞIRNAK",
+   "tarih": "1990-05-18",
+   "kanun": "3647 sayılı Kanun (RG 18.05.1990)",
+   "varsayilan_onceki": 56,
+   "ilceler": {
+    "CİZRE": 47,
+    "İDİL": 47,
+    "SİLOPİ": 47,
+    "BEYTÜŞŞEBAP": 30,
+    "ULUDERE": 30
+   },
+   "kaynak": [
+    "https://webdosya.csb.gov.tr/v2/sirnak/2026/05/IRNAK-5000-RAPOR-N-P-20260522143832.pdf",
+    "https://kureansiklopedi.com/tr/detay/sirnak-il-4"
+   ]
+  },
+  {
+   "il": 74,
+   "ad": "BARTIN",
+   "tarih": "1991-08-28",
+   "kanun": "3760 sayılı Kanun",
+   "varsayilan_onceki": 67,
+   "ilceler": {},
+   "kaynak": [],
+   "kaynak_notu": "Kaynak adresi doğrulanmadı: tek ilden ayrılma, kanun no ve tarih genel bilgiye dayanır. Atama, TÜİK il tablolarındaki o yılın il listesiyle tutarlılık denetiminden geçer (build_il_tarih.py)."
+  },
+  {
+   "il": 75,
+   "ad": "ARDAHAN",
+   "tarih": "1992-05-27",
+   "kanun": "3806 sayılı Kanun",
+   "varsayilan_onceki": 36,
+   "ilceler": {},
+   "kaynak": [],
+   "kaynak_notu": "Kaynak adresi doğrulanmadı: tek ilden ayrılma, kanun no ve tarih genel bilgiye dayanır. Atama, TÜİK il tablolarındaki o yılın il listesiyle tutarlılık denetiminden geçer (build_il_tarih.py)."
+  },
+  {
+   "il": 76,
+   "ad": "IĞDIR",
+   "tarih": "1992-05-27",
+   "kanun": "3806 sayılı Kanun",
+   "varsayilan_onceki": 36,
+   "ilceler": {},
+   "kaynak": [],
+   "kaynak_notu": "Kaynak adresi doğrulanmadı: tek ilden ayrılma, kanun no ve tarih genel bilgiye dayanır. Atama, TÜİK il tablolarındaki o yılın il listesiyle tutarlılık denetiminden geçer (build_il_tarih.py)."
+  },
+  {
+   "il": 77,
+   "ad": "YALOVA",
+   "tarih": "1995-06-06",
+   "kanun": "550 sayılı KHK",
+   "varsayilan_onceki": 34,
+   "ilceler": {},
+   "kaynak": [
+    "https://webdosya.csb.gov.tr/db/yalova/dokumanlar/ocak-2013--8230-5781-20180206112406.pdf",
+    "https://kureansiklopedi.com/tr/detay/yalova-il-7"
+   ]
+  },
+  {
+   "il": 78,
+   "ad": "KARABÜK",
+   "tarih": "1995-06-06",
+   "kanun": "550 sayılı KHK (RG 06.06.1995)",
+   "varsayilan_onceki": 67,
+   "ilceler": {
+    "ESKİPAZAR": 18,
+    "OVACIK": 18
+   },
+   "kaynak": [
+    "https://webdosya.csb.gov.tr/db/karabuk/duyurular/karabuk-ili--8230-72233-20221115153908.pdf",
+    "https://kureansiklopedi.com/tr/detay/karabuk-il-4"
+   ]
+  },
+  {
+   "il": 79,
+   "ad": "KİLİS",
+   "tarih": "1995-06-06",
+   "kanun": "550 sayılı KHK",
+   "varsayilan_onceki": 27,
+   "ilceler": {},
+   "kaynak": [],
+   "kaynak_notu": "Kaynak adresi doğrulanmadı: tek ilden ayrılma, kanun no ve tarih genel bilgiye dayanır. Atama, TÜİK il tablolarındaki o yılın il listesiyle tutarlılık denetiminden geçer (build_il_tarih.py)."
+  },
+  {
+   "il": 80,
+   "ad": "OSMANİYE",
+   "tarih": "1996-10-28",
+   "kanun": "4200 sayılı Kanun (RG 28.10.1996)",
+   "varsayilan_onceki": 1,
+   "ilceler": {},
+   "kaynak": [
+    "https://tbmm.gov.tr/Milletvekili/UyeGenelKurulKonusmalariDetay?eid=110016",
+    "https://en.wikipedia.org/wiki/Osmaniye_Province"
+   ]
+  },
+  {
+   "il": 81,
+   "ad": "DÜZCE",
+   "tarih": "1999-11-09",
+   "kanun": "584 sayılı KHK",
+   "varsayilan_onceki": 14,
+   "ilceler": {},
+   "kaynak": [],
+   "kaynak_notu": "Kaynak adresi doğrulanmadı: tek ilden ayrılma, kanun no ve tarih genel bilgiye dayanır. Atama, TÜİK il tablolarındaki o yılın il listesiyle tutarlılık denetiminden geçer (build_il_tarih.py)."
+  }
+ ]
+}

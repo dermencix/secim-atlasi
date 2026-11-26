@@ -1,0 +1,16 @@
+{
+  "name": "Seçim Atlası",
+  "short_name": "Seçim Atlası",
+  "description": "Türkiye seçim sonuçları 1923'ten bugüne: il, ilçe, belde ve mahalle haritası",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f2ee",
+  "theme_color": "#16151a",
+  "icons": [
+    {"src": "ikon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "ikon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

@@ -1,0 +1,2565 @@
+{
+ "aciklama": "Parti oyları toplamı geçerli oydan farklı olan birimler: kaynaktaki tutarsızlık, düzeltilmez, kartta uyarı. veri_denetim.py: buradaki listeden farklı her birim (yeni ya da kaybolan) hata sayılır.",
+ "birimler": [
+  {
+   "yil": "1984",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "4",
+   "gecerli": 17538677,
+   "toplam": 17528059,
+   "fark": -10618,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "2",
+   "gecerli": 9812089,
+   "toplam": 9809192,
+   "fark": -2897,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "3",
+   "gecerli": 9461127,
+   "toplam": 9456052,
+   "fark": -5075,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "1",
+   "yaris": "s2",
+   "gecerli": 342606,
+   "toplam": 342537,
+   "fark": -69,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "2",
+   "yaris": "s3",
+   "gecerli": 43411,
+   "toplam": 43405,
+   "fark": -6,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "3",
+   "yaris": "s2",
+   "gecerli": 128357,
+   "toplam": 128353,
+   "fark": -4,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "6",
+   "yaris": "s2",
+   "gecerli": 907035,
+   "toplam": 906998,
+   "fark": -37,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "6",
+   "yaris": "s3",
+   "gecerli": 904089,
+   "toplam": 903663,
+   "fark": -426,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "7",
+   "yaris": "ana_sonuc",
+   "gecerli": 333850,
+   "toplam": 333824,
+   "fark": -26,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "7",
+   "yaris": "s2",
+   "gecerli": 163545,
+   "toplam": 163522,
+   "fark": -23,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "7",
+   "yaris": "s3",
+   "gecerli": 163024,
+   "toplam": 162914,
+   "fark": -110,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "8",
+   "yaris": "s2",
+   "gecerli": 22786,
+   "toplam": 22751,
+   "fark": -35,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "8",
+   "yaris": "s3",
+   "gecerli": 22653,
+   "toplam": 22627,
+   "fark": -26,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "9",
+   "yaris": "ana_sonuc",
+   "gecerli": 319123,
+   "toplam": 319190,
+   "fark": 67,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "9",
+   "yaris": "s2",
+   "gecerli": 172900,
+   "toplam": 172555,
+   "fark": -345,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "9",
+   "yaris": "s3",
+   "gecerli": 170649,
+   "toplam": 170134,
+   "fark": -515,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "10",
+   "yaris": "s2",
+   "gecerli": 199577,
+   "toplam": 199400,
+   "fark": -177,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "10",
+   "yaris": "s3",
+   "gecerli": 198892,
+   "toplam": 198861,
+   "fark": -31,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "11",
+   "yaris": "s2",
+   "gecerli": 28776,
+   "toplam": 28786,
+   "fark": 10,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "12",
+   "yaris": "s2",
+   "gecerli": 15484,
+   "toplam": 15494,
+   "fark": 10,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "12",
+   "yaris": "s3",
+   "gecerli": 14995,
+   "toplam": 14968,
+   "fark": -27,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "13",
+   "yaris": "s3",
+   "gecerli": 22627,
+   "toplam": 22474,
+   "fark": -153,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "14",
+   "yaris": "s2",
+   "gecerli": 60646,
+   "toplam": 60644,
+   "fark": -2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "15",
+   "yaris": "s2",
+   "gecerli": 53835,
+   "toplam": 53838,
+   "fark": 3,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "17",
+   "yaris": "s2",
+   "gecerli": 73059,
+   "toplam": 72871,
+   "fark": -188,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "17",
+   "yaris": "s3",
+   "gecerli": 71205,
+   "toplam": 71085,
+   "fark": -120,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "18",
+   "yaris": "s3",
+   "gecerli": 29850,
+   "toplam": 29813,
+   "fark": -37,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "19",
+   "yaris": "ana_sonuc",
+   "gecerli": 223770,
+   "toplam": 223809,
+   "fark": 39,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "20",
+   "yaris": "s2",
+   "gecerli": 147813,
+   "toplam": 147639,
+   "fark": -174,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "20",
+   "yaris": "s3",
+   "gecerli": 147655,
+   "toplam": 147261,
+   "fark": -394,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "21",
+   "yaris": "s2",
+   "gecerli": 87458,
+   "toplam": 87465,
+   "fark": 7,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "22",
+   "yaris": "ana_sonuc",
+   "gecerli": 175184,
+   "toplam": 175183,
+   "fark": -1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "22",
+   "yaris": "s2",
+   "gecerli": 81158,
+   "toplam": 81161,
+   "fark": 3,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "22",
+   "yaris": "s3",
+   "gecerli": 80850,
+   "toplam": 80837,
+   "fark": -13,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "23",
+   "yaris": "s2",
+   "gecerli": 73733,
+   "toplam": 73723,
+   "fark": -10,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "23",
+   "yaris": "s3",
+   "gecerli": 73262,
+   "toplam": 73234,
+   "fark": -28,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "24",
+   "yaris": "s3",
+   "gecerli": 31755,
+   "toplam": 31700,
+   "fark": -55,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "25",
+   "yaris": "ana_sonuc",
+   "gecerli": 249163,
+   "toplam": 238093,
+   "fark": -11070,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "25",
+   "yaris": "s2",
+   "gecerli": 96718,
+   "toplam": 96740,
+   "fark": 22,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "26",
+   "yaris": "s3",
+   "gecerli": 184451,
+   "toplam": 184418,
+   "fark": -33,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "27",
+   "yaris": "s2",
+   "gecerli": 180096,
+   "toplam": 180044,
+   "fark": -52,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "27",
+   "yaris": "s3",
+   "gecerli": 179340,
+   "toplam": 179254,
+   "fark": -86,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "28",
+   "yaris": "ana_sonuc",
+   "gecerli": 176155,
+   "toplam": 176555,
+   "fark": 400,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "28",
+   "yaris": "s2",
+   "gecerli": 55375,
+   "toplam": 55325,
+   "fark": -50,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "29",
+   "yaris": "ana_sonuc",
+   "gecerli": 83456,
+   "toplam": 83458,
+   "fark": 2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "29",
+   "yaris": "s2",
+   "gecerli": 22731,
+   "toplam": 22843,
+   "fark": 112,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "29",
+   "yaris": "s3",
+   "gecerli": 22478,
+   "toplam": 22462,
+   "fark": -16,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "30",
+   "yaris": "s2",
+   "gecerli": 11545,
+   "toplam": 11542,
+   "fark": -3,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "31",
+   "yaris": "s2",
+   "gecerli": 151718,
+   "toplam": 151517,
+   "fark": -201,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "31",
+   "yaris": "s3",
+   "gecerli": 149235,
+   "toplam": 149153,
+   "fark": -82,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "32",
+   "yaris": "s2",
+   "gecerli": 92305,
+   "toplam": 92287,
+   "fark": -18,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "33",
+   "yaris": "s2",
+   "gecerli": 205364,
+   "toplam": 205281,
+   "fark": -83,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "33",
+   "yaris": "s3",
+   "gecerli": 203228,
+   "toplam": 203203,
+   "fark": -25,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "34",
+   "yaris": "s2",
+   "gecerli": 1932167,
+   "toplam": 1932169,
+   "fark": 2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "35",
+   "yaris": "s3",
+   "gecerli": 757746,
+   "toplam": 757745,
+   "fark": -1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "36",
+   "yaris": "s2",
+   "gecerli": 54416,
+   "toplam": 54321,
+   "fark": -95,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "36",
+   "yaris": "s3",
+   "gecerli": 53967,
+   "toplam": 53831,
+   "fark": -136,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "37",
+   "yaris": "s3",
+   "gecerli": 47372,
+   "toplam": 47290,
+   "fark": -82,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "38",
+   "yaris": "s2",
+   "gecerli": 188967,
+   "toplam": 188961,
+   "fark": -6,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "38",
+   "yaris": "s3",
+   "gecerli": 187955,
+   "toplam": 187835,
+   "fark": -120,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "39",
+   "yaris": "s2",
+   "gecerli": 67748,
+   "toplam": 67566,
+   "fark": -182,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "39",
+   "yaris": "s3",
+   "gecerli": 67650,
+   "toplam": 67406,
+   "fark": -244,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "40",
+   "yaris": "s2",
+   "gecerli": 38033,
+   "toplam": 38022,
+   "fark": -11,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "40",
+   "yaris": "s3",
+   "gecerli": 37545,
+   "toplam": 37470,
+   "fark": -75,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "41",
+   "yaris": "s2",
+   "gecerli": 183074,
+   "toplam": 183086,
+   "fark": 12,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "42",
+   "yaris": "ana_sonuc",
+   "gecerli": 594806,
+   "toplam": 594805,
+   "fark": -1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "42",
+   "yaris": "s2",
+   "gecerli": 375958,
+   "toplam": 375671,
+   "fark": -287,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "42",
+   "yaris": "s3",
+   "gecerli": 373516,
+   "toplam": 372882,
+   "fark": -634,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "43",
+   "yaris": "s2",
+   "gecerli": 95238,
+   "toplam": 95233,
+   "fark": -5,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "43",
+   "yaris": "s3",
+   "gecerli": 94954,
+   "toplam": 94956,
+   "fark": 2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "44",
+   "yaris": "s2",
+   "gecerli": 107831,
+   "toplam": 107830,
+   "fark": -1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "45",
+   "yaris": "s3",
+   "gecerli": 253513,
+   "toplam": 253512,
+   "fark": -1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "47",
+   "yaris": "ana_sonuc",
+   "gecerli": 144433,
+   "toplam": 144420,
+   "fark": -13,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "47",
+   "yaris": "s3",
+   "gecerli": 48122,
+   "toplam": 47719,
+   "fark": -403,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "48",
+   "yaris": "s2",
+   "gecerli": 79532,
+   "toplam": 79413,
+   "fark": -119,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "48",
+   "yaris": "s3",
+   "gecerli": 77586,
+   "toplam": 77475,
+   "fark": -111,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "49",
+   "yaris": "s3",
+   "gecerli": 14650,
+   "toplam": 14654,
+   "fark": 4,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "50",
+   "yaris": "ana_sonuc",
+   "gecerli": 97208,
+   "toplam": 97205,
+   "fark": -3,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "50",
+   "yaris": "s2",
+   "gecerli": 57837,
+   "toplam": 57813,
+   "fark": -24,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "50",
+   "yaris": "s3",
+   "gecerli": 57001,
+   "toplam": 56996,
+   "fark": -5,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "51",
+   "yaris": "s3",
+   "gecerli": 95090,
+   "toplam": 95085,
+   "fark": -5,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "52",
+   "yaris": "ana_sonuc",
+   "gecerli": 260522,
+   "toplam": 260508,
+   "fark": -14,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "52",
+   "yaris": "s2",
+   "gecerli": 95990,
+   "toplam": 95985,
+   "fark": -5,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "53",
+   "yaris": "ana_sonuc",
+   "gecerli": 120525,
+   "toplam": 120527,
+   "fark": 2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "53",
+   "yaris": "s3",
+   "gecerli": 45657,
+   "toplam": 45630,
+   "fark": -27,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "54",
+   "yaris": "s2",
+   "gecerli": 126005,
+   "toplam": 125999,
+   "fark": -6,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "54",
+   "yaris": "s3",
+   "gecerli": 125652,
+   "toplam": 125536,
+   "fark": -116,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "56",
+   "yaris": "s2",
+   "gecerli": 47393,
+   "toplam": 47391,
+   "fark": -2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "58",
+   "yaris": "s2",
+   "gecerli": 104255,
+   "toplam": 104258,
+   "fark": 3,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "60",
+   "yaris": "s2",
+   "gecerli": 100708,
+   "toplam": 99832,
+   "fark": -876,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "60",
+   "yaris": "s3",
+   "gecerli": 99994,
+   "toplam": 99064,
+   "fark": -930,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "61",
+   "yaris": "s3",
+   "gecerli": 88389,
+   "toplam": 88392,
+   "fark": 3,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "63",
+   "yaris": "s2",
+   "gecerli": 75657,
+   "toplam": 75666,
+   "fark": 9,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "63",
+   "yaris": "s3",
+   "gecerli": 73284,
+   "toplam": 73275,
+   "fark": -9,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1984",
+   "duzey": "il",
+   "anahtar": "67",
+   "yaris": "s3",
+   "gecerli": 166315,
+   "toplam": 166313,
+   "fark": -2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "4",
+   "gecerli": 22153786,
+   "toplam": 22137227,
+   "fark": -16559,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "2",
+   "gecerli": 13439458,
+   "toplam": 13439467,
+   "fark": 9,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "3",
+   "gecerli": 13241345,
+   "toplam": 13241347,
+   "fark": 2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "6",
+   "yaris": "s3",
+   "gecerli": 1299641,
+   "toplam": 1299651,
+   "fark": 10,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "7",
+   "yaris": "s2",
+   "gecerli": 251587,
+   "toplam": 251597,
+   "fark": 10,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "7",
+   "yaris": "s3",
+   "gecerli": 248602,
+   "toplam": 248596,
+   "fark": -6,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "9",
+   "yaris": "s3",
+   "gecerli": 213194,
+   "toplam": 213193,
+   "fark": -1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "10",
+   "yaris": "ana_sonuc",
+   "gecerli": 514360,
+   "toplam": 505260,
+   "fark": -9100,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "10",
+   "yaris": "s3",
+   "gecerli": 246056,
+   "toplam": 246055,
+   "fark": -1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "26",
+   "yaris": "ana_sonuc",
+   "gecerli": 316352,
+   "toplam": 308897,
+   "fark": -7455,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "27",
+   "yaris": "igm_sonuc",
+   "gecerli": 365023,
+   "toplam": 365025,
+   "fark": 2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "30",
+   "yaris": "ana_sonuc",
+   "gecerli": 61298,
+   "toplam": 61299,
+   "fark": 1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "34",
+   "yaris": "igm_sonuc",
+   "gecerli": 2556066,
+   "toplam": 2556062,
+   "fark": -4,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "38",
+   "yaris": "s2",
+   "gecerli": 243360,
+   "toplam": 243358,
+   "fark": -2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "44",
+   "yaris": "ana_sonuc",
+   "gecerli": 244443,
+   "toplam": 244441,
+   "fark": -2,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "46",
+   "yaris": "ana_sonuc",
+   "gecerli": 304187,
+   "toplam": 304186,
+   "fark": -1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "58",
+   "yaris": "ana_sonuc",
+   "gecerli": 288063,
+   "toplam": 288064,
+   "fark": 1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "58",
+   "yaris": "s2",
+   "gecerli": 134672,
+   "toplam": 134673,
+   "fark": 1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1989",
+   "duzey": "il",
+   "anahtar": "60",
+   "yaris": "ana_sonuc",
+   "gecerli": 290535,
+   "toplam": 290534,
+   "fark": -1,
+   "neden": "YSK arşiv il tablosu (PDF): kaynak toplamı tutarsız; il notlarında."
+  },
+  {
+   "yil": "1999",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "2",
+   "gecerli": 23372675,
+   "toplam": 23372312,
+   "fark": -363,
+   "neden": "YSK arşiv tablosu (PDF): kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "1999",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "6",
+   "gecerli": 10433352,
+   "toplam": 10433451,
+   "fark": 99,
+   "neden": "YSK arşiv tablosu (PDF): kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "1999",
+   "duzey": "il",
+   "anahtar": "1",
+   "yaris": "ana_sonuc",
+   "gecerli": 479558,
+   "toplam": 479657,
+   "fark": 99,
+   "neden": "YSK arşiv tablosu (PDF): kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "1999",
+   "duzey": "il",
+   "anahtar": "25",
+   "yaris": "igm_sonuc",
+   "gecerli": 343099,
+   "toplam": 343098,
+   "fark": -1,
+   "neden": "YSK arşiv tablosu (PDF): kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "1999",
+   "duzey": "ilce",
+   "anahtar": "758",
+   "yaris": "4",
+   "gecerli": 3391,
+   "toplam": 3390,
+   "fark": -1,
+   "neden": "YSK arşiv tablosu (PDF): kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "1999",
+   "duzey": "belde",
+   "anahtar": "61/13/12",
+   "yaris": "2",
+   "gecerli": 4257,
+   "toplam": 4134,
+   "fark": -123,
+   "neden": "YSK arşiv tablosu (PDF): kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "2009",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "2",
+   "gecerli": 32225691,
+   "toplam": 32225872,
+   "fark": 181,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "3",
+   "gecerli": 32077159,
+   "toplam": 32077194,
+   "fark": 35,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "4",
+   "gecerli": 39988590,
+   "toplam": 39988654,
+   "fark": 64,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "il",
+   "anahtar": "20",
+   "yaris": "ana_sonuc",
+   "gecerli": 572680,
+   "toplam": 572744,
+   "fark": 64,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "ilce",
+   "anahtar": "616",
+   "yaris": "2",
+   "gecerli": 373155,
+   "toplam": 373157,
+   "fark": 2,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "ilce",
+   "anahtar": "113",
+   "yaris": "2",
+   "gecerli": 9680,
+   "toplam": 9701,
+   "fark": 21,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "ilce",
+   "anahtar": "169",
+   "yaris": "ana_sonuc",
+   "gecerli": 304477,
+   "toplam": 304541,
+   "fark": 64,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "ilce",
+   "anahtar": "316",
+   "yaris": "2",
+   "gecerli": 335422,
+   "toplam": 335424,
+   "fark": 2,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "ilce",
+   "anahtar": "906",
+   "yaris": "3",
+   "gecerli": 132169,
+   "toplam": 132204,
+   "fark": 35,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "ilce",
+   "anahtar": "999",
+   "yaris": "2",
+   "gecerli": 170158,
+   "toplam": 170200,
+   "fark": 42,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "ilce",
+   "anahtar": "402",
+   "yaris": "2",
+   "gecerli": 191772,
+   "toplam": 191886,
+   "fark": 114,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "mahalle",
+   "anahtar": "6/81297",
+   "yaris": "2",
+   "gecerli": 11886,
+   "toplam": 11888,
+   "fark": 2,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "mahalle",
+   "anahtar": "20/88841",
+   "yaris": "2",
+   "gecerli": 700,
+   "toplam": 721,
+   "fark": 21,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "mahalle",
+   "anahtar": "20/125762",
+   "yaris": "ana",
+   "gecerli": 1606,
+   "toplam": 1670,
+   "fark": 64,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "mahalle",
+   "anahtar": "34/96002",
+   "yaris": "2",
+   "gecerli": 15715,
+   "toplam": 15717,
+   "fark": 2,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "mahalle",
+   "anahtar": "34/96430",
+   "yaris": "3",
+   "gecerli": 7902,
+   "toplam": 7937,
+   "fark": 35,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "mahalle",
+   "anahtar": "41/119528",
+   "yaris": "2",
+   "gecerli": 2607,
+   "toplam": 2649,
+   "fark": 42,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "2009",
+   "duzey": "mahalle",
+   "anahtar": "44/102462",
+   "yaris": "2",
+   "gecerli": 3957,
+   "toplam": 4071,
+   "fark": 114,
+   "neden": "YSK Açık Veri ham yanıtı: tek sandıkta parti oyları toplamı geçerli oydan farklı (7 sandık; data/raw/ysk_2009 ile doğrulandı). Üst birimlere yansır."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "8",
+   "gecerli": 10138035,
+   "toplam": 10141243,
+   "fark": 3208,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "1",
+   "yaris": "ana_sonuc",
+   "gecerli": 246341,
+   "toplam": 246560,
+   "fark": 219,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "3",
+   "yaris": "ana_sonuc",
+   "gecerli": 168199,
+   "toplam": 168068,
+   "fark": -131,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "5",
+   "yaris": "ana_sonuc",
+   "gecerli": 103111,
+   "toplam": 102957,
+   "fark": -154,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "6",
+   "yaris": "ana_sonuc",
+   "gecerli": 468805,
+   "toplam": 467584,
+   "fark": -1221,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "7",
+   "yaris": "ana_sonuc",
+   "gecerli": 148237,
+   "toplam": 148126,
+   "fark": -111,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "14",
+   "yaris": "ana_sonuc",
+   "gecerli": 139234,
+   "toplam": 139321,
+   "fark": 87,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "15",
+   "yaris": "ana_sonuc",
+   "gecerli": 66810,
+   "toplam": 67788,
+   "fark": 978,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "13",
+   "yaris": "ana_sonuc",
+   "gecerli": 37261,
+   "toplam": 37271,
+   "fark": 10,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "20",
+   "yaris": "ana_sonuc",
+   "gecerli": 163750,
+   "toplam": 163615,
+   "fark": -135,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "21",
+   "yaris": "ana_sonuc",
+   "gecerli": 121653,
+   "toplam": 121601,
+   "fark": -52,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "23",
+   "yaris": "ana_sonuc",
+   "gecerli": 84868,
+   "toplam": 85109,
+   "fark": 241,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "26",
+   "yaris": "ana_sonuc",
+   "gecerli": 146251,
+   "toplam": 146506,
+   "fark": 255,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "27",
+   "yaris": "ana_sonuc",
+   "gecerli": 156907,
+   "toplam": 156911,
+   "fark": 4,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "29",
+   "yaris": "ana_sonuc",
+   "gecerli": 86768,
+   "toplam": 86723,
+   "fark": -45,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "28",
+   "yaris": "ana_sonuc",
+   "gecerli": 138227,
+   "toplam": 138470,
+   "fark": 243,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "31",
+   "yaris": "ana_sonuc",
+   "gecerli": 145825,
+   "toplam": 145629,
+   "fark": -196,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "32",
+   "yaris": "ana_sonuc",
+   "gecerli": 90400,
+   "toplam": 90398,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "46",
+   "yaris": "ana_sonuc",
+   "gecerli": 124655,
+   "toplam": 125186,
+   "fark": 531,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "36",
+   "yaris": "ana_sonuc",
+   "gecerli": 174030,
+   "toplam": 175286,
+   "fark": 1256,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "38",
+   "yaris": "ana_sonuc",
+   "gecerli": 174316,
+   "toplam": 174002,
+   "fark": -314,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "39",
+   "yaris": "ana_sonuc",
+   "gecerli": 95902,
+   "toplam": 95892,
+   "fark": -10,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "42",
+   "yaris": "ana_sonuc",
+   "gecerli": 348252,
+   "toplam": 349241,
+   "fark": 989,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "43",
+   "yaris": "ana_sonuc",
+   "gecerli": 146709,
+   "toplam": 146725,
+   "fark": 16,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "44",
+   "yaris": "ana_sonuc",
+   "gecerli": 132800,
+   "toplam": 132624,
+   "fark": -176,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "45",
+   "yaris": "ana_sonuc",
+   "gecerli": 265441,
+   "toplam": 266064,
+   "fark": 623,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "48",
+   "yaris": "ana_sonuc",
+   "gecerli": 120619,
+   "toplam": 120628,
+   "fark": 9,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "51",
+   "yaris": "ana_sonuc",
+   "gecerli": 111497,
+   "toplam": 111447,
+   "fark": -50,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "53",
+   "yaris": "ana_sonuc",
+   "gecerli": 88515,
+   "toplam": 88641,
+   "fark": 126,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "54",
+   "yaris": "ana_sonuc",
+   "gecerli": 133341,
+   "toplam": 133389,
+   "fark": 48,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "55",
+   "yaris": "ana_sonuc",
+   "gecerli": 242694,
+   "toplam": 242675,
+   "fark": -19,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "58",
+   "yaris": "ana_sonuc",
+   "gecerli": 230149,
+   "toplam": 230429,
+   "fark": 280,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "59",
+   "yaris": "ana_sonuc",
+   "gecerli": 108825,
+   "toplam": 108736,
+   "fark": -89,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "60",
+   "yaris": "ana_sonuc",
+   "gecerli": 166383,
+   "toplam": 166598,
+   "fark": 215,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "66",
+   "yaris": "ana_sonuc",
+   "gecerli": 144204,
+   "toplam": 144452,
+   "fark": 248,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "67",
+   "yaris": "ana_sonuc",
+   "gecerli": 218847,
+   "toplam": 219086,
+   "fark": 239,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "17",
+   "yaris": "ana_sonuc",
+   "gecerli": 141097,
+   "toplam": 140696,
+   "fark": -401,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "19",
+   "yaris": "ana_sonuc",
+   "gecerli": 170821,
+   "toplam": 170709,
+   "fark": -112,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "35",
+   "yaris": "ana_sonuc",
+   "gecerli": 439266,
+   "toplam": 439020,
+   "fark": -246,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "33",
+   "yaris": "ana_sonuc",
+   "gecerli": 163196,
+   "toplam": 163843,
+   "fark": 647,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1961",
+   "duzey": "il",
+   "anahtar": "63",
+   "yaris": "ana_sonuc",
+   "gecerli": 120042,
+   "toplam": 120040,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1965",
+   "duzey": "il",
+   "anahtar": "2",
+   "yaris": "ana_sonuc",
+   "gecerli": 70134,
+   "toplam": 70132,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1965",
+   "duzey": "il",
+   "anahtar": "6",
+   "yaris": "ana_sonuc",
+   "gecerli": 470404,
+   "toplam": 470296,
+   "fark": -108,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1965",
+   "duzey": "il",
+   "anahtar": "28",
+   "yaris": "ana_sonuc",
+   "gecerli": 130477,
+   "toplam": 130448,
+   "fark": -29,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1965",
+   "duzey": "il",
+   "anahtar": "42",
+   "yaris": "ana_sonuc",
+   "gecerli": 313126,
+   "toplam": 313127,
+   "fark": 1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1965",
+   "duzey": "il",
+   "anahtar": "44",
+   "yaris": "ana_sonuc",
+   "gecerli": 123636,
+   "toplam": 123591,
+   "fark": -45,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1965",
+   "duzey": "il",
+   "anahtar": "45",
+   "yaris": "ana_sonuc",
+   "gecerli": 246493,
+   "toplam": 246494,
+   "fark": 1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1965",
+   "duzey": "il",
+   "anahtar": "57",
+   "yaris": "ana_sonuc",
+   "gecerli": 77076,
+   "toplam": 77070,
+   "fark": -6,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1965",
+   "duzey": "il",
+   "anahtar": "59",
+   "yaris": "ana_sonuc",
+   "gecerli": 92129,
+   "toplam": 92060,
+   "fark": -69,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1965",
+   "duzey": "il",
+   "anahtar": "61",
+   "yaris": "ana_sonuc",
+   "gecerli": 167886,
+   "toplam": 167881,
+   "fark": -5,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "8",
+   "gecerli": 9086296,
+   "toplam": 9089866,
+   "fark": 3570,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "6",
+   "yaris": "ana_sonuc",
+   "gecerli": 482111,
+   "toplam": 486484,
+   "fark": 4373,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "9",
+   "yaris": "ana_sonuc",
+   "gecerli": 161652,
+   "toplam": 161552,
+   "fark": -100,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "22",
+   "yaris": "ana_sonuc",
+   "gecerli": 85757,
+   "toplam": 85783,
+   "fark": 26,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "28",
+   "yaris": "ana_sonuc",
+   "gecerli": 118609,
+   "toplam": 118249,
+   "fark": -360,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "32",
+   "yaris": "ana_sonuc",
+   "gecerli": 79322,
+   "toplam": 79222,
+   "fark": -100,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "46",
+   "yaris": "ana_sonuc",
+   "gecerli": 119992,
+   "toplam": 120010,
+   "fark": 18,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "39",
+   "yaris": "ana_sonuc",
+   "gecerli": 70882,
+   "toplam": 70884,
+   "fark": 2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "43",
+   "yaris": "ana_sonuc",
+   "gecerli": 118655,
+   "toplam": 118605,
+   "fark": -50,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "51",
+   "yaris": "ana_sonuc",
+   "gecerli": 99072,
+   "toplam": 98917,
+   "fark": -155,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "52",
+   "yaris": "ana_sonuc",
+   "gecerli": 143922,
+   "toplam": 143962,
+   "fark": 40,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "53",
+   "yaris": "ana_sonuc",
+   "gecerli": 85864,
+   "toplam": 85865,
+   "fark": 1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1969",
+   "duzey": "il",
+   "anahtar": "61",
+   "yaris": "ana_sonuc",
+   "gecerli": 161286,
+   "toplam": 161289,
+   "fark": 3,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1973",
+   "duzey": "il",
+   "anahtar": "14",
+   "yaris": "ana_sonuc",
+   "gecerli": 136614,
+   "toplam": 136254,
+   "fark": -360,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1973",
+   "duzey": "il",
+   "anahtar": "21",
+   "yaris": "ana_sonuc",
+   "gecerli": 148667,
+   "toplam": 148677,
+   "fark": 10,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1973",
+   "duzey": "il",
+   "anahtar": "29",
+   "yaris": "ana_sonuc",
+   "gecerli": 78124,
+   "toplam": 78079,
+   "fark": -45,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "3",
+   "yaris": "ana_sonuc",
+   "gecerli": 196760,
+   "toplam": 196658,
+   "fark": -102,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "6",
+   "yaris": "ana_sonuc",
+   "gecerli": 897872,
+   "toplam": 908226,
+   "fark": 10354,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "9",
+   "yaris": "ana_sonuc",
+   "gecerli": 256038,
+   "toplam": 253902,
+   "fark": -2136,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "14",
+   "yaris": "ana_sonuc",
+   "gecerli": 172300,
+   "toplam": 172262,
+   "fark": -38,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "11",
+   "yaris": "ana_sonuc",
+   "gecerli": 59307,
+   "toplam": 59306,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "20",
+   "yaris": "ana_sonuc",
+   "gecerli": 226504,
+   "toplam": 226508,
+   "fark": 4,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "22",
+   "yaris": "ana_sonuc",
+   "gecerli": 138816,
+   "toplam": 138809,
+   "fark": -7,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "25",
+   "yaris": "ana_sonuc",
+   "gecerli": 249591,
+   "toplam": 249596,
+   "fark": 5,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "31",
+   "yaris": "ana_sonuc",
+   "gecerli": 270576,
+   "toplam": 270582,
+   "fark": 6,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "37",
+   "yaris": "ana_sonuc",
+   "gecerli": 172184,
+   "toplam": 166936,
+   "fark": -5248,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "41",
+   "yaris": "ana_sonuc",
+   "gecerli": 187886,
+   "toplam": 187884,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "44",
+   "yaris": "ana_sonuc",
+   "gecerli": 189419,
+   "toplam": 189434,
+   "fark": 15,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "49",
+   "yaris": "ana_sonuc",
+   "gecerli": 84060,
+   "toplam": 84074,
+   "fark": 14,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "62",
+   "yaris": "ana_sonuc",
+   "gecerli": 48222,
+   "toplam": 48141,
+   "fark": -81,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "34",
+   "yaris": "ana_sonuc",
+   "gecerli": 1530966,
+   "toplam": 1531811,
+   "fark": 845,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1977",
+   "duzey": "il",
+   "anahtar": "33",
+   "yaris": "ana_sonuc",
+   "gecerli": 261944,
+   "toplam": 261536,
+   "fark": -408,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1991",
+   "duzey": "il",
+   "anahtar": "24",
+   "yaris": "ana_sonuc",
+   "gecerli": 110339,
+   "toplam": 110338,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "5",
+   "yaris": "ana_sonuc",
+   "gecerli": 194437,
+   "toplam": 194436,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "6",
+   "yaris": "ana_sonuc",
+   "gecerli": 1999131,
+   "toplam": 1999128,
+   "fark": -3,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "9",
+   "yaris": "ana_sonuc",
+   "gecerli": 505768,
+   "toplam": 505766,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "4",
+   "yaris": "ana_sonuc",
+   "gecerli": 143980,
+   "toplam": 143978,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "10",
+   "yaris": "ana_sonuc",
+   "gecerli": 645178,
+   "toplam": 645177,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "11",
+   "yaris": "ana_sonuc",
+   "gecerli": 106144,
+   "toplam": 106145,
+   "fark": 1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "12",
+   "yaris": "ana_sonuc",
+   "gecerli": 82979,
+   "toplam": 82978,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "13",
+   "yaris": "ana_sonuc",
+   "gecerli": 95682,
+   "toplam": 95683,
+   "fark": 1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "22",
+   "yaris": "ana_sonuc",
+   "gecerli": 235534,
+   "toplam": 235532,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "25",
+   "yaris": "ana_sonuc",
+   "gecerli": 338060,
+   "toplam": 338059,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "31",
+   "yaris": "ana_sonuc",
+   "gecerli": 579569,
+   "toplam": 579568,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "32",
+   "yaris": "ana_sonuc",
+   "gecerli": 215169,
+   "toplam": 215167,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "76",
+   "yaris": "ana_sonuc",
+   "gecerli": 61268,
+   "toplam": 61269,
+   "fark": 1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "46",
+   "yaris": "ana_sonuc",
+   "gecerli": 415268,
+   "toplam": 415267,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "70",
+   "yaris": "ana_sonuc",
+   "gecerli": 112031,
+   "toplam": 112029,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "36",
+   "yaris": "ana_sonuc",
+   "gecerli": 123521,
+   "toplam": 123520,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "37",
+   "yaris": "ana_sonuc",
+   "gecerli": 221385,
+   "toplam": 221384,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "71",
+   "yaris": "ana_sonuc",
+   "gecerli": 156097,
+   "toplam": 156096,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "40",
+   "yaris": "ana_sonuc",
+   "gecerli": 130577,
+   "toplam": 130576,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "43",
+   "yaris": "ana_sonuc",
+   "gecerli": 335693,
+   "toplam": 335691,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "48",
+   "yaris": "ana_sonuc",
+   "gecerli": 381175,
+   "toplam": 381174,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "50",
+   "yaris": "ana_sonuc",
+   "gecerli": 152490,
+   "toplam": 152488,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "51",
+   "yaris": "ana_sonuc",
+   "gecerli": 169115,
+   "toplam": 169114,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "54",
+   "yaris": "ana_sonuc",
+   "gecerli": 418885,
+   "toplam": 418882,
+   "fark": -3,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "55",
+   "yaris": "ana_sonuc",
+   "gecerli": 618353,
+   "toplam": 618352,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "58",
+   "yaris": "ana_sonuc",
+   "gecerli": 319945,
+   "toplam": 319944,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "59",
+   "yaris": "ana_sonuc",
+   "gecerli": 319502,
+   "toplam": 319500,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "64",
+   "yaris": "ana_sonuc",
+   "gecerli": 176603,
+   "toplam": 176602,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "66",
+   "yaris": "ana_sonuc",
+   "gecerli": 269813,
+   "toplam": 269812,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "17",
+   "yaris": "ana_sonuc",
+   "gecerli": 281203,
+   "toplam": 281202,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "19",
+   "yaris": "ana_sonuc",
+   "gecerli": 325431,
+   "toplam": 325429,
+   "fark": -2,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "34",
+   "yaris": "ana_sonuc",
+   "gecerli": 4943756,
+   "toplam": 4943755,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "mv1999",
+   "duzey": "il",
+   "anahtar": "63",
+   "yaris": "ana_sonuc",
+   "gecerli": 422185,
+   "toplam": 422184,
+   "fark": -1,
+   "neden": "TÜİK milletvekili genel seçimleri yayını, il tablosu: kaynak toplamı tutarsız."
+  },
+  {
+   "yil": "1963",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "2",
+   "gecerli": 3062423,
+   "toplam": 2986485,
+   "fark": -75938,
+   "neden": "YSK arşivi Kesin Seçim Sonuçları (Türkiye toplamı, tek sayfa PDF): tablodaki parti satırlarının toplamı geçerli oydan az; satır eksik değil (7 satırın hepsi okundu). Kaynakta olduğu gibi, kartta uyarı."
+  },
+  {
+   "yil": "1963",
+   "duzey": "turkiye",
+   "anahtar": "-",
+   "yaris": "3",
+   "gecerli": 2901695,
+   "toplam": 2716396,
+   "fark": -185299,
+   "neden": "YSK arşivi Kesin Seçim Sonuçları (Türkiye toplamı, tek sayfa PDF): tablodaki parti satırlarının toplamı geçerli oydan az; satır eksik değil (7 satırın hepsi okundu). Kaynakta olduğu gibi, kartta uyarı."
+  }
+ ]
+}

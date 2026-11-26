@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sınır Kalitesi · Türkiye</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css?v=5">
+  <style>
+    .iltablo td.sel { cursor: pointer; color: var(--accent); }
+    .zoomnote { position: absolute; top: 12px; left: 12px; background: rgba(252,252,251,.95); border: 1px solid var(--line);
+      border-radius: 8px; padding: 6px 10px; font-size: 12px; color: var(--text-secondary); }
+    .stat { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
+    .stat div { background: var(--surface-0); border-radius: 8px; padding: 8px; }
+    .stat .k { font-size: 11px; color: var(--text-muted); } .stat .v { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .hatch { background: repeating-linear-gradient(45deg, #fcfcfb 0 3px, #b4b2ab 3px 5px); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Sınır Kalitesi</h1>
+      <span class="sub">Türkiye geneli mahalle/köy sınırları · YSK 2024 muhtarlıklarına göre · kontrol sayfası</span>
+    </div>
+    <nav class="controls"><a class="ctl" href="index.html">← Seçim prototipi</a></nav>
+  </header>
+  <main class="layout">
+    <section class="mapwrap">
+      <div id="map" aria-label="Sınır kalitesi haritası"></div>
+      <div class="zoomnote" id="zoomnote">İl renkleri: seçmen ağırlıklı sınır kapsaması. Mahalleler için yakınlaştırın (z8+).</div>
+      <div id="tip" class="tip" hidden></div>
+      <div class="legend" id="legend"></div>
+    </section>
+    <aside class="panel">
+      <section class="card" id="ozet"></section>
+      <section class="card notes">
+        <h3>Kurallar</h3>
+        <ul>
+          <li>Sınır seçimi: <b>OSM</b> (idari mahalle) → yoksa <b>TKGM</b> (kadastro) → yoksa çizilmez. Hiçbir sınır üretilmez veya tahmin edilmez.</li>
+          <li><b>Kadastro riski:</b> ilçede OSM–TKGM medyan örtüşmesi &lt; 0,6 ya da TKGM birim sayısı YSK mahalle sayısının %70'inden az ise, oradaki yalnız-TKGM mahalleler riskli sayılır.</li>
+          <li><b>Çakışma:</b> poligonların %5'ten fazlası örtüşüyorsa işaretlenir. Küçük poligon üstte çizilir; geometri değiştirilmez.</li>
+          <li>Kaynak: OSM © katkıcıları (ODbL, Geofabrik 17.10.2026) · TKGM (16.10.2026) · YSK 2024.</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+  <section class="tablewrap card">
+    <div class="tablehead"><h3>İl bazında kapsama</h3><span class="muted">Satıra tıklayınca ile gider</span></div>
+    <div class="scroll"><table id="iltablo" class="iltablo"></table></div>
+  </section>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/pmtiles@4.3.0/dist/pmtiles.js"></script>
+  <script src="sinir.js?v=2"></script>
+</body>
+</html>

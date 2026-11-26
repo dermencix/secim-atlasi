@@ -1,0 +1,3901 @@
+{
+ "bulunan": {
+  "ADANA": {
+   "ALADAĞ": [
+    "Adana/aladag-P.pdf",
+    "Adana/aladag-B.pdf"
+   ],
+   "CEYHAN": [
+    "Adana/ceyhan-P.pdf",
+    "Adana/ceyhan-B.pdf"
+   ],
+   "FEKE": [
+    "Adana/feke-P.pdf",
+    "Adana/feke-B.pdf"
+   ],
+   "KARATAŞ": [
+    "Adana/karatas-P.pdf",
+    "Adana/karatas-B.pdf"
+   ],
+   "KARAİSALI": [
+    "Adana/karaisali-P.pdf",
+    "Adana/karaisali-B.pdf"
+   ],
+   "KOZAN": [
+    "Adana/kozan-P.pdf",
+    "Adana/kozan-B.pdf"
+   ],
+   "POZANTI": [
+    "Adana/pozanti-P.pdf",
+    "Adana/pozanti-B.pdf"
+   ],
+   "SAİMBEYLİ": [
+    "Adana/saimbeyli-P.pdf",
+    "Adana/saimbeyli-B.pdf"
+   ],
+   "SEYHAN": [
+    "Adana/seyhan1-P.pdf",
+    "Adana/seyhan2-P.pdf",
+    "Adana/seyhan3-P.pdf",
+    "Adana/seyhan4-P.pdf",
+    "Adana/seyhan1-B.pdf",
+    "Adana/seyhan2-B.pdf",
+    "Adana/seyhan3-B.pdf",
+    "Adana/seyhan4-B.pdf"
+   ],
+   "TUFANBEYLİ": [
+    "Adana/tufanbeyli-P.pdf",
+    "Adana/tufanbeyli-B.pdf"
+   ],
+   "YUMURTALIK": [
+    "Adana/yumurtalik-P.pdf",
+    "Adana/yumurtalik-B.pdf"
+   ],
+   "YÜREĞİR": [
+    "Adana/yuregir1-P.pdf",
+    "Adana/yuregir2-P.pdf",
+    "Adana/yuregir1-B.pdf",
+    "Adana/yuregir2-B.pdf"
+   ],
+   "İMAMOĞLU": [
+    "Adana/imamoglu-P.pdf",
+    "Adana/imamoglu-B.pdf"
+   ]
+  },
+  "ADIYAMAN": {
+   "ADIYAMAN MERKEZ": [
+    "Adiyaman/merkez1-P.pdf",
+    "Adiyaman/merkez2-P.pdf",
+    "Adiyaman/merkez1-B.pdf",
+    "Adiyaman/merkez2-B.pdf"
+   ],
+   "BESNİ": [
+    "Adiyaman/besni-P.pdf",
+    "Adiyaman/besni-B.pdf"
+   ],
+   "GERGER": [
+    "Adiyaman/gerger-P.pdf",
+    "Adiyaman/gerger-B.pdf"
+   ],
+   "GÖLBAŞI": [
+    "Adiyaman/golbasi-P.pdf",
+    "Adiyaman/golbasi-B.pdf"
+   ],
+   "KAHTA": [
+    "Adiyaman/kahta-P.pdf",
+    "Adiyaman/kahta-B.pdf"
+   ],
+   "SAMSAT": [
+    "Adiyaman/samsat-P.pdf",
+    "Adiyaman/samsat-B.pdf"
+   ],
+   "SİNCİK": [
+    "Adiyaman/sincik-P.pdf",
+    "Adiyaman/sincik-B.pdf"
+   ],
+   "TUT": [
+    "Adiyaman/tut-P.pdf",
+    "Adiyaman/tut-B.pdf"
+   ],
+   "ÇELİKHAN": [
+    "Adiyaman/celikhan-P.pdf",
+    "Adiyaman/celikhan-B.pdf"
+   ]
+  },
+  "AFYONKARAHİSAR": {
+   "AFYONKARAHİSAR MERKEZ": [
+    "Afyon/merkez-P.pdf",
+    "Afyon/merkez-B.pdf"
+   ],
+   "BAYAT": [
+    "Afyon/bayat-P.pdf",
+    "Afyon/bayat-B.pdf"
+   ],
+   "BAŞMAKÇI": [
+    "Afyon/basmakci-P.pdf",
+    "Afyon/basmakci-B.pdf"
+   ],
+   "BOLVADİN": [
+    "Afyon/bolvadin-P.pdf",
+    "Afyon/bolvadin-B.pdf"
+   ],
+   "DAZKIRI": [
+    "Afyon/dazkiri-P.pdf",
+    "Afyon/dazkiri-B.pdf"
+   ],
+   "DİNAR": [
+    "Afyon/dinar-P.pdf",
+    "Afyon/dinar-B.pdf"
+   ],
+   "EMİRDAĞ": [
+    "Afyon/emirdag-P.pdf",
+    "Afyon/emirdag-B.pdf"
+   ],
+   "EVCİLER": [
+    "Afyon/evciler-P.pdf",
+    "Afyon/evciler-B.pdf"
+   ],
+   "HOCALAR": [
+    "Afyon/hocalar-P.pdf",
+    "Afyon/hocalar-B.pdf"
+   ],
+   "KIZILÖREN": [
+    "Afyon/kiziloren-P.pdf",
+    "Afyon/kiziloren-B.pdf"
+   ],
+   "SANDIKLI": [
+    "Afyon/sandikli-P.pdf",
+    "Afyon/sandikli-B.pdf"
+   ],
+   "SULTANDAĞI": [
+    "Afyon/sultandagi-P.pdf",
+    "Afyon/sultandagi-B.pdf"
+   ],
+   "SİNANPAŞA": [
+    "Afyon/sinanpasa-P.pdf",
+    "Afyon/sinanpasa-B.pdf"
+   ],
+   "ÇAY": [
+    "Afyon/cay-P.pdf",
+    "Afyon/cay-B.pdf"
+   ],
+   "ÇOBANLAR": [
+    "Afyon/cobanlar-P.pdf",
+    "Afyon/cobanlar-B.pdf"
+   ],
+   "İHSANİYE": [
+    "Afyon/ihsaniye-P.pdf",
+    "Afyon/ihsaniye-B.pdf"
+   ],
+   "İSCEHİSAR": [
+    "Afyon/iscehisar-P.pdf",
+    "Afyon/iscehisar-B.pdf"
+   ],
+   "ŞUHUT": [
+    "Afyon/suhut-P.pdf",
+    "Afyon/suhut-B.pdf"
+   ]
+  },
+  "AĞRI": {
+   "AĞRI MERKEZ": [
+    "Agri/merkez.pdf"
+   ],
+   "DOĞUBAYAZIT": [
+    "Agri/dogubeyazit.pdf"
+   ],
+   "DİYADİN": [
+    "Agri/diyadin.pdf"
+   ],
+   "ELEŞKİRT": [
+    "Agri/eleskirt.pdf"
+   ],
+   "HAMUR": [
+    "Agri/hamur.pdf"
+   ],
+   "PATNOS": [
+    "Agri/patnos.pdf"
+   ],
+   "TAŞLIÇAY": [
+    "Agri/taslicay.pdf"
+   ],
+   "TUTAK": [
+    "Agri/tutak.pdf"
+   ]
+  },
+  "AMASYA": {
+   "AMASYA MERKEZ": [
+    "Amasya/merkez.pdf"
+   ],
+   "GÖYNÜCEK": [
+    "Amasya/goynucek.pdf"
+   ],
+   "GÜMÜŞHACIKÖY": [
+    "Amasya/gumushacikoy.pdf"
+   ],
+   "HAMAMÖZÜ": [
+    "Amasya/hamamozu.pdf"
+   ],
+   "MERZİFON": [
+    "Amasya/merzifon.pdf"
+   ],
+   "SULUOVA": [
+    "Amasya/suluova.pdf"
+   ],
+   "TAŞOVA": [
+    "Amasya/tasova.pdf"
+   ]
+  },
+  "ANKARA": {
+   "AKYURT": [
+    "Ankara/akyurt-P.pdf",
+    "Ankara/akyurt-B.pdf"
+   ],
+   "ALTINDAĞ": [
+    "Ankara/altindag1-P.pdf",
+    "Ankara/altindag2-P.pdf",
+    "Ankara/altindag3-P.pdf",
+    "Ankara/altindag1-B.pdf",
+    "Ankara/altindag2-B.pdf",
+    "Ankara/altindag3-B.pdf"
+   ],
+   "AYAŞ": [
+    "Ankara/ayas-P.pdf",
+    "Ankara/ayas-B.pdf"
+   ],
+   "BALA": [
+    "Ankara/bala-P.pdf",
+    "Ankara/bala-B.pdf"
+   ],
+   "BEYPAZARI": [
+    "Ankara/beypazari-P.pdf",
+    "Ankara/beypazari-B.pdf"
+   ],
+   "ELMADAĞ": [
+    "Ankara/elmadag-P.pdf",
+    "Ankara/elmadag-B.pdf"
+   ],
+   "ETİMESGUT": [
+    "Ankara/etimesgut-P.pdf",
+    "Ankara/etimesgut-B.pdf"
+   ],
+   "EVREN": [
+    "Ankara/evren-P.pdf",
+    "Ankara/evren-B.pdf"
+   ],
+   "GÖLBAŞI": [
+    "Ankara/golbasi-P.pdf",
+    "Ankara/golbasi-B.pdf"
+   ],
+   "GÜDÜL": [
+    "Ankara/gudul-P.pdf",
+    "Ankara/gudul-B.pdf"
+   ],
+   "HAYMANA": [
+    "Ankara/haymana-P.pdf",
+    "Ankara/haymana-B.pdf"
+   ],
+   "KAHRAMANKAZAN": [
+    "Ankara/kazan-P.pdf",
+    "Ankara/kazan-B.pdf"
+   ],
+   "KALECİK": [
+    "Ankara/kalecik-P.pdf",
+    "Ankara/kalecik-B.pdf"
+   ],
+   "KEÇİÖREN": [
+    "Ankara/kecioren1-P.pdf",
+    "Ankara/kecioren2-P.pdf",
+    "Ankara/kecioren3-P.pdf",
+    "Ankara/kecioren1-B.pdf",
+    "Ankara/kecioren2-B.pdf",
+    "Ankara/kecioren3-B.pdf"
+   ],
+   "KIZILCAHAMAM": [
+    "Ankara/kizilcahamam-P.pdf",
+    "Ankara/kizilcahamam-B.pdf"
+   ],
+   "MAMAK": [
+    "Ankara/mamak1-P.pdf",
+    "Ankara/mamak2-P.pdf",
+    "Ankara/mamak3-P.pdf",
+    "Ankara/mamak1-B.pdf",
+    "Ankara/mamak2-B.pdf",
+    "Ankara/mamak3-B.pdf"
+   ],
+   "NALLIHAN": [
+    "Ankara/nallihan-P.pdf",
+    "Ankara/nallihan-B.pdf"
+   ],
+   "POLATLI": [
+    "Ankara/polatli-P.pdf",
+    "Ankara/polatli-B.pdf"
+   ],
+   "SİNCAN": [
+    "Ankara/sincan1-P.pdf",
+    "Ankara/sincan2-P.pdf",
+    "Ankara/sincan1-B.pdf",
+    "Ankara/sincan2-B.pdf"
+   ],
+   "YENİMAHALLE": [
+    "Ankara/yenimahalle1-P.pdf",
+    "Ankara/yenimahalle2-P.pdf",
+    "Ankara/yenimahalle3-P.pdf",
+    "Ankara/yenimahalle1-B.pdf",
+    "Ankara/yenimahalle2-B.pdf",
+    "Ankara/yenimahalle3-B.pdf"
+   ],
+   "ÇAMLIDERE": [
+    "Ankara/camlidere-P.pdf",
+    "Ankara/camlidere-B.pdf"
+   ],
+   "ÇANKAYA": [
+    "Ankara/cankaya1-P.pdf",
+    "Ankara/cankaya2-P.pdf",
+    "Ankara/cankaya3-P.pdf",
+    "Ankara/cankaya4-P.pdf",
+    "Ankara/cankaya1-B.pdf",
+    "Ankara/cankaya2-B.pdf",
+    "Ankara/cankaya3-B.pdf",
+    "Ankara/cankaya4-B.pdf"
+   ],
+   "ÇUBUK": [
+    "Ankara/cubuk-P.pdf",
+    "Ankara/cubuk-B.pdf"
+   ],
+   "ŞEREFLİKOÇHİSAR": [
+    "Ankara/sereflikochisar-P.pdf",
+    "Ankara/sereflikochisar-B.pdf"
+   ]
+  },
+  "ANTALYA": {
+   "AKSEKİ": [
+    "Antalya/akseki-P.pdf",
+    "Antalya/akseki-B.pdf"
+   ],
+   "ALANYA": [
+    "Antalya/alanya1-P.pdf",
+    "Antalya/alanya2-P.pdf",
+    "Antalya/alanya1-B.pdf",
+    "Antalya/alanya2-B.pdf"
+   ],
+   "DEMRE": [
+    "Antalya/kale-P.pdf",
+    "Antalya/kale-B.pdf"
+   ],
+   "ELMALI": [
+    "Antalya/elmali-P.pdf",
+    "Antalya/elmali-B.pdf"
+   ],
+   "FİNİKE": [
+    "Antalya/finike-P.pdf",
+    "Antalya/finike-B.pdf"
+   ],
+   "GAZİPAŞA": [
+    "Antalya/gazipasa-P.pdf",
+    "Antalya/gazipasa-B.pdf"
+   ],
+   "GÜNDOĞMUŞ": [
+    "Antalya/gundogmus-P.pdf",
+    "Antalya/gundogmus-B.pdf"
+   ],
+   "KAŞ": [
+    "Antalya/kas-P.pdf",
+    "Antalya/kas-B.pdf"
+   ],
+   "KEMER": [
+    "Antalya/kemer-P.pdf",
+    "Antalya/kemer-B.pdf"
+   ],
+   "KORKUTELİ": [
+    "Antalya/korkuteli-P.pdf",
+    "Antalya/korkuteli-B.pdf"
+   ],
+   "KUMLUCA": [
+    "Antalya/kumluca-P.pdf",
+    "Antalya/kumluca-B.pdf"
+   ],
+   "MANAVGAT": [
+    "Antalya/manavgat-P.pdf",
+    "Antalya/manavgat-B.pdf"
+   ],
+   "SERİK": [
+    "Antalya/serik-P.pdf",
+    "Antalya/serik-B.pdf"
+   ],
+   "İBRADI": [
+    "Antalya/ibradi-P.pdf",
+    "Antalya/ibradi-B.pdf"
+   ],
+   "MERKEZ": [
+    "Antalya/merkez1-P.pdf",
+    "Antalya/merkez2-P.pdf",
+    "Antalya/merkez3-P.pdf",
+    "Antalya/merkez4-P.pdf",
+    "Antalya/merkez1-B.pdf",
+    "Antalya/merkez2-B.pdf",
+    "Antalya/merkez3-B.pdf",
+    "Antalya/merkez4-B.pdf"
+   ]
+  },
+  "ARTVİN": {
+   "ARDANUÇ": [
+    "Artvin/ardanuc.pdf"
+   ],
+   "ARHAVİ": [
+    "Artvin/arhavi.pdf"
+   ],
+   "ARTVİN MERKEZ": [
+    "Artvin/merkez.pdf"
+   ],
+   "BORÇKA": [
+    "Artvin/borcka.pdf"
+   ],
+   "HOPA": [
+    "Artvin/hopa.pdf"
+   ],
+   "MURGUL": [
+    "Artvin/murgul.pdf"
+   ],
+   "YUSUFELİ": [
+    "Artvin/yusufeli.pdf"
+   ],
+   "ŞAVŞAT": [
+    "Artvin/savsat.pdf"
+   ]
+  },
+  "AYDIN": {
+   "AYDIN MERKEZ": [
+    "Aydin/merkez-P.pdf",
+    "Aydin/merkez-B.pdf"
+   ],
+   "BOZDOĞAN": [
+    "Aydin/bozdogan-P.pdf",
+    "Aydin/bozdogan-B.pdf"
+   ],
+   "BUHARKENT": [
+    "Aydin/buharkent-P.pdf",
+    "Aydin/buharkent-B.pdf"
+   ],
+   "DİDİM": [
+    "Aydin/didim-P.pdf",
+    "Aydin/didim-B.pdf"
+   ],
+   "GERMENCİK": [
+    "Aydin/germencik-P.pdf",
+    "Aydin/germencik-B.pdf"
+   ],
+   "KARACASU": [
+    "Aydin/karacasu-P.pdf",
+    "Aydin/karacasu-B.pdf"
+   ],
+   "KARPUZLU": [
+    "Aydin/karpuzlu-P.pdf",
+    "Aydin/karpuzlu-B.pdf"
+   ],
+   "KOÇARLI": [
+    "Aydin/kocarli-P.pdf",
+    "Aydin/kocarli-B.pdf"
+   ],
+   "KUYUCAK": [
+    "Aydin/kuyucak-P.pdf",
+    "Aydin/kuyucak-B.pdf"
+   ],
+   "KUŞADASI": [
+    "Aydin/kusadasi-P.pdf",
+    "Aydin/kusadasi-B.pdf"
+   ],
+   "KÖŞK": [
+    "Aydin/kosk-P.pdf",
+    "Aydin/kosk-B.pdf"
+   ],
+   "NAZİLLİ": [
+    "Aydin/nazilli-P.pdf",
+    "Aydin/nazilli-B.pdf"
+   ],
+   "SULTANHİSAR": [
+    "Aydin/sultanhisar-P.pdf",
+    "Aydin/sultanhisar-B.pdf"
+   ],
+   "SÖKE": [
+    "Aydin/soke-P.pdf",
+    "Aydin/soke-B.pdf"
+   ],
+   "YENİPAZAR": [
+    "Aydin/yenipazar-P.pdf",
+    "Aydin/yenipazar-B.pdf"
+   ],
+   "ÇİNE": [
+    "Aydin/cine-P.pdf",
+    "Aydin/cine-B.pdf"
+   ],
+   "İNCİRLİOVA": [
+    "Aydin/incirliova-P.pdf",
+    "Aydin/incirliova-B.pdf"
+   ]
+  },
+  "BALIKESİR": {
+   "AYVALIK": [
+    "Balikesir/ayvalik-P.pdf",
+    "Balikesir/ayvalik-B.pdf"
+   ],
+   "BALIKESİR MERKEZ": [
+    "Balikesir/merkez1-P.pdf",
+    "Balikesir/merkez2-P.pdf",
+    "Balikesir/merkez1-B.pdf",
+    "Balikesir/merkez2-B.pdf"
+   ],
+   "BALYA": [
+    "Balikesir/balya-P.pdf",
+    "Balikesir/balya-B.pdf"
+   ],
+   "BANDIRMA": [
+    "Balikesir/bandirma-P.pdf",
+    "Balikesir/bandirma-B.pdf"
+   ],
+   "BURHANİYE": [
+    "Balikesir/burhaniye-P.pdf",
+    "Balikesir/burhaniye-B.pdf"
+   ],
+   "BİGADİÇ": [
+    "Balikesir/bigadic-P.pdf",
+    "Balikesir/bigadic-B.pdf"
+   ],
+   "DURSUNBEY": [
+    "Balikesir/dursunbey-P.pdf",
+    "Balikesir/dursunbey-B.pdf"
+   ],
+   "EDREMİT": [
+    "Balikesir/edremit-P.pdf",
+    "Balikesir/edremit-B.pdf"
+   ],
+   "ERDEK": [
+    "Balikesir/erdek-P.pdf",
+    "Balikesir/erdek-B.pdf"
+   ],
+   "GÖMEÇ": [
+    "Balikesir/gomec-P.pdf",
+    "Balikesir/gomec-B.pdf"
+   ],
+   "GÖNEN": [
+    "Balikesir/gonen-P.pdf",
+    "Balikesir/gonen-B.pdf"
+   ],
+   "HAVRAN": [
+    "Balikesir/havran-P.pdf",
+    "Balikesir/havran-B.pdf"
+   ],
+   "KEPSUT": [
+    "Balikesir/kepsut-P.pdf",
+    "Balikesir/kepsut-B.pdf"
+   ],
+   "MANYAS": [
+    "Balikesir/manyas-P.pdf",
+    "Balikesir/manyas-B.pdf"
+   ],
+   "MARMARA": [
+    "Balikesir/marmara-P.pdf",
+    "Balikesir/marmara-B.pdf"
+   ],
+   "SAVAŞTEPE": [
+    "Balikesir/savastepe-P.pdf",
+    "Balikesir/savastepe-B.pdf"
+   ],
+   "SINDIRGI": [
+    "Balikesir/sindirgi-P.pdf",
+    "Balikesir/sindirgi-B.pdf"
+   ],
+   "SUSURLUK": [
+    "Balikesir/susurluk-P.pdf",
+    "Balikesir/susurluk-B.pdf"
+   ],
+   "İVRİNDİ": [
+    "Balikesir/ivrindi-P.pdf",
+    "Balikesir/ivrindi-B.pdf"
+   ]
+  },
+  "BİLECİK": {
+   "BOZÜYÜK": [
+    "Bilecik/bozuyuk.pdf"
+   ],
+   "BİLECİK MERKEZ": [
+    "Bilecik/merkez.pdf"
+   ],
+   "GÖLPAZARI": [
+    "Bilecik/golpazari.pdf"
+   ],
+   "OSMANELİ": [
+    "Bilecik/osmaneli.pdf"
+   ],
+   "PAZARYERİ": [
+    "Bilecik/pazaryeri.pdf"
+   ],
+   "SÖĞÜT": [
+    "Bilecik/sogut.pdf"
+   ],
+   "YENİPAZAR": [
+    "Bilecik/yenipazar.pdf"
+   ],
+   "İNHİSAR": [
+    "Bilecik/inhisar.pdf"
+   ]
+  },
+  "BİNGÖL": {
+   "ADAKLI": [
+    "Bingol/adakli.pdf"
+   ],
+   "BİNGÖL MERKEZ": [
+    "Bingol/merkez.pdf"
+   ],
+   "GENÇ": [
+    "Bingol/genc.pdf"
+   ],
+   "KARLIOVA": [
+    "Bingol/karliova.pdf"
+   ],
+   "KİĞI": [
+    "Bingol/kigi.pdf"
+   ],
+   "SOLHAN": [
+    "Bingol/solhan.pdf"
+   ],
+   "YAYLADERE": [
+    "Bingol/yayladere.pdf"
+   ],
+   "YEDİSU": [
+    "Bingol/yedisu.pdf"
+   ]
+  },
+  "BİTLİS": {
+   "ADİLCEVAZ": [
+    "Bitlis/adilcevaz-P.pdf",
+    "Bitlis/adilcevaz-B.pdf"
+   ],
+   "AHLAT": [
+    "Bitlis/ahlat-P.pdf",
+    "Bitlis/ahlat-B.pdf"
+   ],
+   "BİTLİS MERKEZ": [
+    "Bitlis/merkez-P.pdf",
+    "Bitlis/merkez-B.pdf"
+   ],
+   "GÜROYMAK": [
+    "Bitlis/guroymak-P.pdf",
+    "Bitlis/guroymak-B.pdf"
+   ],
+   "HİZAN": [
+    "Bitlis/hizan-P.pdf",
+    "Bitlis/hizan-B.pdf"
+   ],
+   "MUTKİ": [
+    "Bitlis/mutki-P.pdf",
+    "Bitlis/mutki-B.pdf"
+   ],
+   "TATVAN": [
+    "Bitlis/tatvan-P.pdf",
+    "Bitlis/tatvan-B.pdf"
+   ]
+  },
+  "BOLU": {
+   "BOLU MERKEZ": [
+    "Bolu/merkez.pdf"
+   ],
+   "DÖRTDİVAN": [
+    "Bolu/dortdivan.pdf"
+   ],
+   "GEREDE": [
+    "Bolu/gerede.pdf"
+   ],
+   "GÖYNÜK": [
+    "Bolu/goynuk.pdf"
+   ],
+   "KIBRISCIK": [
+    "Bolu/kibriscik.pdf"
+   ],
+   "MENGEN": [
+    "Bolu/mengen.pdf"
+   ],
+   "MUDURNU": [
+    "Bolu/mudurnu.pdf"
+   ],
+   "SEBEN": [
+    "Bolu/seben.pdf"
+   ],
+   "YENİÇAĞA": [
+    "Bolu/yenicaga.pdf"
+   ]
+  },
+  "BURDUR": {
+   "ALTINYAYLA": [
+    "Burdur/altinyayla.pdf"
+   ],
+   "AĞLASUN": [
+    "Burdur/aglasun.pdf"
+   ],
+   "BUCAK": [
+    "Burdur/bucak.pdf"
+   ],
+   "BURDUR MERKEZ": [
+    "Burdur/merkez.pdf"
+   ],
+   "GÖLHİSAR": [
+    "Burdur/golhisar.pdf"
+   ],
+   "KARAMANLI": [
+    "Burdur/karamanli.pdf"
+   ],
+   "KEMER": [
+    "Burdur/kemer.pdf"
+   ],
+   "TEFENNİ": [
+    "Burdur/tefenni.pdf"
+   ],
+   "YEŞİLOVA": [
+    "Burdur/yesilova.pdf"
+   ],
+   "ÇAVDIR": [
+    "Burdur/cavdir.pdf"
+   ],
+   "ÇELTİKÇİ": [
+    "Burdur/celtikci.pdf"
+   ]
+  },
+  "BURSA": {
+   "BÜYÜKORHAN": [
+    "Bursa/buyukorhan-P.pdf",
+    "Bursa/buyukorhan-B.pdf"
+   ],
+   "GEMLİK": [
+    "Bursa/gemlik-P.pdf",
+    "Bursa/gemlik-B.pdf"
+   ],
+   "GÜRSU": [
+    "Bursa/gursu-P.pdf",
+    "Bursa/gursu-B.pdf"
+   ],
+   "HARMANCIK": [
+    "Bursa/harmancik-P.pdf",
+    "Bursa/harmancik-B.pdf"
+   ],
+   "KARACABEY": [
+    "Bursa/karacabey-P.pdf",
+    "Bursa/karacabey-B.pdf"
+   ],
+   "KELES": [
+    "Bursa/keles-P.pdf",
+    "Bursa/keles-B.pdf"
+   ],
+   "KESTEL": [
+    "Bursa/kestel-P.pdf",
+    "Bursa/kestel-B.pdf"
+   ],
+   "MUDANYA": [
+    "Bursa/mudanya-P.pdf",
+    "Bursa/mudanya-B.pdf"
+   ],
+   "MUSTAFAKEMALPAŞA": [
+    "Bursa/mustafakemalpasa-P.pdf",
+    "Bursa/mustafakemalpasa-B.pdf"
+   ],
+   "NİLÜFER": [
+    "Bursa/nilufer-P.pdf",
+    "Bursa/nilufer-B.pdf"
+   ],
+   "ORHANELİ": [
+    "Bursa/orhaneli-P.pdf",
+    "Bursa/orhaneli-B.pdf"
+   ],
+   "ORHANGAZİ": [
+    "Bursa/orhangazi-P.pdf",
+    "Bursa/orhangazi-B.pdf"
+   ],
+   "OSMANGAZİ": [
+    "Bursa/osmangazi1-P.pdf",
+    "Bursa/osmangazi2-P.pdf",
+    "Bursa/osmangazi3-P.pdf",
+    "Bursa/osmangazi1-B.pdf",
+    "Bursa/osmangazi2-B.pdf",
+    "Bursa/osmangazi3-B.pdf"
+   ],
+   "YENİŞEHİR": [
+    "Bursa/yenisehir-P.pdf",
+    "Bursa/yenisehir-B.pdf"
+   ],
+   "YILDIRIM": [
+    "Bursa/yildirim1-P.pdf",
+    "Bursa/yildirim2-P.pdf",
+    "Bursa/yildirim3-P.pdf",
+    "Bursa/yildirim1-B.pdf",
+    "Bursa/yildirim2-B.pdf",
+    "Bursa/yildirim3-B.pdf"
+   ],
+   "İNEGÖL": [
+    "Bursa/inegol-P.pdf",
+    "Bursa/inegol-B.pdf"
+   ],
+   "İZNİK": [
+    "Bursa/iznik-P.pdf",
+    "Bursa/iznik-B.pdf"
+   ]
+  },
+  "ÇANAKKALE": {
+   "AYVACIK": [
+    "Canakkale/ayvacik.pdf"
+   ],
+   "BAYRAMİÇ": [
+    "Canakkale/bayramic.pdf"
+   ],
+   "BOZCAADA": [
+    "Canakkale/bozcaada.pdf"
+   ],
+   "BİGA": [
+    "Canakkale/biga.pdf"
+   ],
+   "ECEABAT": [
+    "Canakkale/eceabat.pdf"
+   ],
+   "EZİNE": [
+    "Canakkale/ezine.pdf"
+   ],
+   "GELİBOLU": [
+    "Canakkale/gelibolu.pdf"
+   ],
+   "GÖKÇEADA": [
+    "Canakkale/gokceada.pdf"
+   ],
+   "LAPSEKİ": [
+    "Canakkale/lapseki.pdf"
+   ],
+   "YENİCE": [
+    "Canakkale/yenice.pdf"
+   ],
+   "ÇAN": [
+    "Canakkale/can.pdf"
+   ],
+   "ÇANAKKALE MERKEZ": [
+    "Canakkale/merkez.pdf"
+   ]
+  },
+  "ÇANKIRI": {
+   "ATKARACALAR": [
+    "Cankiri/atkaracalar.pdf"
+   ],
+   "BAYRAMÖREN": [
+    "Cankiri/bayramoren.pdf"
+   ],
+   "ELDİVAN": [
+    "Cankiri/eldivan.pdf"
+   ],
+   "ILGAZ": [
+    "Cankiri/ilgaz.pdf"
+   ],
+   "KIZILIRMAK": [
+    "Cankiri/kizilirmak.pdf"
+   ],
+   "KORGUN": [
+    "Cankiri/korgun.pdf"
+   ],
+   "KURŞUNLU": [
+    "Cankiri/kursunlu.pdf"
+   ],
+   "ORTA": [
+    "Cankiri/orta.pdf"
+   ],
+   "YAPRAKLI": [
+    "Cankiri/yaprakli.pdf"
+   ],
+   "ÇANKIRI MERKEZ": [
+    "Cankiri/merkez.pdf"
+   ],
+   "ÇERKEŞ": [
+    "Cankiri/cerkes.pdf"
+   ],
+   "ŞABANÖZÜ": [
+    "Cankiri/sabanozu.pdf"
+   ]
+  },
+  "ÇORUM": {
+   "ALACA": [
+    "Corum/alaca.pdf"
+   ],
+   "BAYAT": [
+    "Corum/bayat.pdf"
+   ],
+   "BOĞAZKALE": [
+    "Corum/bogazkale.pdf"
+   ],
+   "DODURGA": [
+    "Corum/dodurga.pdf"
+   ],
+   "KARGI": [
+    "Corum/kargi.pdf"
+   ],
+   "LAÇİN": [
+    "Corum/lacin.pdf"
+   ],
+   "MECİTÖZÜ": [
+    "Corum/mecitozu.pdf"
+   ],
+   "ORTAKÖY": [
+    "Corum/ortakoy.pdf"
+   ],
+   "OSMANCIK": [
+    "Corum/osmancik.pdf"
+   ],
+   "OĞUZLAR": [
+    "Corum/oguzlar.pdf"
+   ],
+   "SUNGURLU": [
+    "Corum/sungurlu.pdf"
+   ],
+   "UĞURLUDAĞ": [
+    "Corum/ugurludag.pdf"
+   ],
+   "ÇORUM MERKEZ": [
+    "Corum/merkez.pdf"
+   ],
+   "İSKİLİP": [
+    "Corum/iskilip.pdf"
+   ]
+  },
+  "DENİZLİ": {
+   "ACIPAYAM": [
+    "Denizli/acipayam-P.pdf",
+    "Denizli/acipayam-B.pdf"
+   ],
+   "BABADAĞ": [
+    "Denizli/babadag-P.pdf",
+    "Denizli/babadag-B.pdf"
+   ],
+   "BAKLAN": [
+    "Denizli/baklan-P.pdf",
+    "Denizli/baklan-B.pdf"
+   ],
+   "BEKİLLİ": [
+    "Denizli/bekilli-P.pdf",
+    "Denizli/bekilli-B.pdf"
+   ],
+   "BEYAĞAÇ": [
+    "Denizli/beyagac-P.pdf",
+    "Denizli/beyagac-B.pdf"
+   ],
+   "BOZKURT": [
+    "Denizli/bozkurt-P.pdf",
+    "Denizli/bozkurt-B.pdf"
+   ],
+   "BULDAN": [
+    "Denizli/buldan-P.pdf",
+    "Denizli/buldan-B.pdf"
+   ],
+   "DENİZLİ MERKEZ": [
+    "Denizli/merkez1-P.pdf",
+    "Denizli/merkez2-P.pdf",
+    "Denizli/merkez1-B.pdf",
+    "Denizli/merkez2-B.pdf"
+   ],
+   "GÜNEY": [
+    "Denizli/guney-P.pdf",
+    "Denizli/guney-B.pdf"
+   ],
+   "HONAZ": [
+    "Denizli/honaz-P.pdf",
+    "Denizli/honaz-B.pdf"
+   ],
+   "KALE": [
+    "Denizli/kale-P.pdf",
+    "Denizli/kale-B.pdf"
+   ],
+   "SARAYKÖY": [
+    "Denizli/saraykoy-P.pdf",
+    "Denizli/saraykoy-B.pdf"
+   ],
+   "SERİNHİSAR": [
+    "Denizli/serinhisar-P.pdf",
+    "Denizli/serinhisar-B.pdf"
+   ],
+   "TAVAS": [
+    "Denizli/tavas-P.pdf",
+    "Denizli/tavas-B.pdf"
+   ],
+   "ÇAL": [
+    "Denizli/cal-P.pdf",
+    "Denizli/cal-B.pdf"
+   ],
+   "ÇAMELİ": [
+    "Denizli/cameli-P.pdf",
+    "Denizli/cameli-B.pdf"
+   ],
+   "ÇARDAK": [
+    "Denizli/cardak-P.pdf",
+    "Denizli/cardak-B.pdf"
+   ],
+   "ÇİVRİL": [
+    "Denizli/civril-P.pdf",
+    "Denizli/civril-B.pdf"
+   ],
+   "AKKÖY": [
+    "Denizli/akkoy-P.pdf",
+    "Denizli/akkoy-B.pdf"
+   ]
+  },
+  "DİYARBAKIR": {
+   "BİSMİL": [
+    "Diyarbakir/bismil-P.pdf",
+    "Diyarbakir/bismil-B1.pdf",
+    "Diyarbakir/bismil-B2.pdf"
+   ],
+   "DİCLE": [
+    "Diyarbakir/dicle-P.pdf",
+    "Diyarbakir/dicle-B1.pdf",
+    "Diyarbakir/dicle-B2.pdf"
+   ],
+   "ERGANİ": [
+    "Diyarbakir/ergani-P.pdf",
+    "Diyarbakir/ergani-B1.pdf",
+    "Diyarbakir/ergani-B2.pdf"
+   ],
+   "EĞİL": [
+    "Diyarbakir/egil-P.pdf",
+    "Diyarbakir/egil-B1.pdf",
+    "Diyarbakir/egil-B2.pdf"
+   ],
+   "HANİ": [
+    "Diyarbakir/hani-P.pdf",
+    "Diyarbakir/hani-B1.pdf",
+    "Diyarbakir/hani-B2.pdf"
+   ],
+   "HAZRO": [
+    "Diyarbakir/hazro-P.pdf",
+    "Diyarbakir/hazro-B1.pdf",
+    "Diyarbakir/hazro-B2.pdf"
+   ],
+   "KOCAKÖY": [
+    "Diyarbakir/kocakoy-P.pdf",
+    "Diyarbakir/kocakoy-B1.pdf",
+    "Diyarbakir/kocakoy-B2.pdf"
+   ],
+   "KULP": [
+    "Diyarbakir/kulp-P.pdf",
+    "Diyarbakir/kulp-B1.pdf",
+    "Diyarbakir/kulp-B2.pdf"
+   ],
+   "LİCE": [
+    "Diyarbakir/lice-P.pdf",
+    "Diyarbakir/lice-B1.pdf",
+    "Diyarbakir/lice-B2.pdf"
+   ],
+   "SİLVAN": [
+    "Diyarbakir/silvan-P.pdf",
+    "Diyarbakir/silvan-B1.pdf",
+    "Diyarbakir/silvan-B2.pdf"
+   ],
+   "ÇERMİK": [
+    "Diyarbakir/cermik-P.pdf",
+    "Diyarbakir/cermik-B1.pdf",
+    "Diyarbakir/cermik-B2.pdf"
+   ],
+   "ÇINAR": [
+    "Diyarbakir/cinar-P.pdf",
+    "Diyarbakir/cinar-B1.pdf",
+    "Diyarbakir/cinar-B2.pdf"
+   ],
+   "ÇÜNGÜŞ": [
+    "Diyarbakir/cungus-P.pdf",
+    "Diyarbakir/cungus-B1.pdf",
+    "Diyarbakir/cungus-B2.pdf"
+   ],
+   "MERKEZ": [
+    "Diyarbakir/merkez1-P.pdf",
+    "Diyarbakir/merkez2-P.pdf",
+    "Diyarbakir/merkez3-P.pdf",
+    "Diyarbakir/merkez4-P.pdf",
+    "Diyarbakir/merkez1-B1.pdf",
+    "Diyarbakir/merkez1-B2.pdf",
+    "Diyarbakir/merkez2-B1.pdf",
+    "Diyarbakir/merkez2-B2.pdf",
+    "Diyarbakir/merkez3-B1.pdf",
+    "Diyarbakir/merkez3-B2.pdf",
+    "Diyarbakir/merkez4-B1.pdf",
+    "Diyarbakir/merkez4-B2.pdf"
+   ]
+  },
+  "EDİRNE": {
+   "EDİRNE MERKEZ": [
+    "Edirne/merkez.pdf"
+   ],
+   "ENEZ": [
+    "Edirne/enez.pdf"
+   ],
+   "HAVSA": [
+    "Edirne/havsa.pdf"
+   ],
+   "KEŞAN": [
+    "Edirne/kesan.pdf"
+   ],
+   "LALAPAŞA": [
+    "Edirne/lalapasa.pdf"
+   ],
+   "MERİÇ": [
+    "Edirne/meric.pdf"
+   ],
+   "SÜLOĞLU": [
+    "Edirne/suloglu.pdf"
+   ],
+   "UZUNKÖPRÜ": [
+    "Edirne/uzunkopru.pdf"
+   ],
+   "İPSALA": [
+    "Edirne/ipsala.pdf"
+   ]
+  },
+  "ELAZIĞ": {
+   "ALACAKAYA": [
+    "Elazig/alacakaya.pdf"
+   ],
+   "ARICAK": [
+    "Elazig/aricak.pdf"
+   ],
+   "AĞIN": [
+    "Elazig/agin.pdf"
+   ],
+   "BASKİL": [
+    "Elazig/baskil.pdf"
+   ],
+   "ELAZIĞ MERKEZ": [
+    "Elazig/merkez1.pdf",
+    "Elazig/merkez2.pdf"
+   ],
+   "KARAKOÇAN": [
+    "Elazig/karakocan.pdf"
+   ],
+   "KEBAN": [
+    "Elazig/keban.pdf"
+   ],
+   "KOVANCILAR": [
+    "Elazig/kovancilar.pdf"
+   ],
+   "MADEN": [
+    "Elazig/maden.pdf"
+   ],
+   "PALU": [
+    "Elazig/palu.pdf"
+   ],
+   "SİVRİCE": [
+    "Elazig/sivrice.pdf"
+   ]
+  },
+  "ERZİNCAN": {
+   "ERZİNCAN MERKEZ": [
+    "Erzincan/merkez.pdf"
+   ],
+   "KEMAH": [
+    "Erzincan/kemah.pdf"
+   ],
+   "KEMALİYE": [
+    "Erzincan/kemaliye.pdf"
+   ],
+   "OTLUKBELİ": [
+    "Erzincan/otlukbeli.pdf"
+   ],
+   "REFAHİYE": [
+    "Erzincan/refahiye.pdf"
+   ],
+   "TERCAN": [
+    "Erzincan/tercan.pdf"
+   ],
+   "ÇAYIRLI": [
+    "Erzincan/cayirli.pdf"
+   ],
+   "ÜZÜMLÜ": [
+    "Erzincan/uzumlu.pdf"
+   ],
+   "İLİÇ": [
+    "Erzincan/ilic.pdf"
+   ]
+  },
+  "ERZURUM": {
+   "AZİZİYE": [
+    "Erzurum/ilica-P.pdf",
+    "Erzurum/ilica-B.pdf"
+   ],
+   "AŞKALE": [
+    "Erzurum/askale-P.pdf",
+    "Erzurum/askale-B.pdf"
+   ],
+   "HINIS": [
+    "Erzurum/hinis-P.pdf",
+    "Erzurum/hinis-B.pdf"
+   ],
+   "KARAYAZI": [
+    "Erzurum/karayazi-P.pdf",
+    "Erzurum/karayazi-B.pdf"
+   ],
+   "KARAÇOBAN": [
+    "Erzurum/karacoban-P.pdf",
+    "Erzurum/karacoban-B.pdf"
+   ],
+   "KÖPRÜKÖY": [
+    "Erzurum/koprukoy-P.pdf",
+    "Erzurum/koprukoy-B.pdf"
+   ],
+   "NARMAN": [
+    "Erzurum/narman-P.pdf",
+    "Erzurum/narman-B.pdf"
+   ],
+   "OLTU": [
+    "Erzurum/oltu-P.pdf",
+    "Erzurum/oltu-B.pdf"
+   ],
+   "OLUR": [
+    "Erzurum/olur-P.pdf",
+    "Erzurum/olur-B.pdf"
+   ],
+   "PASİNLER": [
+    "Erzurum/pasinler-P.pdf",
+    "Erzurum/pasinler-B.pdf"
+   ],
+   "PAZARYOLU": [
+    "Erzurum/pazaryolu-P.pdf",
+    "Erzurum/pazaryolu-B.pdf"
+   ],
+   "TEKMAN": [
+    "Erzurum/tekman-P.pdf",
+    "Erzurum/tekman-B.pdf"
+   ],
+   "TORTUM": [
+    "Erzurum/tortum-P.pdf",
+    "Erzurum/tortum-B.pdf"
+   ],
+   "UZUNDERE": [
+    "Erzurum/uzundere-P.pdf",
+    "Erzurum/uzundere-B.pdf"
+   ],
+   "ÇAT": [
+    "Erzurum/cat-P.pdf",
+    "Erzurum/cat-B.pdf"
+   ],
+   "İSPİR": [
+    "Erzurum/ispir-P.pdf",
+    "Erzurum/ispir-B.pdf"
+   ],
+   "ŞENKAYA": [
+    "Erzurum/senkaya-P.pdf",
+    "Erzurum/senkaya-B.pdf"
+   ],
+   "MERKEZ": [
+    "Erzurum/merkez1-P.pdf",
+    "Erzurum/merkez2-P.pdf",
+    "Erzurum/merkez1-B.pdf",
+    "Erzurum/merkez2-B.pdf"
+   ]
+  },
+  "ESKİŞEHİR": {
+   "ALPU": [
+    "Eskisehir/alpu-P.pdf",
+    "Eskisehir/alpu-B.pdf"
+   ],
+   "BEYLİKOVA": [
+    "Eskisehir/beylikova-P.pdf",
+    "Eskisehir/beylikova-B.pdf"
+   ],
+   "GÜNYÜZÜ": [
+    "Eskisehir/gunyuzu-P.pdf",
+    "Eskisehir/gunyuzu-B.pdf"
+   ],
+   "HAN": [
+    "Eskisehir/han-P.pdf",
+    "Eskisehir/han-B.pdf"
+   ],
+   "MAHMUDİYE": [
+    "Eskisehir/mahmudiye-P.pdf",
+    "Eskisehir/mahmudiye-B.pdf"
+   ],
+   "MİHALGAZİ": [
+    "Eskisehir/mihalgazi-P.pdf",
+    "Eskisehir/mihalgazi-B.pdf"
+   ],
+   "MİHALIÇÇIK": [
+    "Eskisehir/mihaliccik-P.pdf",
+    "Eskisehir/mihaliccik-B.pdf"
+   ],
+   "SARICAKAYA": [
+    "Eskisehir/saricakaya-P.pdf",
+    "Eskisehir/saricakaya-B.pdf"
+   ],
+   "SEYİTGAZİ": [
+    "Eskisehir/seyitgazi-P.pdf",
+    "Eskisehir/seyitgazi-B.pdf"
+   ],
+   "SİVRİHİSAR": [
+    "Eskisehir/sivrihisar-P.pdf",
+    "Eskisehir/sivrihisar-B.pdf"
+   ],
+   "ÇİFTELER": [
+    "Eskisehir/cifteler-P.pdf",
+    "Eskisehir/cifteler-B.pdf"
+   ],
+   "İNÖNÜ": [
+    "Eskisehir/inonu-P.pdf",
+    "Eskisehir/inonu-B.pdf"
+   ],
+   "MERKEZ": [
+    "Eskisehir/merkez1-P.pdf",
+    "Eskisehir/merkez2-P.pdf",
+    "Eskisehir/merkez3-P.pdf",
+    "Eskisehir/merkez1-B.pdf",
+    "Eskisehir/merkez2-B.pdf",
+    "Eskisehir/merkez3-B.pdf"
+   ]
+  },
+  "GAZİANTEP": {
+   "ARABAN": [
+    "Gaziantep/araban-P.pdf",
+    "Gaziantep/araban-B.pdf"
+   ],
+   "KARKAMIŞ": [
+    "Gaziantep/karkamis-P.pdf",
+    "Gaziantep/karkamis-B.pdf"
+   ],
+   "NURDAĞI": [
+    "Gaziantep/nurdagi-P.pdf",
+    "Gaziantep/nurdagi-B.pdf"
+   ],
+   "NİZİP": [
+    "Gaziantep/nizip-P.pdf",
+    "Gaziantep/nizip-B.pdf"
+   ],
+   "OĞUZELİ": [
+    "Gaziantep/oguzeli-P.pdf",
+    "Gaziantep/oguzeli-B.pdf"
+   ],
+   "YAVUZELİ": [
+    "Gaziantep/yavuzeli-P.pdf",
+    "Gaziantep/yavuzeli-B.pdf"
+   ],
+   "İSLAHİYE": [
+    "Gaziantep/islahiye-P.pdf",
+    "Gaziantep/islahiye-B.pdf"
+   ],
+   "ŞAHİNBEY": [
+    "Gaziantep/sahinbey1-P.pdf",
+    "Gaziantep/sahinbey2-P.pdf",
+    "Gaziantep/sahinbey3-P.pdf",
+    "Gaziantep/sahinbey1-B.pdf",
+    "Gaziantep/sahinbey2-B.pdf",
+    "Gaziantep/sahinbey3-B.pdf"
+   ],
+   "ŞEHİTKAMİL": [
+    "Gaziantep/sehitkamil1-P.pdf",
+    "Gaziantep/sehitkamil2-P.pdf",
+    "Gaziantep/sehitkamil1-B.pdf",
+    "Gaziantep/sehitkamil2-B.pdf"
+   ]
+  },
+  "GİRESUN": {
+   "ALUCRA": [
+    "Giresun/alucra-P.pdf",
+    "Giresun/alucra-B.pdf"
+   ],
+   "BULANCAK": [
+    "Giresun/bulancak-P.pdf",
+    "Giresun/bulancak-B.pdf"
+   ],
+   "DERELİ": [
+    "Giresun/dereli-P.pdf",
+    "Giresun/dereli-B.pdf"
+   ],
+   "DOĞANKENT": [
+    "Giresun/dogankent-P.pdf",
+    "Giresun/dogankent-B.pdf"
+   ],
+   "ESPİYE": [
+    "Giresun/espiye-P.pdf",
+    "Giresun/espiye-B.pdf"
+   ],
+   "EYNESİL": [
+    "Giresun/eynesil-P.pdf",
+    "Giresun/eynesil-B.pdf"
+   ],
+   "GÖRELE": [
+    "Giresun/gorele-P.pdf",
+    "Giresun/gorele-B.pdf"
+   ],
+   "GÜCE": [
+    "Giresun/guce-P.pdf",
+    "Giresun/guce-B.pdf"
+   ],
+   "GİRESUN MERKEZ": [
+    "Giresun/merkez-P.pdf",
+    "Giresun/merkez-B.pdf"
+   ],
+   "KEŞAP": [
+    "Giresun/kesap-P.pdf",
+    "Giresun/kesap-B.pdf"
+   ],
+   "PİRAZİZ": [
+    "Giresun/piraziz-P.pdf",
+    "Giresun/piraziz-B.pdf"
+   ],
+   "TİREBOLU": [
+    "Giresun/tirebolu-P.pdf",
+    "Giresun/tirebolu-B.pdf"
+   ],
+   "YAĞLIDERE": [
+    "Giresun/yaglidere-P.pdf",
+    "Giresun/yaglidere-B.pdf"
+   ],
+   "ÇAMOLUK": [
+    "Giresun/camoluk-P.pdf",
+    "Giresun/camoluk-B.pdf"
+   ],
+   "ÇANAKÇI": [
+    "Giresun/canakci-P.pdf",
+    "Giresun/canakci-B.pdf"
+   ],
+   "ŞEBİNKARAHİSAR": [
+    "Giresun/sebinkarahisar-P.pdf",
+    "Giresun/sebinkarahisar-B.pdf"
+   ]
+  },
+  "GÜMÜŞHANE": {
+   "GÜMÜŞHANE MERKEZ": [
+    "Gumushane/merkez.pdf"
+   ],
+   "KELKİT": [
+    "Gumushane/kelkit.pdf"
+   ],
+   "KÖSE": [
+    "Gumushane/kose.pdf"
+   ],
+   "KÜRTÜN": [
+    "Gumushane/kurtun.pdf"
+   ],
+   "TORUL": [
+    "Gumushane/torul.pdf"
+   ],
+   "ŞİRAN": [
+    "Gumushane/siran.pdf"
+   ]
+  },
+  "HAKKARİ": {
+   "HAKKARİ MERKEZ": [
+    "Hakkari/merkez-P.pdf",
+    "Hakkari/merkez-B.pdf"
+   ],
+   "YÜKSEKOVA": [
+    "Hakkari/yuksekova-P.pdf",
+    "Hakkari/yuksekova-B.pdf"
+   ],
+   "ÇUKURCA": [
+    "Hakkari/cukurca-P.pdf",
+    "Hakkari/cukurca-B.pdf"
+   ],
+   "ŞEMDİNLİ": [
+    "Hakkari/semdinli-P.pdf",
+    "Hakkari/semdinli-B.pdf"
+   ]
+  },
+  "HATAY": {
+   "ALTINÖZÜ": [
+    "Hatay/altinozu-P.pdf",
+    "Hatay/altinozu-B.pdf"
+   ],
+   "BELEN": [
+    "Hatay/belen-P.pdf",
+    "Hatay/belen-B.pdf"
+   ],
+   "DÖRTYOL": [
+    "Hatay/dortyol-P.pdf",
+    "Hatay/dortyol-B.pdf"
+   ],
+   "ERZİN": [
+    "Hatay/erzin-P.pdf",
+    "Hatay/erzin-B.pdf"
+   ],
+   "HASSA": [
+    "Hatay/hassa-P.pdf",
+    "Hatay/hassa-B.pdf"
+   ],
+   "HATAY MERKEZ": [
+    "Hatay/merkez1-P.pdf",
+    "Hatay/merkez2-P.pdf",
+    "Hatay/merkez1-B.pdf",
+    "Hatay/merkez2-B.pdf"
+   ],
+   "KIRIKHAN": [
+    "Hatay/kirikhan-P.pdf",
+    "Hatay/kirikhan-B.pdf"
+   ],
+   "KUMLU": [
+    "Hatay/kumlu-P.pdf",
+    "Hatay/kumlu-B.pdf"
+   ],
+   "REYHANLI": [
+    "Hatay/reyhanli-P.pdf",
+    "Hatay/reyhanli-B.pdf"
+   ],
+   "SAMANDAĞ": [
+    "Hatay/samandagi-P.pdf",
+    "Hatay/samandagi-B.pdf"
+   ],
+   "YAYLADAĞI": [
+    "Hatay/yayladag-P.pdf",
+    "Hatay/yayladag-B.pdf"
+   ],
+   "İSKENDERUN": [
+    "Hatay/iskenderun1-P.pdf",
+    "Hatay/iskenderun2-P.pdf",
+    "Hatay/iskenderun1-B.pdf",
+    "Hatay/iskenderun2-B.pdf"
+   ]
+  },
+  "ISPARTA": {
+   "AKSU": [
+    "Isparta/aksu.pdf"
+   ],
+   "ATABEY": [
+    "Isparta/atabey.pdf"
+   ],
+   "EĞİRDİR": [
+    "Isparta/egirdir.pdf"
+   ],
+   "GELENDOST": [
+    "Isparta/gelendost.pdf"
+   ],
+   "GÖNEN": [
+    "Isparta/gonen.pdf"
+   ],
+   "ISPARTA MERKEZ": [
+    "Isparta/merkez.pdf"
+   ],
+   "KEÇİBORLU": [
+    "Isparta/keciborlu.pdf"
+   ],
+   "SENİRKENT": [
+    "Isparta/senirkent.pdf"
+   ],
+   "SÜTÇÜLER": [
+    "Isparta/sutculer.pdf"
+   ],
+   "ULUBORLU": [
+    "Isparta/uluborlu.pdf"
+   ],
+   "YALVAÇ": [
+    "Isparta/yalvac.pdf"
+   ],
+   "YENİŞARBADEMLİ": [
+    "Isparta/yenisarbademli.pdf"
+   ],
+   "ŞARKİKARAAĞAÇ": [
+    "Isparta/sarkikaraagac.pdf"
+   ]
+  },
+  "MERSİN": {
+   "ANAMUR": [
+    "Mersin/anamur-P.pdf",
+    "Mersin/anamur-B.pdf"
+   ],
+   "AYDINCIK": [
+    "Mersin/aydincik-P.pdf",
+    "Mersin/aydincik-B.pdf"
+   ],
+   "BOZYAZI": [
+    "Mersin/bozyazi-P.pdf",
+    "Mersin/bozyazi-B.pdf"
+   ],
+   "ERDEMLİ": [
+    "Mersin/erdemli-P.pdf",
+    "Mersin/erdemli-B.pdf"
+   ],
+   "GÜLNAR": [
+    "Mersin/gulnar-P.pdf",
+    "Mersin/gulnar-B.pdf"
+   ],
+   "MUT": [
+    "Mersin/mut-P.pdf",
+    "Mersin/mut-B.pdf"
+   ],
+   "SİLİFKE": [
+    "Mersin/silifke-P.pdf",
+    "Mersin/silifke-B.pdf"
+   ],
+   "TARSUS": [
+    "Mersin/tarsus1-P.pdf",
+    "Mersin/tarsus2-P.pdf",
+    "Mersin/tarsus1-B.pdf",
+    "Mersin/tarsus2-B.pdf"
+   ],
+   "ÇAMLIYAYLA": [
+    "Mersin/camliyayla-P.pdf",
+    "Mersin/camliyayla-B.pdf"
+   ],
+   "MERKEZ": [
+    "Mersin/merkez1-P.pdf",
+    "Mersin/merkez2-P.pdf",
+    "Mersin/merkez3-P.pdf",
+    "Mersin/merkez4-P.pdf",
+    "Mersin/merkez1-B.pdf",
+    "Mersin/merkez2-B.pdf",
+    "Mersin/merkez3-B.pdf",
+    "Mersin/merkez4-B.pdf"
+   ]
+  },
+  "İSTANBUL": {
+   "ADALAR": [
+    "Istanbul/adalar-P.pdf",
+    "Istanbul/adalar-B.pdf",
+    "Istanbul/adalar-B1.pdf",
+    "Istanbul/adalar-B2.pdf"
+   ],
+   "AVCILAR": [
+    "Istanbul/avcilar-P.pdf",
+    "Istanbul/avcilar-B1.pdf",
+    "Istanbul/avcilar-B2.pdf"
+   ],
+   "BAHÇELİEVLER": [
+    "Istanbul/bahcelievler1-P.pdf",
+    "Istanbul/bahcelievler2-P.pdf",
+    "Istanbul/bahcelievler3-P.pdf",
+    "Istanbul/bahcelievler1-B1.pdf",
+    "Istanbul/bahcelievler1-B2.pdf",
+    "Istanbul/bahcelievler2-B1.pdf",
+    "Istanbul/bahcelievler2-B2.pdf",
+    "Istanbul/bahcelievler3-B1.pdf",
+    "Istanbul/bahcelievler3-B2.pdf"
+   ],
+   "BAKIRKÖY": [
+    "Istanbul/bakirkoy1-P.pdf",
+    "Istanbul/bakirkoy2-P.pdf",
+    "Istanbul/bakirkoy1-B1.pdf",
+    "Istanbul/bakirkoy1-B2.pdf",
+    "Istanbul/bakirkoy2-B1.pdf",
+    "Istanbul/bakirkoy2-B2.pdf"
+   ],
+   "BAYRAMPAŞA": [
+    "Istanbul/bayrampasa1-P.pdf",
+    "Istanbul/bayrampasa2-P.pdf",
+    "Istanbul/bayrampasa1-B1.pdf",
+    "Istanbul/bayrampasa1-B2.pdf",
+    "Istanbul/bayrampasa2-B1.pdf",
+    "Istanbul/bayrampasa2-B2.pdf"
+   ],
+   "BAĞCILAR": [
+    "Istanbul/bagcilar1-P.pdf",
+    "Istanbul/bagcilar2-P.pdf",
+    "Istanbul/bagcilar3-P.pdf",
+    "Istanbul/bagcilar1-B1.pdf",
+    "Istanbul/bagcilar1-B2.pdf",
+    "Istanbul/bagcilar2-B1.pdf",
+    "Istanbul/bagcilar2-B2.pdf",
+    "Istanbul/bagcilar3-B1.pdf",
+    "Istanbul/bagcilar3-B2.pdf"
+   ],
+   "BEYKOZ": [
+    "Istanbul/beykoz-P.pdf",
+    "Istanbul/beykoz-B1.pdf",
+    "Istanbul/beykoz-B2.pdf"
+   ],
+   "BEYOĞLU": [
+    "Istanbul/beyoglu1-P.pdf",
+    "Istanbul/beyoglu2-P.pdf",
+    "Istanbul/beyoglu1-B1.pdf",
+    "Istanbul/beyoglu1-B2.pdf",
+    "Istanbul/beyoglu2-B1.pdf",
+    "Istanbul/beyoglu2-B2.pdf"
+   ],
+   "BEŞİKTAŞ": [
+    "Istanbul/besiktas-P.pdf",
+    "Istanbul/besiktas-B1.pdf",
+    "Istanbul/besiktas-B2.pdf"
+   ],
+   "BÜYÜKÇEKMECE": [
+    "Istanbul/buyukcekmece1-P.pdf",
+    "Istanbul/buyukcekmece2-P.pdf",
+    "Istanbul/buyukcekmece1-B1.pdf",
+    "Istanbul/buyukcekmece1-B2.pdf",
+    "Istanbul/buyukcekmece2-B1.pdf",
+    "Istanbul/buyukcekmece2-B2.pdf"
+   ],
+   "ESENLER": [
+    "Istanbul/esenler1-P.pdf",
+    "Istanbul/esenler2-P.pdf",
+    "Istanbul/esenler1-B1.pdf",
+    "Istanbul/esenler1-B2.pdf",
+    "Istanbul/esenler2-B1.pdf",
+    "Istanbul/esenler2-B2.pdf"
+   ],
+   "EYÜPSULTAN": [
+    "Istanbul/eyup1-P.pdf",
+    "Istanbul/eyup2-P.pdf",
+    "Istanbul/eyup1-B1.pdf",
+    "Istanbul/eyup1-B2.pdf",
+    "Istanbul/eyup2-B1.pdf",
+    "Istanbul/eyup2-B2.pdf"
+   ],
+   "FATİH": [
+    "Istanbul/fatih1-P.pdf",
+    "Istanbul/fatih2-P.pdf",
+    "Istanbul/fatih3-P.pdf",
+    "Istanbul/fatih1-B1.pdf",
+    "Istanbul/fatih1-B2.pdf",
+    "Istanbul/fatih2-B1.pdf",
+    "Istanbul/fatih2-B2.pdf",
+    "Istanbul/fatih3-B1.pdf",
+    "Istanbul/fatih3-B2.pdf"
+   ],
+   "GAZİOSMANPAŞA": [
+    "Istanbul/gaziosmanpasa1-P.pdf",
+    "Istanbul/gaziosmanpasa2-P.pdf",
+    "Istanbul/gaziosmanpasa3-P.pdf",
+    "Istanbul/gaziosmanpasa4-P.pdf",
+    "Istanbul/gaziosmanpasa1-B1.pdf",
+    "Istanbul/gaziosmanpasa1-B2.pdf",
+    "Istanbul/gaziosmanpasa2-B1.pdf",
+    "Istanbul/gaziosmanpasa2-B2.pdf",
+    "Istanbul/gaziosmanpasa3-B1.pdf",
+    "Istanbul/gaziosmanpasa3-B2.pdf",
+    "Istanbul/gaziosmanpasa4-B1.pdf",
+    "Istanbul/gaziosmanpasa4-B2.pdf"
+   ],
+   "GÜNGÖREN": [
+    "Istanbul/gungoren1-P.pdf",
+    "Istanbul/gungoren2-P.pdf",
+    "Istanbul/gungoren1-B1.pdf",
+    "Istanbul/gungoren1-B2.pdf",
+    "Istanbul/gungoren2-B1.pdf",
+    "Istanbul/gungoren2-B2.pdf"
+   ],
+   "KADIKÖY": [
+    "Istanbul/kadikoy1-P.pdf",
+    "Istanbul/kadikoy2-P.pdf",
+    "Istanbul/kadikoy3-P.pdf",
+    "Istanbul/kadikoy4-P.pdf",
+    "Istanbul/kadikoy1-B1.pdf",
+    "Istanbul/kadikoy1-B2.pdf",
+    "Istanbul/kadikoy2-B1.pdf",
+    "Istanbul/kadikoy2-B2.pdf",
+    "Istanbul/kadikoy3-B1.pdf",
+    "Istanbul/kadikoy3-B2.pdf",
+    "Istanbul/kadikoy4-B1.pdf",
+    "Istanbul/kadikoy4-B2.pdf"
+   ],
+   "KARTAL": [
+    "Istanbul/kartal1-P.pdf",
+    "Istanbul/kartal2-P.pdf",
+    "Istanbul/kartal1-B1.pdf",
+    "Istanbul/kartal1-B2.pdf",
+    "Istanbul/kartal2-B1.pdf",
+    "Istanbul/kartal2-B2.pdf"
+   ],
+   "KAĞITHANE": [
+    "Istanbul/kagithane1-P.pdf",
+    "Istanbul/kagithane2-P.pdf",
+    "Istanbul/kagithane1-B1.pdf",
+    "Istanbul/kagithane1-B2.pdf",
+    "Istanbul/kagithane2-B1.pdf",
+    "Istanbul/kagithane2-B2.pdf"
+   ],
+   "KÜÇÜKÇEKMECE": [
+    "Istanbul/kucukcekmece1-P.pdf",
+    "Istanbul/kucukcekmece2-P.pdf",
+    "Istanbul/kucukcekmece3-P.pdf",
+    "Istanbul/kucukcekmece1-B1.pdf",
+    "Istanbul/kucukcekmece1-B2.pdf",
+    "Istanbul/kucukcekmece2-B1.pdf",
+    "Istanbul/kucukcekmece2-B2.pdf",
+    "Istanbul/kucukcekmece3-B1.pdf",
+    "Istanbul/kucukcekmece3-B2.pdf"
+   ],
+   "MALTEPE": [
+    "Istanbul/maltepe1-P.pdf",
+    "Istanbul/maltepe2-P.pdf",
+    "Istanbul/maltepe1-B1.pdf",
+    "Istanbul/maltepe1-B2.pdf",
+    "Istanbul/maltepe2-B1.pdf",
+    "Istanbul/maltepe2-B2.pdf"
+   ],
+   "PENDİK": [
+    "Istanbul/pendik1-P.pdf",
+    "Istanbul/pendik2-P.pdf",
+    "Istanbul/pendik1-B1.pdf",
+    "Istanbul/pendik1-B2.pdf",
+    "Istanbul/pendik2-B1.pdf",
+    "Istanbul/pendik2-B2.pdf"
+   ],
+   "SARIYER": [
+    "Istanbul/sariyer-P.pdf",
+    "Istanbul/sariyer-B1.pdf",
+    "Istanbul/sariyer-B2.pdf"
+   ],
+   "SULTANBEYLİ": [
+    "Istanbul/sultanbeyli-P.pdf",
+    "Istanbul/sultanbeyli-B1.pdf",
+    "Istanbul/sultanbeyli-B2.pdf"
+   ],
+   "SİLİVRİ": [
+    "Istanbul/silivri-P.pdf",
+    "Istanbul/silivri-B1.pdf",
+    "Istanbul/silivri-B2.pdf"
+   ],
+   "TUZLA": [
+    "Istanbul/tuzla-P.pdf",
+    "Istanbul/tuzla-B1.pdf",
+    "Istanbul/tuzla-B2.pdf"
+   ],
+   "ZEYTİNBURNU": [
+    "Istanbul/zeytinburnu1-P.pdf",
+    "Istanbul/zeytinburnu2-P.pdf",
+    "Istanbul/zeytinburnu1-B1.pdf",
+    "Istanbul/zeytinburnu1-B2.pdf",
+    "Istanbul/zeytinburnu2-B1.pdf",
+    "Istanbul/zeytinburnu2-B2.pdf"
+   ],
+   "ÇATALCA": [
+    "Istanbul/catalca-P.pdf",
+    "Istanbul/catalca-B1.pdf",
+    "Istanbul/catalca-B2.pdf"
+   ],
+   "ÜMRANİYE": [
+    "Istanbul/umraniye1-P.pdf",
+    "Istanbul/umraniye2-P.pdf",
+    "Istanbul/umraniye3-P.pdf",
+    "Istanbul/umraniye1-B1.pdf",
+    "Istanbul/umraniye1-B2.pdf",
+    "Istanbul/umraniye2-B1.pdf",
+    "Istanbul/umraniye2-B2.pdf",
+    "Istanbul/umraniye3-B1.pdf",
+    "Istanbul/umraniye3-B2.pdf"
+   ],
+   "ÜSKÜDAR": [
+    "Istanbul/uskudar1-P.pdf",
+    "Istanbul/uskudar2-P.pdf",
+    "Istanbul/uskudar3-P.pdf",
+    "Istanbul/uskudar1-B1.pdf",
+    "Istanbul/uskudar1-B2.pdf",
+    "Istanbul/uskudar2-B1.pdf",
+    "Istanbul/uskudar2-B2.pdf",
+    "Istanbul/uskudar3-B1.pdf",
+    "Istanbul/uskudar3-B2.pdf"
+   ],
+   "ŞİLE": [
+    "Istanbul/sile-P.pdf",
+    "Istanbul/sile-B1.pdf",
+    "Istanbul/sile-B2.pdf"
+   ],
+   "ŞİŞLİ": [
+    "Istanbul/sisli1-P.pdf",
+    "Istanbul/sisli2-P.pdf",
+    "Istanbul/sisli1-B1.pdf",
+    "Istanbul/sisli1-B2.pdf",
+    "Istanbul/sisli2-B1.pdf",
+    "Istanbul/sisli2-B2.pdf"
+   ],
+   "EMİNÖNÜ": [
+    "Istanbul/eminonu-P.pdf",
+    "Istanbul/eminonu-B1.pdf",
+    "Istanbul/eminonu-B2.pdf"
+   ]
+  },
+  "İZMİR": {
+   "ALİAĞA": [
+    "Izmir/aliaga-P.pdf",
+    "Izmir/aliaga-B.pdf"
+   ],
+   "BALÇOVA": [
+    "Izmir/balcova-P.pdf",
+    "Izmir/balcova-B.pdf"
+   ],
+   "BAYINDIR": [
+    "Izmir/bayindir-P.pdf",
+    "Izmir/bayindir-B.pdf"
+   ],
+   "BERGAMA": [
+    "Izmir/bergama-P.pdf",
+    "Izmir/bergama-B.pdf"
+   ],
+   "BEYDAĞ": [
+    "Izmir/beydag-P.pdf",
+    "Izmir/beydag-B.pdf"
+   ],
+   "BORNOVA": [
+    "Izmir/bornova1-P.pdf",
+    "Izmir/bornova2-P.pdf",
+    "Izmir/bornova1-B.pdf",
+    "Izmir/bornova2-B.pdf"
+   ],
+   "BUCA": [
+    "Izmir/buca1-P.pdf",
+    "Izmir/buca2-P.pdf",
+    "Izmir/buca1-B.pdf",
+    "Izmir/buca2-B.pdf"
+   ],
+   "DİKİLİ": [
+    "Izmir/dikili-P.pdf",
+    "Izmir/dikili-B.pdf"
+   ],
+   "FOÇA": [
+    "Izmir/foca-P.pdf",
+    "Izmir/foca-B.pdf"
+   ],
+   "GAZİEMİR": [
+    "Izmir/gaziemir-P.pdf",
+    "Izmir/gaziemir-B.pdf"
+   ],
+   "GÜZELBAHÇE": [
+    "Izmir/guzelbahce-P.pdf",
+    "Izmir/guzelbahce-B.pdf"
+   ],
+   "KARABURUN": [
+    "Izmir/karaburun-P.pdf",
+    "Izmir/karaburun-B.pdf"
+   ],
+   "KARŞIYAKA": [
+    "Izmir/karsiyaka1-P.pdf",
+    "Izmir/karsiyaka2-P.pdf",
+    "Izmir/karsiyaka3-P.pdf",
+    "Izmir/karsiyaka1-B.pdf",
+    "Izmir/karsiyaka2-B.pdf",
+    "Izmir/karsiyaka3-B.pdf"
+   ],
+   "KEMALPAŞA": [
+    "Izmir/kemalpasa-P.pdf",
+    "Izmir/kemalpasa-B.pdf"
+   ],
+   "KINIK": [
+    "Izmir/kinik-P.pdf",
+    "Izmir/kinik-B.pdf"
+   ],
+   "KONAK": [
+    "Izmir/konak1-P.pdf",
+    "Izmir/konak2-P.pdf",
+    "Izmir/konak3-P.pdf",
+    "Izmir/konak4-P.pdf",
+    "Izmir/konak1-B.pdf",
+    "Izmir/konak2-B.pdf",
+    "Izmir/konak3-B.pdf",
+    "Izmir/konak4-B.pdf"
+   ],
+   "KİRAZ": [
+    "Izmir/kiraz-P.pdf",
+    "Izmir/kiraz-B.pdf"
+   ],
+   "MENDERES": [
+    "Izmir/menderes-P.pdf",
+    "Izmir/menderes-B.pdf"
+   ],
+   "MENEMEN": [
+    "Izmir/menemen-P.pdf",
+    "Izmir/menemen-B.pdf"
+   ],
+   "NARLIDERE": [
+    "Izmir/narlidere-P.pdf",
+    "Izmir/narlidere-B.pdf"
+   ],
+   "SEFERİHİSAR": [
+    "Izmir/seferihisar-P.pdf",
+    "Izmir/seferihisar-B.pdf"
+   ],
+   "SELÇUK": [
+    "Izmir/selcuk-P.pdf",
+    "Izmir/selcuk-B.pdf"
+   ],
+   "TORBALI": [
+    "Izmir/torbali-P.pdf",
+    "Izmir/torbali-B.pdf"
+   ],
+   "TİRE": [
+    "Izmir/tire-P.pdf",
+    "Izmir/tire-B.pdf"
+   ],
+   "URLA": [
+    "Izmir/urla-P.pdf",
+    "Izmir/urla-B.pdf"
+   ],
+   "ÇEŞME": [
+    "Izmir/cesme-P.pdf",
+    "Izmir/cesme-B.pdf"
+   ],
+   "ÇİĞLİ": [
+    "Izmir/cigli-P.pdf",
+    "Izmir/cigli-B.pdf"
+   ],
+   "ÖDEMİŞ": [
+    "Izmir/odemis-P.pdf",
+    "Izmir/odemis-B.pdf"
+   ]
+  },
+  "KARS": {
+   "AKYAKA": [
+    "Kars/akyaka.pdf"
+   ],
+   "ARPAÇAY": [
+    "Kars/arpacay.pdf"
+   ],
+   "DİGOR": [
+    "Kars/digor.pdf"
+   ],
+   "KARS MERKEZ": [
+    "Kars/merkez.pdf"
+   ],
+   "KAĞIZMAN": [
+    "Kars/kagizman.pdf"
+   ],
+   "SARIKAMIŞ": [
+    "Kars/sarikamis.pdf"
+   ],
+   "SELİM": [
+    "Kars/selim.pdf"
+   ],
+   "SUSUZ": [
+    "Kars/susuz.pdf"
+   ]
+  },
+  "KASTAMONU": {
+   "ABANA": [
+    "Kastamonu/abana.pdf"
+   ],
+   "ARAÇ": [
+    "Kastamonu/arac.pdf"
+   ],
+   "AZDAVAY": [
+    "Kastamonu/azdavay.pdf"
+   ],
+   "AĞLI": [
+    "Kastamonu/agli.pdf"
+   ],
+   "BOZKURT": [
+    "Kastamonu/bozkurt.pdf"
+   ],
+   "CİDE": [
+    "Kastamonu/cide.pdf"
+   ],
+   "DADAY": [
+    "Kastamonu/daday.pdf"
+   ],
+   "DEVREKANİ": [
+    "Kastamonu/devrekani.pdf"
+   ],
+   "DOĞANYURT": [
+    "Kastamonu/doganyurt.pdf"
+   ],
+   "HANÖNÜ": [
+    "Kastamonu/hanonu.pdf"
+   ],
+   "KASTAMONU MERKEZ": [
+    "Kastamonu/merkez.pdf"
+   ],
+   "KÜRE": [
+    "Kastamonu/kure.pdf"
+   ],
+   "PINARBAŞI": [
+    "Kastamonu/pinarbasi.pdf"
+   ],
+   "SEYDİLER": [
+    "Kastamonu/seydiler.pdf"
+   ],
+   "TAŞKÖPRÜ": [
+    "Kastamonu/taskopru.pdf"
+   ],
+   "TOSYA": [
+    "Kastamonu/tosya.pdf"
+   ],
+   "ÇATALZEYTİN": [
+    "Kastamonu/catalzeytin.pdf"
+   ],
+   "İHSANGAZİ": [
+    "Kastamonu/ihsangazi.pdf"
+   ],
+   "İNEBOLU": [
+    "Kastamonu/inebolu.pdf"
+   ],
+   "ŞENPAZAR": [
+    "Kastamonu/senpazar.pdf"
+   ]
+  },
+  "KAYSERİ": {
+   "AKKIŞLA": [
+    "Kayseri/akkisla-P.pdf",
+    "Kayseri/akkisla-B.pdf"
+   ],
+   "BÜNYAN": [
+    "Kayseri/bunyan-P.pdf",
+    "Kayseri/bunyan-B.pdf"
+   ],
+   "DEVELİ": [
+    "Kayseri/develi-P.pdf",
+    "Kayseri/develi-B.pdf"
+   ],
+   "FELAHİYE": [
+    "Kayseri/felahiye-P.pdf",
+    "Kayseri/felahiye-B.pdf"
+   ],
+   "HACILAR": [
+    "Kayseri/hacilar-P.pdf",
+    "Kayseri/hacilar-B.pdf"
+   ],
+   "KOCASİNAN": [
+    "Kayseri/kocasinan1-P.pdf",
+    "Kayseri/kocasinan2-P.pdf",
+    "Kayseri/kocasinan1-B.pdf",
+    "Kayseri/kocasinan2-B.pdf"
+   ],
+   "MELİKGAZİ": [
+    "Kayseri/melikgazi1-P.pdf",
+    "Kayseri/melikgazi2-P.pdf",
+    "Kayseri/melikgazi1-B.pdf",
+    "Kayseri/melikgazi2-B.pdf"
+   ],
+   "PINARBAŞI": [
+    "Kayseri/pinarbasi-P.pdf",
+    "Kayseri/pinarbasi-B.pdf"
+   ],
+   "SARIOĞLAN": [
+    "Kayseri/sarioglan-P.pdf",
+    "Kayseri/sarioglan-B.pdf"
+   ],
+   "SARIZ": [
+    "Kayseri/sariz-P.pdf",
+    "Kayseri/sariz-B.pdf"
+   ],
+   "TALAS": [
+    "Kayseri/talas-P.pdf",
+    "Kayseri/talas-B.pdf"
+   ],
+   "TOMARZA": [
+    "Kayseri/tomarza-P.pdf",
+    "Kayseri/tomarza-B.pdf"
+   ],
+   "YAHYALI": [
+    "Kayseri/yahyali-P.pdf",
+    "Kayseri/yahyali-B.pdf"
+   ],
+   "YEŞİLHİSAR": [
+    "Kayseri/yesilhisar-P.pdf",
+    "Kayseri/yesilhisar-B.pdf"
+   ],
+   "ÖZVATAN": [
+    "Kayseri/ozvatan-P.pdf",
+    "Kayseri/ozvatan-B.pdf"
+   ],
+   "İNCESU": [
+    "Kayseri/incesu-P.pdf",
+    "Kayseri/incesu-B.pdf"
+   ]
+  },
+  "KIRKLARELİ": {
+   "BABAESKİ": [
+    "Kirklareli/babaeski.pdf"
+   ],
+   "DEMİRKÖY": [
+    "Kirklareli/demirkoy.pdf"
+   ],
+   "KIRKLARELİ MERKEZ": [
+    "Kirklareli/merkez.pdf"
+   ],
+   "KOFÇAZ": [
+    "Kirklareli/kofcaz.pdf"
+   ],
+   "LÜLEBURGAZ": [
+    "Kirklareli/luleburgaz.pdf"
+   ],
+   "PEHLİVANKÖY": [
+    "Kirklareli/pehlivankoy.pdf"
+   ],
+   "PINARHİSAR": [
+    "Kirklareli/pinarhisar.pdf"
+   ],
+   "VİZE": [
+    "Kirklareli/vize.pdf"
+   ]
+  },
+  "KIRŞEHİR": {
+   "AKPINAR": [
+    "Kirsehir/akpinar.pdf"
+   ],
+   "AKÇAKENT": [
+    "Kirsehir/akcakent.pdf"
+   ],
+   "BOZTEPE": [
+    "Kirsehir/boztepe.pdf"
+   ],
+   "KAMAN": [
+    "Kirsehir/kaman.pdf"
+   ],
+   "KIRŞEHİR MERKEZ": [
+    "Kirsehir/merkez.pdf"
+   ],
+   "MUCUR": [
+    "Kirsehir/mucur.pdf"
+   ],
+   "ÇİÇEKDAĞI": [
+    "Kirsehir/cicekdagi.pdf"
+   ]
+  },
+  "KOCAELİ": {
+   "DERİNCE": [
+    "Kocaeli/derince-P.pdf",
+    "Kocaeli/derince-B.pdf"
+   ],
+   "GEBZE": [
+    "Kocaeli/gebze1-P.pdf",
+    "Kocaeli/gebze2-P.pdf",
+    "Kocaeli/gebze1-B.pdf",
+    "Kocaeli/gebze2-B.pdf"
+   ],
+   "GÖLCÜK": [
+    "Kocaeli/golcuk-P.pdf",
+    "Kocaeli/golcuk-B.pdf"
+   ],
+   "KANDIRA": [
+    "Kocaeli/kandira-P.pdf",
+    "Kocaeli/kandira-B.pdf"
+   ],
+   "KARAMÜRSEL": [
+    "Kocaeli/karamursel-P.pdf",
+    "Kocaeli/karamursel-B.pdf"
+   ],
+   "KÖRFEZ": [
+    "Kocaeli/korfez-P.pdf",
+    "Kocaeli/korfez-B.pdf"
+   ],
+   "MERKEZ": [
+    "Kocaeli/merkez1-P.pdf",
+    "Kocaeli/merkez2-P.pdf",
+    "Kocaeli/merkez3-P.pdf",
+    "Kocaeli/merkez1-B.pdf",
+    "Kocaeli/merkez2-B.pdf",
+    "Kocaeli/merkez3-B.pdf"
+   ]
+  },
+  "KONYA": {
+   "AHIRLI": [
+    "Konya/ahirli-P.pdf",
+    "Konya/ahirli-B.pdf"
+   ],
+   "AKÖREN": [
+    "Konya/akoren-P.pdf",
+    "Konya/akoren-B.pdf"
+   ],
+   "AKŞEHİR": [
+    "Konya/aksehir-P.pdf",
+    "Konya/aksehir-B.pdf"
+   ],
+   "ALTINEKİN": [
+    "Konya/altinekin-P.pdf",
+    "Konya/altinekin-B.pdf"
+   ],
+   "BEYŞEHİR": [
+    "Konya/beysehir-P.pdf",
+    "Konya/beysehir-B.pdf"
+   ],
+   "BOZKIR": [
+    "Konya/bozkir-P.pdf",
+    "Konya/bozkir-B.pdf"
+   ],
+   "CİHANBEYLİ": [
+    "Konya/cihanbeyli-P.pdf",
+    "Konya/cihanbeyli-B.pdf"
+   ],
+   "DERBENT": [
+    "Konya/derbent-P.pdf",
+    "Konya/derbent-B.pdf"
+   ],
+   "DEREBUCAK": [
+    "Konya/derebucak-P.pdf",
+    "Konya/derebucak-B.pdf"
+   ],
+   "DOĞANHİSAR": [
+    "Konya/doganhisar-P.pdf",
+    "Konya/doganhisar-B.pdf"
+   ],
+   "EMİRGAZİ": [
+    "Konya/emirgazi-P.pdf",
+    "Konya/emirgazi-B.pdf"
+   ],
+   "EREĞLİ": [
+    "Konya/eregli-P.pdf",
+    "Konya/eregli-B.pdf"
+   ],
+   "GÜNEYSINIR": [
+    "Konya/guneysinir-P.pdf",
+    "Konya/guneysinir-B.pdf"
+   ],
+   "HADİM": [
+    "Konya/hadim-P.pdf",
+    "Konya/hadim-B.pdf"
+   ],
+   "HALKAPINAR": [
+    "Konya/halkapinar-P.pdf",
+    "Konya/halkapinar-B.pdf"
+   ],
+   "HÜYÜK": [
+    "Konya/huyuk-P.pdf",
+    "Konya/huyuk-B.pdf"
+   ],
+   "ILGIN": [
+    "Konya/ilgin-P.pdf",
+    "Konya/ilgin-B.pdf"
+   ],
+   "KADINHANI": [
+    "Konya/kadinhani-P.pdf",
+    "Konya/kadinhani-B.pdf"
+   ],
+   "KARAPINAR": [
+    "Konya/karapinar-P.pdf",
+    "Konya/karapinar-B.pdf"
+   ],
+   "KARATAY": [
+    "Konya/karatay-P.pdf",
+    "Konya/karatay-B.pdf"
+   ],
+   "KULU": [
+    "Konya/kulu-P.pdf",
+    "Konya/kulu-B.pdf"
+   ],
+   "MERAM": [
+    "Konya/meram1-P.pdf",
+    "Konya/meram2-P.pdf",
+    "Konya/meram1-B.pdf",
+    "Konya/meram2-B.pdf"
+   ],
+   "SARAYÖNÜ": [
+    "Konya/sarayonu-P.pdf",
+    "Konya/sarayonu-B.pdf"
+   ],
+   "SELÇUKLU": [
+    "Konya/selcuklu1-P.pdf",
+    "Konya/selcuklu2-P.pdf",
+    "Konya/selcuklu1-B.pdf",
+    "Konya/selcuklu2-B.pdf"
+   ],
+   "SEYDİŞEHİR": [
+    "Konya/seydisehir-P.pdf",
+    "Konya/seydisehir-B.pdf"
+   ],
+   "TAŞKENT": [
+    "Konya/taskent-P.pdf",
+    "Konya/taskent-B.pdf"
+   ],
+   "TUZLUKÇU": [
+    "Konya/tuzlukcu-P.pdf",
+    "Konya/tuzlukcu-B.pdf"
+   ],
+   "YALIHÜYÜK": [
+    "Konya/yalihuyuk-P.pdf",
+    "Konya/yalihuyuk-B.pdf"
+   ],
+   "YUNAK": [
+    "Konya/yunak-P.pdf",
+    "Konya/yunak-B.pdf"
+   ],
+   "ÇELTİK": [
+    "Konya/celtik-P.pdf",
+    "Konya/celtik-B.pdf"
+   ],
+   "ÇUMRA": [
+    "Konya/cumra-P.pdf",
+    "Konya/cumra-B.pdf"
+   ]
+  },
+  "KÜTAHYA": {
+   "ALTINTAŞ": [
+    "Kutahya/altintas.pdf"
+   ],
+   "ASLANAPA": [
+    "Kutahya/aslanapa.pdf"
+   ],
+   "DOMANİÇ": [
+    "Kutahya/domanic.pdf"
+   ],
+   "DUMLUPINAR": [
+    "Kutahya/dumlupinar.pdf"
+   ],
+   "EMET": [
+    "Kutahya/emet.pdf"
+   ],
+   "GEDİZ": [
+    "Kutahya/gediz.pdf"
+   ],
+   "HİSARCIK": [
+    "Kutahya/hisarcik.pdf"
+   ],
+   "KÜTAHYA MERKEZ": [
+    "Kutahya/merkez.pdf"
+   ],
+   "PAZARLAR": [
+    "Kutahya/pazarlar.pdf"
+   ],
+   "SİMAV": [
+    "Kutahya/simav.pdf"
+   ],
+   "TAVŞANLI": [
+    "Kutahya/tavsanli.pdf"
+   ],
+   "ÇAVDARHİSAR": [
+    "Kutahya/cavdarhisar.pdf"
+   ],
+   "ŞAPHANE": [
+    "Kutahya/saphane.pdf"
+   ]
+  },
+  "MALATYA": {
+   "AKÇADAĞ": [
+    "Malatya/akcadag-P.pdf",
+    "Malatya/akcadag-B.pdf"
+   ],
+   "ARAPGİR": [
+    "Malatya/arapgir-P.pdf",
+    "Malatya/arapgir-B.pdf"
+   ],
+   "ARGUVAN": [
+    "Malatya/arguvan-P.pdf",
+    "Malatya/arguvan-B.pdf"
+   ],
+   "BATTALGAZİ": [
+    "Malatya/battalgazi-P.pdf",
+    "Malatya/battalgazi-B.pdf"
+   ],
+   "DARENDE": [
+    "Malatya/darende-P.pdf",
+    "Malatya/darende-B.pdf"
+   ],
+   "DOĞANYOL": [
+    "Malatya/doganyol-P.pdf",
+    "Malatya/doganyol-B.pdf"
+   ],
+   "DOĞANŞEHİR": [
+    "Malatya/dogansehir-P.pdf",
+    "Malatya/dogansehir-B.pdf"
+   ],
+   "HEKİMHAN": [
+    "Malatya/hekimhan-P.pdf",
+    "Malatya/hekimhan-B.pdf"
+   ],
+   "KALE": [
+    "Malatya/kale-P.pdf",
+    "Malatya/kale-B.pdf"
+   ],
+   "KULUNCAK": [
+    "Malatya/kuluncak-P.pdf",
+    "Malatya/kuluncak-B.pdf"
+   ],
+   "MALATYA MERKEZ": [
+    "Malatya/merkez1-P.pdf",
+    "Malatya/merkez2-P.pdf",
+    "Malatya/merkez3-P.pdf",
+    "Malatya/merkez1-B.pdf",
+    "Malatya/merkez2-B.pdf",
+    "Malatya/merkez3-B.pdf"
+   ],
+   "PÜTÜRGE": [
+    "Malatya/puturge-P.pdf",
+    "Malatya/puturge-B.pdf"
+   ],
+   "YAZIHAN": [
+    "Malatya/yazihan-P.pdf",
+    "Malatya/yazihan-B.pdf"
+   ],
+   "YEŞİLYURT": [
+    "Malatya/yesilyurt-P.pdf",
+    "Malatya/yesilyurt-B.pdf"
+   ]
+  },
+  "MANİSA": {
+   "AHMETLİ": [
+    "Manisa/ahmetli-P.pdf",
+    "Manisa/ahmetli-B.pdf"
+   ],
+   "AKHİSAR": [
+    "Manisa/akhisar-P.pdf",
+    "Manisa/akhisar-B.pdf"
+   ],
+   "ALAŞEHİR": [
+    "Manisa/alasehir-P.pdf",
+    "Manisa/alasehir-B.pdf"
+   ],
+   "DEMİRCİ": [
+    "Manisa/demirci-P.pdf",
+    "Manisa/demirci-B.pdf"
+   ],
+   "GÖLMARMARA": [
+    "Manisa/golmarmara-P.pdf",
+    "Manisa/golmarmara-B.pdf"
+   ],
+   "GÖRDES": [
+    "Manisa/gordes-P.pdf",
+    "Manisa/gordes-B.pdf"
+   ],
+   "KIRKAĞAÇ": [
+    "Manisa/kirkagac-P.pdf",
+    "Manisa/kirkagac-B.pdf"
+   ],
+   "KULA": [
+    "Manisa/kula-P.pdf",
+    "Manisa/kula-B.pdf"
+   ],
+   "KÖPRÜBAŞI": [
+    "Manisa/koprubasi-P.pdf",
+    "Manisa/koprubasi-B.pdf"
+   ],
+   "MANİSA MERKEZ": [
+    "Manisa/merkez1-P.pdf",
+    "Manisa/merkez2-P.pdf",
+    "Manisa/merkez1-B.pdf",
+    "Manisa/merkez2-B.pdf"
+   ],
+   "SALİHLİ": [
+    "Manisa/salihli-P.pdf",
+    "Manisa/salihli-B.pdf"
+   ],
+   "SARIGÖL": [
+    "Manisa/sarigol-P.pdf",
+    "Manisa/sarigol-B.pdf"
+   ],
+   "SARUHANLI": [
+    "Manisa/saruhanli-P.pdf",
+    "Manisa/saruhanli-B.pdf"
+   ],
+   "SELENDİ": [
+    "Manisa/selendi-P.pdf",
+    "Manisa/selendi-B.pdf"
+   ],
+   "SOMA": [
+    "Manisa/soma-P.pdf",
+    "Manisa/soma-B.pdf"
+   ],
+   "TURGUTLU": [
+    "Manisa/turgutlu-P.pdf",
+    "Manisa/turgutlu-B.pdf"
+   ]
+  },
+  "KAHRAMANMARAŞ": {
+   "AFŞİN": [
+    "Kahramanmaras/afsin-P.pdf",
+    "Kahramanmaras/afsin-B.pdf"
+   ],
+   "ANDIRIN": [
+    "Kahramanmaras/andirin-P.pdf",
+    "Kahramanmaras/andirin-B.pdf"
+   ],
+   "EKİNÖZÜ": [
+    "Kahramanmaras/ekinozu-P.pdf",
+    "Kahramanmaras/ekinozu-B.pdf"
+   ],
+   "ELBİSTAN": [
+    "Kahramanmaras/elbistan-P.pdf",
+    "Kahramanmaras/elbistan-B.pdf"
+   ],
+   "GÖKSUN": [
+    "Kahramanmaras/goksun-P.pdf",
+    "Kahramanmaras/goksun-B.pdf"
+   ],
+   "KAHRAMANMARAŞ MERKEZ": [
+    "Kahramanmaras/merkez1-P.pdf",
+    "Kahramanmaras/merkez2-P.pdf",
+    "Kahramanmaras/merkez3-P.pdf",
+    "Kahramanmaras/merkez1-B.pdf",
+    "Kahramanmaras/merkez2-B.pdf",
+    "Kahramanmaras/merkez3-B.pdf"
+   ],
+   "NURHAK": [
+    "Kahramanmaras/nurhak-P.pdf",
+    "Kahramanmaras/nurhak-B.pdf"
+   ],
+   "PAZARCIK": [
+    "Kahramanmaras/pazarcik-P.pdf",
+    "Kahramanmaras/pazarcik-B.pdf"
+   ],
+   "TÜRKOĞLU": [
+    "Kahramanmaras/turkoglu-P.pdf",
+    "Kahramanmaras/turkoglu-B.pdf"
+   ]
+  },
+  "MARDİN": {
+   "DARGEÇİT": [
+    "Mardin/dargecit-P.pdf",
+    "Mardin/dargecit-B.pdf"
+   ],
+   "DERİK": [
+    "Mardin/derik-P.pdf",
+    "Mardin/derik-B.pdf"
+   ],
+   "KIZILTEPE": [
+    "Mardin/kiziltepe-P.pdf",
+    "Mardin/kiziltepe-B.pdf"
+   ],
+   "MARDİN MERKEZ": [
+    "Mardin/merkez-P.pdf",
+    "Mardin/merkez-B.pdf"
+   ],
+   "MAZIDAĞI": [
+    "Mardin/mazidagi-P.pdf",
+    "Mardin/mazidagi-B.pdf"
+   ],
+   "MİDYAT": [
+    "Mardin/midyat-P.pdf",
+    "Mardin/midyat-B.pdf"
+   ],
+   "NUSAYBİN": [
+    "Mardin/nusaybin-P.pdf",
+    "Mardin/nusaybin-B.pdf"
+   ],
+   "SAVUR": [
+    "Mardin/savur-P.pdf",
+    "Mardin/savur-B.pdf"
+   ],
+   "YEŞİLLİ": [
+    "Mardin/yesilli-P.pdf",
+    "Mardin/yesilli-B.pdf"
+   ],
+   "ÖMERLİ": [
+    "Mardin/omerli-P.pdf",
+    "Mardin/omerli-B.pdf"
+   ]
+  },
+  "MUĞLA": {
+   "BODRUM": [
+    "Mugla/bodrum-P.pdf",
+    "Mugla/bodrum-B.pdf"
+   ],
+   "DALAMAN": [
+    "Mugla/dalaman-P.pdf",
+    "Mugla/dalaman-B.pdf"
+   ],
+   "DATÇA": [
+    "Mugla/datca-P.pdf",
+    "Mugla/datca-B.pdf"
+   ],
+   "FETHİYE": [
+    "Mugla/fethiye-P.pdf",
+    "Mugla/fethiye-B.pdf"
+   ],
+   "KAVAKLIDERE": [
+    "Mugla/kavaklidere-P.pdf",
+    "Mugla/kavaklidere-B.pdf"
+   ],
+   "KÖYCEĞİZ": [
+    "Mugla/koycegiz-P.pdf",
+    "Mugla/koycegiz-B.pdf"
+   ],
+   "MARMARİS": [
+    "Mugla/marmaris-P.pdf",
+    "Mugla/marmaris-B.pdf"
+   ],
+   "MUĞLA MERKEZ": [
+    "Mugla/merkez-P.pdf",
+    "Mugla/merkez-B.pdf"
+   ],
+   "MİLAS": [
+    "Mugla/milas-P.pdf",
+    "Mugla/milas-B.pdf"
+   ],
+   "ORTACA": [
+    "Mugla/ortaca-P.pdf",
+    "Mugla/ortaca-B.pdf"
+   ],
+   "ULA": [
+    "Mugla/ula-P.pdf",
+    "Mugla/ula-B.pdf"
+   ],
+   "YATAĞAN": [
+    "Mugla/yatagan-P.pdf",
+    "Mugla/yatagan-B.pdf"
+   ]
+  },
+  "MUŞ": {
+   "BULANIK": [
+    "Mus/bulanik-P.pdf",
+    "Mus/bulanik-B.pdf"
+   ],
+   "HASKÖY": [
+    "Mus/haskoy-P.pdf",
+    "Mus/haskoy-B.pdf"
+   ],
+   "KORKUT": [
+    "Mus/korkut-P.pdf",
+    "Mus/korkut-B.pdf"
+   ],
+   "MALAZGİRT": [
+    "Mus/malazgirt-P.pdf",
+    "Mus/malazgirt-B.pdf"
+   ],
+   "MUŞ MERKEZ": [
+    "Mus/merkez-P.pdf",
+    "Mus/merkez-B.pdf"
+   ],
+   "VARTO": [
+    "Mus/varto-P.pdf",
+    "Mus/varto-B.pdf"
+   ]
+  },
+  "NEVŞEHİR": {
+   "ACIGÖL": [
+    "Nevsehir/acigol.pdf"
+   ],
+   "AVANOS": [
+    "Nevsehir/avanos.pdf"
+   ],
+   "DERİNKUYU": [
+    "Nevsehir/derinkuyu.pdf"
+   ],
+   "GÜLŞEHİR": [
+    "Nevsehir/gulsehir.pdf"
+   ],
+   "HACIBEKTAŞ": [
+    "Nevsehir/hacibektas.pdf"
+   ],
+   "KOZAKLI": [
+    "Nevsehir/kozakli.pdf"
+   ],
+   "NEVŞEHİR MERKEZ": [
+    "Nevsehir/merkez.pdf"
+   ],
+   "ÜRGÜP": [
+    "Nevsehir/urgup.pdf"
+   ]
+  },
+  "NİĞDE": {
+   "ALTUNHİSAR": [
+    "Nigde/altunhisar.pdf"
+   ],
+   "BOR": [
+    "Nigde/bor.pdf"
+   ],
+   "NİĞDE MERKEZ": [
+    "Nigde/merkez.pdf"
+   ],
+   "ULUKIŞLA": [
+    "Nigde/ulukisla.pdf"
+   ],
+   "ÇAMARDI": [
+    "Nigde/camardi.pdf"
+   ],
+   "ÇİFTLİK": [
+    "Nigde/ciftlik.pdf"
+   ]
+  },
+  "ORDU": {
+   "AKKUŞ": [
+    "Ordu/akkus-P.pdf",
+    "Ordu/akkus-B.pdf"
+   ],
+   "AYBASTI": [
+    "Ordu/aybasti-P.pdf",
+    "Ordu/aybasti-B.pdf"
+   ],
+   "FATSA": [
+    "Ordu/fatsa-P.pdf",
+    "Ordu/fatsa-B.pdf"
+   ],
+   "GÖLKÖY": [
+    "Ordu/golkoy-P.pdf",
+    "Ordu/golkoy-B.pdf"
+   ],
+   "GÜLYALI": [
+    "Ordu/gulyali-P.pdf",
+    "Ordu/gulyali-B.pdf"
+   ],
+   "GÜRGENTEPE": [
+    "Ordu/gurgentepe-P.pdf",
+    "Ordu/gurgentepe-B.pdf"
+   ],
+   "KABADÜZ": [
+    "Ordu/kabaduz-P.pdf",
+    "Ordu/kabaduz-B.pdf"
+   ],
+   "KABATAŞ": [
+    "Ordu/kabatas-P.pdf",
+    "Ordu/kabatas-B.pdf"
+   ],
+   "KORGAN": [
+    "Ordu/korgan-P.pdf",
+    "Ordu/korgan-B.pdf"
+   ],
+   "KUMRU": [
+    "Ordu/kumru-P.pdf",
+    "Ordu/kumru-B.pdf"
+   ],
+   "MESUDİYE": [
+    "Ordu/mesudiye-P.pdf",
+    "Ordu/mesudiye-B.pdf"
+   ],
+   "ORDU MERKEZ": [
+    "Ordu/merkez-P.pdf",
+    "Ordu/merkez-B.pdf"
+   ],
+   "PERŞEMBE": [
+    "Ordu/persembe-P.pdf",
+    "Ordu/persembe-B.pdf"
+   ],
+   "ULUBEY": [
+    "Ordu/ulubey-P.pdf",
+    "Ordu/ulubey-B.pdf"
+   ],
+   "ÇAMAŞ": [
+    "Ordu/camas-P.pdf",
+    "Ordu/camas-B.pdf"
+   ],
+   "ÇATALPINAR": [
+    "Ordu/catalpinar-P.pdf",
+    "Ordu/catalpinar-B.pdf"
+   ],
+   "ÇAYBAŞI": [
+    "Ordu/caybasi-P.pdf",
+    "Ordu/caybasi-B.pdf"
+   ],
+   "ÜNYE": [
+    "Ordu/unye-P.pdf",
+    "Ordu/unye-B.pdf"
+   ],
+   "İKİZCE": [
+    "Ordu/ikizce-P.pdf",
+    "Ordu/ikizce-B.pdf"
+   ]
+  },
+  "RİZE": {
+   "ARDEŞEN": [
+    "Rize/ardesen.pdf"
+   ],
+   "DEREPAZARI": [
+    "Rize/derepazari.pdf"
+   ],
+   "FINDIKLI": [
+    "Rize/findikli.pdf"
+   ],
+   "GÜNEYSU": [
+    "Rize/guneysu.pdf"
+   ],
+   "HEMŞİN": [
+    "Rize/hemsin.pdf"
+   ],
+   "KALKANDERE": [
+    "Rize/kalkandere.pdf"
+   ],
+   "PAZAR": [
+    "Rize/pazar.pdf"
+   ],
+   "RİZE MERKEZ": [
+    "Rize/merkez.pdf"
+   ],
+   "ÇAMLIHEMŞİN": [
+    "Rize/camlihemsin.pdf"
+   ],
+   "ÇAYELİ": [
+    "Rize/cayeli.pdf"
+   ],
+   "İKİZDERE": [
+    "Rize/ikizdere.pdf"
+   ],
+   "İYİDERE": [
+    "Rize/iyidere.pdf"
+   ]
+  },
+  "SAKARYA": {
+   "AKYAZI": [
+    "Sakarya/akyazi.pdf"
+   ],
+   "FERİZLİ": [
+    "Sakarya/ferizli.pdf"
+   ],
+   "GEYVE": [
+    "Sakarya/geyve.pdf"
+   ],
+   "HENDEK": [
+    "Sakarya/hendek.pdf"
+   ],
+   "KARAPÜRÇEK": [
+    "Sakarya/karapurcek.pdf"
+   ],
+   "KARASU": [
+    "Sakarya/karasu.pdf"
+   ],
+   "KAYNARCA": [
+    "Sakarya/kaynarca.pdf"
+   ],
+   "KOCAALİ": [
+    "Sakarya/kocaali.pdf"
+   ],
+   "PAMUKOVA": [
+    "Sakarya/pamukova.pdf"
+   ],
+   "SAPANCA": [
+    "Sakarya/sapanca.pdf"
+   ],
+   "SÖĞÜTLÜ": [
+    "Sakarya/sogutlu.pdf"
+   ],
+   "TARAKLI": [
+    "Sakarya/tarakli.pdf"
+   ],
+   "MERKEZ": [
+    "Sakarya/merkez1.pdf",
+    "Sakarya/merkez2.pdf"
+   ]
+  },
+  "SAMSUN": {
+   "ALAÇAM": [
+    "Samsun/alacam-P.pdf",
+    "Samsun/alacam-B.pdf"
+   ],
+   "ASARCIK": [
+    "Samsun/asarcik-P.pdf",
+    "Samsun/asarcik-B.pdf"
+   ],
+   "AYVACIK": [
+    "Samsun/ayvacik-P.pdf",
+    "Samsun/ayvacik-B.pdf"
+   ],
+   "BAFRA": [
+    "Samsun/bafra-P.pdf",
+    "Samsun/bafra-B.pdf"
+   ],
+   "HAVZA": [
+    "Samsun/havza-P.pdf",
+    "Samsun/havza-B.pdf"
+   ],
+   "KAVAK": [
+    "Samsun/kavak-P.pdf",
+    "Samsun/kavak-B.pdf"
+   ],
+   "LADİK": [
+    "Samsun/ladik-P.pdf",
+    "Samsun/ladik-B.pdf"
+   ],
+   "ONDOKUZMAYIS": [
+    "Samsun/ondokuzmayis-P.pdf",
+    "Samsun/ondokuzmayis-B.pdf"
+   ],
+   "SALIPAZARI": [
+    "Samsun/salipazari-P.pdf",
+    "Samsun/salipazari-B.pdf"
+   ],
+   "TEKKEKÖY": [
+    "Samsun/tekkekoy-P.pdf",
+    "Samsun/tekkekoy-B.pdf"
+   ],
+   "TERME": [
+    "Samsun/terme-P.pdf",
+    "Samsun/terme-B.pdf"
+   ],
+   "VEZİRKÖPRÜ": [
+    "Samsun/vezirkopru-P.pdf",
+    "Samsun/vezirkopru-B.pdf"
+   ],
+   "YAKAKENT": [
+    "Samsun/yakakent-P.pdf",
+    "Samsun/yakakent-B.pdf"
+   ],
+   "ÇARŞAMBA": [
+    "Samsun/carsamba-P.pdf",
+    "Samsun/carsamba-B.pdf"
+   ],
+   "MERKEZ": [
+    "Samsun/merkez1-P.pdf",
+    "Samsun/merkez2-P.pdf",
+    "Samsun/merkez1-B.pdf",
+    "Samsun/merkez2-B.pdf"
+   ]
+  },
+  "SİİRT": {
+   "BAYKAN": [
+    "Siirt/baykan-P.pdf",
+    "Siirt/baykan-B.pdf"
+   ],
+   "ERUH": [
+    "Siirt/eruh-P.pdf",
+    "Siirt/eruh-B.pdf"
+   ],
+   "KURTALAN": [
+    "Siirt/kurtalan-P.pdf",
+    "Siirt/kurtalan-B.pdf"
+   ],
+   "PERVARİ": [
+    "Siirt/pervari-P.pdf",
+    "Siirt/pervari-B.pdf"
+   ],
+   "SİİRT MERKEZ": [
+    "Siirt/merkez-P.pdf",
+    "Siirt/merkez-B.pdf"
+   ],
+   "TİLLO": [
+    "Siirt/aydinlar-P.pdf",
+    "Siirt/aydinlar-B.pdf"
+   ],
+   "ŞİRVAN": [
+    "Siirt/sirvan-P.pdf",
+    "Siirt/sirvan-B.pdf"
+   ]
+  },
+  "SİNOP": {
+   "AYANCIK": [
+    "Sinop/ayancik.pdf"
+   ],
+   "BOYABAT": [
+    "Sinop/boyabat.pdf"
+   ],
+   "DURAĞAN": [
+    "Sinop/duragan.pdf"
+   ],
+   "DİKMEN": [
+    "Sinop/dikmen.pdf"
+   ],
+   "ERFELEK": [
+    "Sinop/erfelek.pdf"
+   ],
+   "GERZE": [
+    "Sinop/gerze.pdf"
+   ],
+   "SARAYDÜZÜ": [
+    "Sinop/sarayduzu.pdf"
+   ],
+   "SİNOP MERKEZ": [
+    "Sinop/merkez.pdf"
+   ],
+   "TÜRKELİ": [
+    "Sinop/turkeli.pdf"
+   ]
+  },
+  "SİVAS": {
+   "AKINCILAR": [
+    "Sivas/akincilar.pdf"
+   ],
+   "ALTINYAYLA": [
+    "Sivas/altinyayla.pdf"
+   ],
+   "DOĞANŞAR": [
+    "Sivas/dogansar.pdf"
+   ],
+   "DİVRİĞİ": [
+    "Sivas/divrigi.pdf"
+   ],
+   "GEMEREK": [
+    "Sivas/gemerek.pdf"
+   ],
+   "GÖLOVA": [
+    "Sivas/golova.pdf"
+   ],
+   "GÜRÜN": [
+    "Sivas/gurun.pdf"
+   ],
+   "HAFİK": [
+    "Sivas/hafik.pdf"
+   ],
+   "KANGAL": [
+    "Sivas/kangal.pdf"
+   ],
+   "KOYULHİSAR": [
+    "Sivas/koyulhisar.pdf"
+   ],
+   "SUŞEHRİ": [
+    "Sivas/susehri.pdf"
+   ],
+   "SİVAS MERKEZ": [
+    "Sivas/merkez1.pdf",
+    "Sivas/merkez2.pdf"
+   ],
+   "ULAŞ": [
+    "Sivas/ulas.pdf"
+   ],
+   "YILDIZELİ": [
+    "Sivas/yildizeli.pdf"
+   ],
+   "ZARA": [
+    "Sivas/zara.pdf"
+   ],
+   "İMRANLI": [
+    "Sivas/imranli.pdf"
+   ],
+   "ŞARKIŞLA": [
+    "Sivas/sarkisla.pdf"
+   ]
+  },
+  "TEKİRDAĞ": {
+   "HAYRABOLU": [
+    "Tekirdag/hayrabolu.pdf"
+   ],
+   "MALKARA": [
+    "Tekirdag/malkara.pdf"
+   ],
+   "MARMARAEREĞLİSİ": [
+    "Tekirdag/marmaraereglisi.pdf"
+   ],
+   "MURATLI": [
+    "Tekirdag/muratli.pdf"
+   ],
+   "SARAY": [
+    "Tekirdag/saray.pdf"
+   ],
+   "TEKİRDAĞ MERKEZ": [
+    "Tekirdag/merkez.pdf"
+   ],
+   "ÇERKEZKÖY": [
+    "Tekirdag/cerkezkoy.pdf"
+   ],
+   "ÇORLU": [
+    "Tekirdag/corlu.pdf"
+   ],
+   "ŞARKÖY": [
+    "Tekirdag/sarkoy.pdf"
+   ]
+  },
+  "TOKAT": {
+   "ALMUS": [
+    "Tokat/almus.pdf"
+   ],
+   "ARTOVA": [
+    "Tokat/artova.pdf"
+   ],
+   "BAŞÇİFTLİK": [
+    "Tokat/basciftlik.pdf"
+   ],
+   "ERBAA": [
+    "Tokat/erbaa.pdf"
+   ],
+   "NİKSAR": [
+    "Tokat/niksar.pdf"
+   ],
+   "PAZAR": [
+    "Tokat/pazar.pdf"
+   ],
+   "REŞADİYE": [
+    "Tokat/resadiye.pdf"
+   ],
+   "SULUSARAY": [
+    "Tokat/sulusaray.pdf"
+   ],
+   "TOKAT MERKEZ": [
+    "Tokat/merkez.pdf"
+   ],
+   "TURHAL": [
+    "Tokat/turhal.pdf"
+   ],
+   "YEŞİLYURT": [
+    "Tokat/yesilyurt.pdf"
+   ],
+   "ZİLE": [
+    "Tokat/zile.pdf"
+   ]
+  },
+  "TRABZON": {
+   "AKÇAABAT": [
+    "Trabzon/akcaabat-P.pdf",
+    "Trabzon/akcaabat-B.pdf"
+   ],
+   "ARAKLI": [
+    "Trabzon/arakli-P.pdf",
+    "Trabzon/arakli-B.pdf"
+   ],
+   "ARSİN": [
+    "Trabzon/arsin-P.pdf",
+    "Trabzon/arsin-B.pdf"
+   ],
+   "BEŞİKDÜZÜ": [
+    "Trabzon/besikduzu-P.pdf",
+    "Trabzon/besikduzu-B.pdf"
+   ],
+   "DERNEKPAZARI": [
+    "Trabzon/dernekpazari-P.pdf",
+    "Trabzon/dernekpazari-B.pdf"
+   ],
+   "DÜZKÖY": [
+    "Trabzon/duzkoy-P.pdf",
+    "Trabzon/duzkoy-B.pdf"
+   ],
+   "HAYRAT": [
+    "Trabzon/hayrat-P.pdf",
+    "Trabzon/hayrat-B.pdf"
+   ],
+   "KÖPRÜBAŞI": [
+    "Trabzon/koprubasi-P.pdf",
+    "Trabzon/koprubasi-B.pdf"
+   ],
+   "MAÇKA": [
+    "Trabzon/macka-P.pdf",
+    "Trabzon/macka-B.pdf"
+   ],
+   "OF": [
+    "Trabzon/of-P.pdf",
+    "Trabzon/of-B.pdf"
+   ],
+   "SÜRMENE": [
+    "Trabzon/surmene-P.pdf",
+    "Trabzon/surmene-B.pdf"
+   ],
+   "TONYA": [
+    "Trabzon/tonya-P.pdf",
+    "Trabzon/tonya-B.pdf"
+   ],
+   "TRABZON MERKEZ": [
+    "Trabzon/merkez1-P.pdf",
+    "Trabzon/merkez2-P.pdf",
+    "Trabzon/merkez1-B.pdf",
+    "Trabzon/merkez2-B.pdf"
+   ],
+   "VAKFIKEBİR": [
+    "Trabzon/vakfikebir-P.pdf",
+    "Trabzon/vakfikebir-B.pdf"
+   ],
+   "YOMRA": [
+    "Trabzon/yomra-P.pdf",
+    "Trabzon/yomra-B.pdf"
+   ],
+   "ÇARŞIBAŞI": [
+    "Trabzon/carsibasi-P.pdf",
+    "Trabzon/carsibasi-B.pdf"
+   ],
+   "ÇAYKARA": [
+    "Trabzon/caykara-P.pdf",
+    "Trabzon/caykara-B.pdf"
+   ],
+   "ŞALPAZARI": [
+    "Trabzon/salpazari-P.pdf",
+    "Trabzon/salpazari-B.pdf"
+   ]
+  },
+  "TUNCELİ": {
+   "HOZAT": [
+    "Tunceli/hozat-P.pdf",
+    "Tunceli/hozat-B.pdf"
+   ],
+   "MAZGİRT": [
+    "Tunceli/mazgirt-P.pdf",
+    "Tunceli/mazgirt-B.pdf"
+   ],
+   "NAZIMİYE": [
+    "Tunceli/nazimiye-P.pdf",
+    "Tunceli/nazimiye-B.pdf"
+   ],
+   "OVACIK": [
+    "Tunceli/ovacik-P.pdf",
+    "Tunceli/ovacik-B.pdf"
+   ],
+   "PERTEK": [
+    "Tunceli/pertek-P.pdf",
+    "Tunceli/pertek-B.pdf"
+   ],
+   "PÜLÜMÜR": [
+    "Tunceli/pulumur-P.pdf",
+    "Tunceli/pulumur-B.pdf"
+   ],
+   "TUNCELİ MERKEZ": [
+    "Tunceli/merkez-P.pdf",
+    "Tunceli/merkez-B.pdf"
+   ],
+   "ÇEMİŞGEZEK": [
+    "Tunceli/cemisgezek-P.pdf",
+    "Tunceli/cemisgezek-B.pdf"
+   ]
+  },
+  "ŞANLIURFA": {
+   "AKÇAKALE": [
+    "Sanliurfa/akcakale-P.pdf",
+    "Sanliurfa/akcakale-B.pdf"
+   ],
+   "BOZOVA": [
+    "Sanliurfa/bozova-P.pdf",
+    "Sanliurfa/bozova-B.pdf"
+   ],
+   "BİRECİK": [
+    "Sanliurfa/birecik-P.pdf",
+    "Sanliurfa/birecik-B.pdf"
+   ],
+   "CEYLANPINAR": [
+    "Sanliurfa/ceylanpinar-P.pdf",
+    "Sanliurfa/ceylanpinar-B.pdf"
+   ],
+   "HALFETİ": [
+    "Sanliurfa/halfeti-P.pdf",
+    "Sanliurfa/halfeti-B.pdf"
+   ],
+   "HARRAN": [
+    "Sanliurfa/harran-P.pdf",
+    "Sanliurfa/harran-B.pdf"
+   ],
+   "HİLVAN": [
+    "Sanliurfa/hilvan-P.pdf",
+    "Sanliurfa/hilvan-B.pdf"
+   ],
+   "SURUÇ": [
+    "Sanliurfa/suruc-P.pdf",
+    "Sanliurfa/suruc-B.pdf"
+   ],
+   "SİVEREK": [
+    "Sanliurfa/siverek-P.pdf",
+    "Sanliurfa/siverek-B.pdf"
+   ],
+   "VİRANŞEHİR": [
+    "Sanliurfa/viransehir-P.pdf",
+    "Sanliurfa/viransehir-B.pdf"
+   ],
+   "ŞANLIURFA MERKEZ": [
+    "Sanliurfa/merkez1-P.pdf",
+    "Sanliurfa/merkez2-P.pdf",
+    "Sanliurfa/merkez3-P.pdf",
+    "Sanliurfa/merkez1-B.pdf",
+    "Sanliurfa/merkez2-B.pdf",
+    "Sanliurfa/merkez3-B.pdf"
+   ]
+  },
+  "UŞAK": {
+   "BANAZ": [
+    "Usak/banaz.pdf"
+   ],
+   "EŞME": [
+    "Usak/esme.pdf"
+   ],
+   "KARAHALLI": [
+    "Usak/karahalli.pdf"
+   ],
+   "SİVASLI": [
+    "Usak/sivasli.pdf"
+   ],
+   "ULUBEY": [
+    "Usak/ulubey.pdf"
+   ],
+   "UŞAK MERKEZ": [
+    "Usak/merkez.pdf"
+   ]
+  },
+  "VAN": {
+   "BAHÇESARAY": [
+    "Van/bahcesaray-P.pdf",
+    "Van/bahcesaray-B.pdf"
+   ],
+   "BAŞKALE": [
+    "Van/baskale-P.pdf",
+    "Van/baskale-B.pdf"
+   ],
+   "EDREMİT": [
+    "Van/edremit-P.pdf",
+    "Van/edremit-B.pdf"
+   ],
+   "ERCİŞ": [
+    "Van/ercis-P.pdf",
+    "Van/ercis-B.pdf"
+   ],
+   "GEVAŞ": [
+    "Van/gevas-P.pdf",
+    "Van/gevas-B.pdf"
+   ],
+   "GÜRPINAR": [
+    "Van/gurpinar-P.pdf",
+    "Van/gurpinar-B.pdf"
+   ],
+   "MURADİYE": [
+    "Van/muradiye-P.pdf",
+    "Van/muradiye-B.pdf"
+   ],
+   "SARAY": [
+    "Van/saray-P.pdf",
+    "Van/saray-B.pdf"
+   ],
+   "VAN MERKEZ": [
+    "Van/merkez1-P.pdf",
+    "Van/merkez2-P.pdf",
+    "Van/merkez1-B.pdf",
+    "Van/merkez2-B.pdf"
+   ],
+   "ÇALDIRAN": [
+    "Van/caldiran-P.pdf",
+    "Van/caldiran-B.pdf"
+   ],
+   "ÇATAK": [
+    "Van/catak-P.pdf",
+    "Van/catak-B.pdf"
+   ],
+   "ÖZALP": [
+    "Van/ozalp-P.pdf",
+    "Van/ozalp-B.pdf"
+   ]
+  },
+  "YOZGAT": {
+   "AKDAĞMADENİ": [
+    "Yozgat/akdagmadeni.pdf"
+   ],
+   "AYDINCIK": [
+    "Yozgat/aydincik.pdf"
+   ],
+   "BOĞAZLIYAN": [
+    "Yozgat/bogazliyan.pdf"
+   ],
+   "KADIŞEHRİ": [
+    "Yozgat/kadisehri.pdf"
+   ],
+   "SARAYKENT": [
+    "Yozgat/saraykent.pdf"
+   ],
+   "SARIKAYA": [
+    "Yozgat/sarikaya.pdf"
+   ],
+   "SORGUN": [
+    "Yozgat/sorgun.pdf"
+   ],
+   "YENİFAKILI": [
+    "Yozgat/yenifakili.pdf"
+   ],
+   "YERKÖY": [
+    "Yozgat/yerkoy.pdf"
+   ],
+   "YOZGAT MERKEZ": [
+    "Yozgat/merkez.pdf"
+   ],
+   "ÇANDIR": [
+    "Yozgat/candir.pdf"
+   ],
+   "ÇAYIRALAN": [
+    "Yozgat/cayiralan.pdf"
+   ],
+   "ÇEKEREK": [
+    "Yozgat/cekerek.pdf"
+   ],
+   "ŞEFAATLİ": [
+    "Yozgat/sefaatli.pdf"
+   ]
+  },
+  "ZONGULDAK": {
+   "ALAPLI": [
+    "Zonguldak/alapli.pdf"
+   ],
+   "DEVREK": [
+    "Zonguldak/devrek.pdf"
+   ],
+   "EREĞLİ": [
+    "Zonguldak/eregli.pdf"
+   ],
+   "GÖKÇEBEY": [
+    "Zonguldak/gokcebey.pdf"
+   ],
+   "ZONGULDAK MERKEZ": [
+    "Zonguldak/merkez1.pdf",
+    "Zonguldak/merkez2.pdf"
+   ],
+   "ÇAYCUMA": [
+    "Zonguldak/caycuma.pdf"
+   ]
+  },
+  "AKSARAY": {
+   "AKSARAY MERKEZ": [
+    "Aksaray/merkez.pdf"
+   ],
+   "AĞAÇÖREN": [
+    "Aksaray/agacoren.pdf"
+   ],
+   "ESKİL": [
+    "Aksaray/eskil.pdf"
+   ],
+   "GÜLAĞAÇ": [
+    "Aksaray/gulagac.pdf"
+   ],
+   "GÜZELYURT": [
+    "Aksaray/guzelyurt.pdf"
+   ],
+   "ORTAKÖY": [
+    "Aksaray/ortakoy.pdf"
+   ],
+   "SARIYAHŞİ": [
+    "Aksaray/sariyahsi.pdf"
+   ]
+  },
+  "BAYBURT": {
+   "AYDINTEPE": [
+    "Bayburt/aydintepe.pdf"
+   ],
+   "BAYBURT MERKEZ": [
+    "Bayburt/merkez.pdf"
+   ],
+   "DEMİRÖZÜ": [
+    "Bayburt/demirozu.pdf"
+   ]
+  },
+  "KARAMAN": {
+   "AYRANCI": [
+    "Karaman/ayranci.pdf"
+   ],
+   "BAŞYAYLA": [
+    "Karaman/basyayla.pdf"
+   ],
+   "ERMENEK": [
+    "Karaman/ermenek.pdf"
+   ],
+   "KARAMAN MERKEZ": [
+    "Karaman/merkez.pdf"
+   ],
+   "KAZIMKARABEKİR": [
+    "Karaman/kazimkarabekir.pdf"
+   ],
+   "SARIVELİLER": [
+    "Karaman/sariveliler.pdf"
+   ]
+  },
+  "KIRIKKALE": {
+   "BAHŞILI": [
+    "Kirikkale/bahsili.pdf"
+   ],
+   "BALIŞEYH": [
+    "Kirikkale/baliseyh.pdf"
+   ],
+   "DELİCE": [
+    "Kirikkale/delice.pdf"
+   ],
+   "KARAKEÇİLİ": [
+    "Kirikkale/karakecili.pdf"
+   ],
+   "KESKİN": [
+    "Kirikkale/keskin.pdf"
+   ],
+   "KIRIKKALE MERKEZ": [
+    "Kirikkale/merkez1.pdf",
+    "Kirikkale/merkez2.pdf"
+   ],
+   "SULAKYURT": [
+    "Kirikkale/sulakyurt.pdf"
+   ],
+   "YAHŞİHAN": [
+    "Kirikkale/yahsihan.pdf"
+   ],
+   "ÇELEBİ": [
+    "Kirikkale/celebi.pdf"
+   ]
+  },
+  "BATMAN": {
+   "BATMAN MERKEZ": [
+    "Batman/merkez1-P.pdf",
+    "Batman/merkez2-P.pdf",
+    "Batman/merkez1-B.pdf",
+    "Batman/merkez2-B.pdf"
+   ],
+   "BEŞİRİ": [
+    "Batman/besiri-P.pdf",
+    "Batman/besiri-B.pdf"
+   ],
+   "GERCÜŞ": [
+    "Batman/gercus-P.pdf",
+    "Batman/gercus-B.pdf"
+   ],
+   "HASANKEYF": [
+    "Batman/hasankeyf-P.pdf",
+    "Batman/hasankeyf-B.pdf"
+   ],
+   "KOZLUK": [
+    "Batman/kozluk-P.pdf",
+    "Batman/kozluk-B.pdf"
+   ],
+   "SASON": [
+    "Batman/sason-P.pdf",
+    "Batman/sason-B.pdf"
+   ]
+  },
+  "ŞIRNAK": {
+   "BEYTÜŞŞEBAP": [
+    "Sirnak/beytussebap.pdf"
+   ],
+   "CİZRE": [
+    "Sirnak/cizre.pdf"
+   ],
+   "GÜÇLÜKONAK": [
+    "Sirnak/guclukonak.pdf"
+   ],
+   "SİLOPİ": [
+    "Sirnak/silopi.pdf"
+   ],
+   "ULUDERE": [
+    "Sirnak/uludere.pdf"
+   ],
+   "İDİL": [
+    "Sirnak/idil.pdf"
+   ],
+   "ŞIRNAK MERKEZ": [
+    "Sirnak/merkez.pdf"
+   ]
+  },
+  "BARTIN": {
+   "AMASRA": [
+    "Bartin/amasra.pdf"
+   ],
+   "BARTIN MERKEZ": [
+    "Bartin/merkez.pdf"
+   ],
+   "KURUCAŞİLE": [
+    "Bartin/kurucasile.pdf"
+   ],
+   "ULUS": [
+    "Bartin/ulus.pdf"
+   ]
+  },
+  "ARDAHAN": {
+   "ARDAHAN MERKEZ": [
+    "Ardahan/merkez.pdf"
+   ],
+   "DAMAL": [
+    "Ardahan/damal.pdf"
+   ],
+   "GÖLE": [
+    "Ardahan/gole.pdf"
+   ],
+   "HANAK": [
+    "Ardahan/hanak.pdf"
+   ],
+   "POSOF": [
+    "Ardahan/posof.pdf"
+   ],
+   "ÇILDIR": [
+    "Ardahan/cildir.pdf"
+   ]
+  },
+  "IĞDIR": {
+   "ARALIK": [
+    "Igdir/aralik.pdf"
+   ],
+   "IĞDIR MERKEZ": [
+    "Igdir/merkez.pdf"
+   ],
+   "KARAKOYUNLU": [
+    "Igdir/karakoyunlu.pdf"
+   ],
+   "TUZLUCA": [
+    "Igdir/tuzluca.pdf"
+   ]
+  },
+  "YALOVA": {
+   "ALTINOVA": [
+    "Yalova/altinova.pdf"
+   ],
+   "ARMUTLU": [
+    "Yalova/armutlu.pdf"
+   ],
+   "TERMAL": [
+    "Yalova/termal.pdf"
+   ],
+   "YALOVA MERKEZ": [
+    "Yalova/merkez.pdf"
+   ],
+   "ÇINARCIK": [
+    "Yalova/cinarcik.pdf"
+   ],
+   "ÇİFTLİKKÖY": [
+    "Yalova/ciftlikkoy.pdf"
+   ]
+  },
+  "KARABÜK": {
+   "EFLANİ": [
+    "Karabuk/eflani.pdf"
+   ],
+   "ESKİPAZAR": [
+    "Karabuk/eskipazar.pdf"
+   ],
+   "KARABÜK MERKEZ": [
+    "Karabuk/merkez.pdf"
+   ],
+   "OVACIK": [
+    "Karabuk/ovacik.pdf"
+   ],
+   "SAFRANBOLU": [
+    "Karabuk/safranbolu.pdf"
+   ],
+   "YENİCE": [
+    "Karabuk/yenice.pdf"
+   ]
+  },
+  "KİLİS": {
+   "ELBEYLİ": [
+    "Kilis/elbeyli.pdf"
+   ],
+   "KİLİS MERKEZ": [
+    "Kilis/merkez.pdf"
+   ],
+   "MUSABEYLİ": [
+    "Kilis/musabeyli.pdf"
+   ],
+   "POLATELİ": [
+    "Kilis/polateli.pdf"
+   ]
+  },
+  "OSMANİYE": {
+   "BAHÇE": [
+    "Osmaniye/bahce.pdf"
+   ],
+   "DÜZİÇİ": [
+    "Osmaniye/duzici.pdf"
+   ],
+   "HASANBEYLİ": [
+    "Osmaniye/hasanbeyli.pdf"
+   ],
+   "KADİRLİ": [
+    "Osmaniye/kadirli.pdf"
+   ],
+   "OSMANİYE MERKEZ": [
+    "Osmaniye/merkez.pdf"
+   ],
+   "SUMBAS": [
+    "Osmaniye/sumbas.pdf"
+   ],
+   "TOPRAKKALE": [
+    "Osmaniye/toprakkale.pdf"
+   ]
+  },
+  "DÜZCE": {
+   "AKÇAKOCA": [
+    "Duzce/akcakoca.pdf"
+   ],
+   "CUMAYERİ": [
+    "Duzce/cumayeri.pdf"
+   ],
+   "DÜZCE MERKEZ": [
+    "Duzce/merkez.pdf"
+   ],
+   "GÖLYAKA": [
+    "Duzce/golyaka.pdf"
+   ],
+   "GÜMÜŞOVA": [
+    "Duzce/gumusova.pdf"
+   ],
+   "KAYNAŞLI": [
+    "Duzce/kaynasli.pdf"
+   ],
+   "YIĞILCA": [
+    "Duzce/yigilca.pdf"
+   ],
+   "ÇİLİMLİ": [
+    "Duzce/cilimli.pdf"
+   ]
+  }
+ },
+ "bulunamayan": {
+  "ADANA": [
+   "SARIÇAM",
+   "ÇUKUROVA"
+  ],
+  "ANKARA": [
+   "PURSAKLAR"
+  ],
+  "ANTALYA": [
+   "AKSU",
+   "DÖŞEMEALTI",
+   "KEPEZ",
+   "KONYAALTI",
+   "MURATPAŞA"
+  ],
+  "DENİZLİ": [
+   "PAMUKKALE"
+  ],
+  "DİYARBAKIR": [
+   "BAĞLAR",
+   "KAYAPINAR",
+   "SUR",
+   "YENİŞEHİR"
+  ],
+  "ERZURUM": [
+   "HORASAN",
+   "PALANDÖKEN",
+   "YAKUTİYE"
+  ],
+  "ESKİŞEHİR": [
+   "ODUNPAZARI",
+   "TEPEBAŞI"
+  ],
+  "MERSİN": [
+   "AKDENİZ",
+   "MEZİTLİ",
+   "TOROSLAR",
+   "YENİŞEHİR"
+  ],
+  "İSTANBUL": [
+   "ARNAVUTKÖY",
+   "ATAŞEHİR",
+   "BAŞAKŞEHİR",
+   "BEYLİKDÜZÜ",
+   "ESENYURT",
+   "SANCAKTEPE",
+   "SULTANGAZİ",
+   "ÇEKMEKÖY"
+  ],
+  "İZMİR": [
+   "BAYRAKLI",
+   "KARABAĞLAR"
+  ],
+  "KOCAELİ": [
+   "BAŞİSKELE",
+   "DARICA",
+   "DİLOVASI",
+   "KARTEPE",
+   "ÇAYIROVA",
+   "İZMİT"
+  ],
+  "KAHRAMANMARAŞ": [
+   "ÇAĞLAYANCERİT"
+  ],
+  "SAKARYA": [
+   "ADAPAZARI",
+   "ARİFİYE",
+   "ERENLER",
+   "SERDİVAN"
+  ],
+  "SAMSUN": [
+   "ATAKUM",
+   "CANİK",
+   "İLKADIM"
+  ]
+ },
+ "klasor": {
+  "ADANA": "Adana",
+  "ADIYAMAN": "Adiyaman",
+  "AFYONKARAHİSAR": "Afyon",
+  "AĞRI": "Agri",
+  "AMASYA": "Amasya",
+  "ANKARA": "Ankara",
+  "ANTALYA": "Antalya",
+  "ARTVİN": "Artvin",
+  "AYDIN": "Aydin",
+  "BALIKESİR": "Balikesir",
+  "BİLECİK": "Bilecik",
+  "BİNGÖL": "Bingol",
+  "BİTLİS": "Bitlis",
+  "BOLU": "Bolu",
+  "BURDUR": "Burdur",
+  "BURSA": "Bursa",
+  "ÇANAKKALE": "Canakkale",
+  "ÇANKIRI": "Cankiri",
+  "ÇORUM": "Corum",
+  "DENİZLİ": "Denizli",
+  "DİYARBAKIR": "Diyarbakir",
+  "EDİRNE": "Edirne",
+  "ELAZIĞ": "Elazig",
+  "ERZİNCAN": "Erzincan",
+  "ERZURUM": "Erzurum",
+  "ESKİŞEHİR": "Eskisehir",
+  "GAZİANTEP": "Gaziantep",
+  "GİRESUN": "Giresun",
+  "GÜMÜŞHANE": "Gumushane",
+  "HAKKARİ": "Hakkari",
+  "HATAY": "Hatay",
+  "ISPARTA": "Isparta",
+  "MERSİN": "Mersin",
+  "İSTANBUL": "Istanbul",
+  "İZMİR": "Izmir",
+  "KARS": "Kars",
+  "KASTAMONU": "Kastamonu",
+  "KAYSERİ": "Kayseri",
+  "KIRKLARELİ": "Kirklareli",
+  "KIRŞEHİR": "Kirsehir",
+  "KOCAELİ": "Kocaeli",
+  "KONYA": "Konya",
+  "KÜTAHYA": "Kutahya",
+  "MALATYA": "Malatya",
+  "MANİSA": "Manisa",
+  "KAHRAMANMARAŞ": "Kahramanmaras",
+  "MARDİN": "Mardin",
+  "MUĞLA": "Mugla",
+  "MUŞ": "Mus",
+  "NEVŞEHİR": "Nevsehir",
+  "NİĞDE": "Nigde",
+  "ORDU": "Ordu",
+  "RİZE": "Rize",
+  "SAKARYA": "Sakarya",
+  "SAMSUN": "Samsun",
+  "SİİRT": "Siirt",
+  "SİNOP": "Sinop",
+  "SİVAS": "Sivas",
+  "TEKİRDAĞ": "Tekirdag",
+  "TOKAT": "Tokat",
+  "TRABZON": "Trabzon",
+  "TUNCELİ": "Tunceli",
+  "ŞANLIURFA": "Sanliurfa",
+  "UŞAK": "Usak",
+  "VAN": "Van",
+  "YOZGAT": "Yozgat",
+  "ZONGULDAK": "Zonguldak",
+  "AKSARAY": "Aksaray",
+  "BAYBURT": "Bayburt",
+  "KARAMAN": "Karaman",
+  "KIRIKKALE": "Kirikkale",
+  "BATMAN": "Batman",
+  "ŞIRNAK": "Sirnak",
+  "BARTIN": "Bartin",
+  "ARDAHAN": "Ardahan",
+  "IĞDIR": "Igdir",
+  "YALOVA": "Yalova",
+  "KARABÜK": "Karabuk",
+  "KİLİS": "Kilis",
+  "OSMANİYE": "Osmaniye",
+  "DÜZCE": "Duzce"
+ }
+}
