@@ -109,6 +109,12 @@ Election data: Supreme Election Council of Türkiye (YSK) and Turkish Statistica
 Boundaries: © OpenStreetMap contributors (ODbL) and TKGM. Base map: OpenFreeMap.
 Details and access dates: [data/raw/README.md](data/raw/README.md).
 
+## License
+
+The code and documentation in this repository are released under the [MIT License](LICENSE).
+The election data and boundaries it processes are not covered by this license: they remain subject to the terms of
+their original sources (YSK, TÜİK, OpenStreetMap under ODbL, TKGM).
+
 ---
 
 Built by **Enes Dermencioğlu** — [github.com/dermencix](https://github.com/dermencix)
